@@ -1,0 +1,104 @@
+{
+  "checks": {
+    "all_affine_maps_have_eight_zero_lines": true,
+    "all_e04_comparisons": true,
+    "all_primary_comparisons": true,
+    "direct_sum_equality_maps": true,
+    "direct_sum_maximum_in_odd_universe": true,
+    "direction_coset_affine_plane": true,
+    "equality_maps_equal_gl23": true,
+    "odd_pair_matching_universe": true,
+    "pgl_actions_are_all_24_permutations": true,
+    "relation_upper_bound_inventory": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e17_s8b_b2_structural_verify.py --write-receipt",
+  "decision": "PASS_INDEPENDENT_DIRECT_SUM_B2_STRUCTURAL_VERIFY",
+  "e04_comparisons": {
+    "full_count": true,
+    "full_root_digest": true,
+    "normalized_count": true,
+    "normalized_root_digest": true
+  },
+  "elapsed_ms": 27,
+  "environment": {
+    "arithmetic": "exact integer sums and F_3 direction cosets",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E17-VERIFY",
+  "finished_utc": "2026-08-10T23:36:48.484531+00:00",
+  "independent_results": {
+    "exact_relation_counts": {
+      "exact_zero_pairs": 4,
+      "exact_zero_triples": 4,
+      "modulo_3_zero_triples_wrong_model": 8,
+      "triple_pair_omission_directions": 2
+    },
+    "full_group": "AGL(2,3)",
+    "full_maximizers": 432,
+    "full_root_grids_sha256": "cf2919ce1cb94557b2d66d333164a32b28a82844ee94ac05133580c7504a5435",
+    "linear_lifts_per_action": [
+      2
+    ],
+    "normalized_group": "GL(2,3)",
+    "normalized_maps_sha256": "1f8d96542e3c8fdc72e34959351e38474517455fe11cf42aa23444c8dd926358",
+    "normalized_maximizers": 48,
+    "normalized_root_assignments_sha256": "b0e90921d5630a64d57ab64e162fe76260cc7874638790b0431db6a7a16662f5",
+    "odd_pointed_bijections": 384,
+    "odd_universe_z_histogram": {
+      "4": 240,
+      "6": 96,
+      "8": 48
+    },
+    "projective_actions": 24
+  },
+  "inputs": {
+    "checker": "scripts/p46_e17_s8b_b2_structural_verify.py",
+    "checker_sha256": "cd962a9af35da2d289ffebe24829e8494ac63b88d3d27c87ef2363ddaeff79c5",
+    "e04_implementation_imported": false,
+    "e04_verification_receipt": "reports/P46_E04_B2_INDEPENDENT_VERIFY.json",
+    "e04_verification_receipt_sha256": "ebade1817689bada28bc20cb2922e79e9af1514eceafd500f82fa7ebe40380a8",
+    "primary_receipt": "reports/P46_E17_S8B_B2_STRUCTURAL_MAXIMIZERS.json",
+    "primary_receipt_sha256": "d06e8dcd3be9520cdbaba8e75cca4651d14361dd0cdb96495ded2bd6b6f85ad9",
+    "producer_imported": false
+  },
+  "mutation_checks": {
+    "full_group_swap_rejected": true,
+    "missing_direction_coset_rejected": true,
+    "modular_triple_substitution_rejected": true,
+    "normalized_group_swap_rejected": true,
+    "tampered_decision_rejected": true,
+    "tampered_maximizer_count_rejected": true,
+    "tampered_upper_bound_rejected": true,
+    "weakened_sign_rigidity_rejected": true
+  },
+  "non_claims": [
+    "the finite verifier is not the written proof",
+    "novelty, firstness or priority",
+    "general-q or other-carrier extremality",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "primary_comparisons": {
+    "distinct_omissions": true,
+    "full_count": true,
+    "full_root_digest": true,
+    "gl_map_digest": true,
+    "normalized_count": true,
+    "normalized_map_digest": true,
+    "normalized_root_digest": true,
+    "odd_map_count": true,
+    "primary_pass": true,
+    "primary_schema": true,
+    "relation_counts": true
+  },
+  "project_id": "P46",
+  "route_id": "S8B",
+  "schema": "p46.e17.s8b_b2_structural_maximizers_independent_verify.v1",
+  "scope": "Independent direct-sum verification of the B2 relation inventory, 384-map odd reduction, GL equality set and translated AGL equality set.",
+  "started_utc": "2026-08-10T23:36:48.457387+00:00",
+  "status": "PASS"
+}

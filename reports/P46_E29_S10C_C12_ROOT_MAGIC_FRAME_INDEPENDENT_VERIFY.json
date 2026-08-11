@@ -1,0 +1,326 @@
+{
+  "checks": {
+    "affine_design_reconstructed": true,
+    "affine_profile": true,
+    "all_columns_zero": true,
+    "all_rows_zero": true,
+    "both_main_diagonals_zero": true,
+    "carrier_bijection": true,
+    "central_antisymmetry": true,
+    "certificate_schema": true,
+    "eight_permutations_exact": true,
+    "eight_signed_groups_shape": true,
+    "fifty_affine_zero_lines": true,
+    "grid_digest": true,
+    "lower_bound_not_exactness": true,
+    "mutations_pass": true,
+    "orbit_norms": true,
+    "orbit_pair_accounting": true,
+    "pair_partition_exact": true,
+    "parseval_design_energy": true,
+    "positive_rows_zero_before_permutation": true,
+    "primary_status_pass": true,
+    "producer_not_imported": true,
+    "unique_central_line_outside_axes": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e29_s10c_c12_root_magic_frame_verify.py --write-receipt",
+  "completed_at_utc": "2026-08-10T23:46:05.224929+00:00",
+  "elapsed_ms": 68,
+  "environment": {
+    "arithmetic": "exact Python integers",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "experiment_id": "P46-E29-INDEPENDENT-VERIFY",
+  "frame_certificate_sha256": "5699978464a1d1b09ffb99943ae527aeabfa0804fceb4e7970e187bed36616a7",
+  "imports_producer": false,
+  "independent_line_audit": {
+    "cell_degree_histogram": {
+      "18": 289
+    },
+    "distinct_cell_sets": 306,
+    "line_count": 306,
+    "line_size_histogram": {
+      "17": 306
+    },
+    "line_sum_squared_energy": 10608,
+    "pair_degree_histogram": {
+      "1": 41616
+    },
+    "profile": {
+      "slope_0": 17,
+      "slope_1": 1,
+      "slope_10": 1,
+      "slope_11": 1,
+      "slope_12": 1,
+      "slope_13": 1,
+      "slope_14": 1,
+      "slope_15": 1,
+      "slope_16": 1,
+      "slope_2": 1,
+      "slope_3": 1,
+      "slope_4": 1,
+      "slope_5": 1,
+      "slope_6": 1,
+      "slope_7": 1,
+      "slope_8": 1,
+      "slope_9": 1,
+      "vertical": 17
+    },
+    "zero_line_count": 50,
+    "zero_lines": [
+      [
+        "vertical",
+        0
+      ],
+      [
+        "vertical",
+        1
+      ],
+      [
+        "vertical",
+        2
+      ],
+      [
+        "vertical",
+        3
+      ],
+      [
+        "vertical",
+        4
+      ],
+      [
+        "vertical",
+        5
+      ],
+      [
+        "vertical",
+        6
+      ],
+      [
+        "vertical",
+        7
+      ],
+      [
+        "vertical",
+        8
+      ],
+      [
+        "vertical",
+        9
+      ],
+      [
+        "vertical",
+        10
+      ],
+      [
+        "vertical",
+        11
+      ],
+      [
+        "vertical",
+        12
+      ],
+      [
+        "vertical",
+        13
+      ],
+      [
+        "vertical",
+        14
+      ],
+      [
+        "vertical",
+        15
+      ],
+      [
+        "vertical",
+        16
+      ],
+      [
+        "slope_0",
+        0
+      ],
+      [
+        "slope_0",
+        1
+      ],
+      [
+        "slope_0",
+        2
+      ],
+      [
+        "slope_0",
+        3
+      ],
+      [
+        "slope_0",
+        4
+      ],
+      [
+        "slope_0",
+        5
+      ],
+      [
+        "slope_0",
+        6
+      ],
+      [
+        "slope_0",
+        7
+      ],
+      [
+        "slope_0",
+        8
+      ],
+      [
+        "slope_0",
+        9
+      ],
+      [
+        "slope_0",
+        10
+      ],
+      [
+        "slope_0",
+        11
+      ],
+      [
+        "slope_0",
+        12
+      ],
+      [
+        "slope_0",
+        13
+      ],
+      [
+        "slope_0",
+        14
+      ],
+      [
+        "slope_0",
+        15
+      ],
+      [
+        "slope_0",
+        16
+      ],
+      [
+        "slope_1",
+        0
+      ],
+      [
+        "slope_2",
+        0
+      ],
+      [
+        "slope_3",
+        0
+      ],
+      [
+        "slope_4",
+        0
+      ],
+      [
+        "slope_5",
+        0
+      ],
+      [
+        "slope_6",
+        0
+      ],
+      [
+        "slope_7",
+        0
+      ],
+      [
+        "slope_8",
+        0
+      ],
+      [
+        "slope_9",
+        0
+      ],
+      [
+        "slope_10",
+        0
+      ],
+      [
+        "slope_11",
+        0
+      ],
+      [
+        "slope_12",
+        0
+      ],
+      [
+        "slope_13",
+        0
+      ],
+      [
+        "slope_14",
+        0
+      ],
+      [
+        "slope_15",
+        0
+      ],
+      [
+        "slope_16",
+        0
+      ]
+    ]
+  },
+  "mutation_controls": {
+    "passed": 9,
+    "results": [
+      {
+        "id": "primary_hash_bitflip_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_pair_id_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_permutation_index_rejected",
+        "pass": true
+      },
+      {
+        "id": "orientation_flip_breaks_row_gate",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_column_gate",
+        "pass": true
+      },
+      {
+        "id": "coordinate_collapse_bug_rejected",
+        "pass": true
+      },
+      {
+        "id": "fake_full_profile_rejected",
+        "pass": true
+      },
+      {
+        "id": "short_root_rescaling_rejected",
+        "pass": true
+      },
+      {
+        "id": "omitted_affine_line_rejected",
+        "pass": true
+      }
+    ],
+    "total": 9
+  },
+  "non_claims": [
+    "The verifier certifies one explicit C12/q=17 frame and the lower bound Z_C12(17) >= 50, not extremality.",
+    "It does not certify extremality or an infinite family.",
+    "No novelty, priority or firstness claim is made."
+  ],
+  "pass": true,
+  "primary_receipt_sha256": "369c78f5397f50636a9ac3ffe84c60c6671f8e3260ddf1f3334b7a329e48d1c0",
+  "schema": "p46_e29_s10c_c12_root_magic_frame_independent_verify_v1",
+  "started_at_utc": "2026-08-10T23:46:05.156634+00:00",
+  "status": "PASS"
+}

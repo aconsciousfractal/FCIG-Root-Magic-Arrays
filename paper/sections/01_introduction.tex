@@ -1,0 +1,94 @@
+\section{Introduction}\label{sec:introduction}
+
+A scalar magic square asks several prescribed line sums to agree.  The
+objects studied here are simultaneously more rigid and more geometric: every
+entry is a distinct vector from a prescribed root system, together with one
+zero, and the selected line sums must vanish as vectors.  When the side length
+is a prime power, the square is naturally the affine plane \(\AG(2,q)\), so
+one may also count zero sums on all \(q(q+1)\) affine lines rather than only
+on the displayed rows, columns and diagonals.
+
+There are several established settings nearby.  The dimension theory of
+scalar zero-magic spaces goes back at least to Ward and has field-sensitive
+extensions due to Hou, Lecuona, Mullen and Sellers
+\cite{Ward1980,HouEtAl2013}.  Projecting an orthonormal basis onto a subspace
+is the standard Parseval-frame construction, equivalently the elementary
+direction of the Naimark--Han--Larson dilation principle \cite{HanLarson2000}.
+Zero-sum and group-valued magic
+arrays, Heffter arrays and magic labellings of set systems have substantial
+independent literatures
+\cite{ArchdeaconBoothbyDinitz2017,MoriniPellegrini2023,
+MoriniPellegrini2026,BeckZaslavsky2006,
+CichaczSuchan2024,CichaczFroncek2025MagicAbelian,CichaczFroncek2026,
+KarthikVenkatesanParamasivam2026}.  Additive block and affine designs
+provide the closest design-theoretic language
+\cite{CaggegiFalconePavone2017,CaggegiFalconePavone2021}, while special
+directions in finite affine planes provide related line-sum context
+\cite{KissSomlai2024}.  Our fixed-root-image and ambient-vector-sum
+constraints are different from whole-group addition or modular line sums.
+Balanced subsets of positive roots provide another nearby root-theoretic
+setting \cite{MoroianuSchwahn2026}; that problem concerns signed vanishing
+subsets rather than a bijective affine array with simultaneous line
+constraints.
+
+The paper has three parts.  First, we isolate a canonical real linear-algebra
+object independent of any finite field or root system.  Let \(\cM_n\) be the
+space of real \(n\times n\) matrices whose rows, columns and two main
+diagonals sum to zero.  We give its parity-correct orthogonal projector and
+the resulting projected-cell Parseval frame.  If a root-magic array exists on
+an irreducible root configuration \(\Phi\), the prescribed cell map extends
+uniquely to a scaled coisometry from \(\cM_q\) onto
+\(\operatorname{span}_{\R}\Phi\).  This determines the kernel dimension,
+spectrum and residual cell Gram matrix.
+
+Second, we obtain exact classification results in the smallest admitted
+models.  The \(B_2\) maximum at order three has a short structural proof: the
+normalized maximizers are exactly \(\GL(2,3)\).  The normalized \(D_4\)
+root-magic universe at order five is the disjoint union of three free orbits
+under \(\Aut(D_4)\) and a 32-element grid group.  This is an exact
+computer-assisted classification, and it explains why every such square has
+three primitive prescribed lines.  A parallel exact classification handles
+the four positive alternating-length \(I_2(12)\) parameters.  For affine-line
+extremality, the regime with at least two full directions is settled by an
+exact census.  The complementary regime is represented by a complete
+54-profile cube partition with archived CaDiCaL/Glucose receipts; absent a
+formal proof log or a fresh full leaf replay in the distributed evidence package, its
+consequence \(Z_{D_4}(5)=12\) is stated conditionally rather than as an
+unconditional theorem.
+
+Third, we construct larger examples.  Exact certificates give centrally
+antisymmetric root-magic frames on \(B_{12}\) and \(C_{12}\) at order 17
+and on \(D_{21}\) at order 29.  Their complete affine profiles are
+\[
+ (17,17,1^{16}),\qquad (17,17,1^{16}),\qquad
+ (29,29,1^{28}),
+\]
+where the notation simply means that every non-row/non-column direction has
+one zero line.  In particular,
+\[
+  Z_{C_{12}}(17)\geq 50>36,
+  \qquad
+  Z_{D_{21}}(29)\geq 86>60.
+\]
+These inequalities refute the natural universal guess
+\(Z_\Phi(q)=2q+2\) suggested by the initial small cases.  This was an
+exploratory heuristic suggested by the small cases, not a conjecture
+attributed to the published literature.  The inequalities do not determine
+either exact maximum.
+
+\subsection*{Proof boundary}
+
+The analytic frame and \(B_2\) results are proved in the text.  The \(D_4\)
+normal-form, \(I_2(12)\) and exceptional-construction statements are exact
+finite theorems whose completeness depends on checked certificates.  The
+unrestricted \(D_4\) extremality implication is separately marked conditional
+on the E21 terminal-cube UNSAT contract.  For each statement we specify the
+enumerated universe, the certificate contract and the independent or
+no-import replay boundary.  No solver timeout is used as negative evidence,
+and discovery computations are not proof dependencies.
+Appendix~\ref{app:evidence} gives a compact theorem-to-evidence map.
+
+This manuscript makes no novelty, priority or firstness claim.  Exact
+\(B_{12},C_{12},D_{21}\) maxima, other carriers, infinite families and
+additional symmetry mechanisms are explicitly left open in
+Section~\ref{sec:open}.

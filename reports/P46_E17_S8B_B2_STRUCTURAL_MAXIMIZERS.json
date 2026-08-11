@@ -1,0 +1,184 @@
+{
+  "checks": {
+    "affine_plane_12_lines": true,
+    "exact_relation_inventory": true,
+    "full_affine_classification": true,
+    "full_classification_matches_e04_digest": true,
+    "normalized_classification_matches_e04_digest": true,
+    "pgl23_is_s4_with_two_linear_lifts": true,
+    "root_reduction_bijective": true,
+    "sign_rigidity_two_lifts_per_action": true,
+    "structural_equality_maps_equal_gl23": true,
+    "two_triple_pairs_have_distinct_omissions": true,
+    "upper_bound_is_8": true
+  },
+  "classification": {
+    "full_group": "AGL(2,3)",
+    "full_maximizers": 432,
+    "full_root_grids_sha256": "cf2919ce1cb94557b2d66d333164a32b28a82844ee94ac05133580c7504a5435",
+    "normalized_group": "GL(2,3)",
+    "normalized_maximizers": 48,
+    "normalized_maximum": 8,
+    "normalized_root_assignments_sha256": "b0e90921d5630a64d57ab64e162fe76260cc7874638790b0431db6a7a16662f5"
+  },
+  "command": "python -X utf8 -B scripts/p46_e17_s8b_b2_structural.py --write-receipt",
+  "decision": "PASS_STRUCTURAL_B2_MAXIMIZER_THEOREM",
+  "elapsed_ms": 58,
+  "environment": {
+    "arithmetic": "exact integers and F_3 residues",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E17",
+  "finished_utc": "2026-08-10T23:36:48.197581+00:00",
+  "inputs": {
+    "checker": "scripts/p46_e17_s8b_b2_structural.py",
+    "checker_sha256": "e15abfee577aaf97073351e3428f8c8bb46a59b501b06c9ab424847a38f42bdd",
+    "e04_receipt": "reports/P46_E04_B2_EXTREMAL_CENSUS.json",
+    "e04_receipt_sha256": "d1f8457ccc3465edf9ea27a4321a3203f10cb578e1d62785538c481bb5530109",
+    "earlier_p46_modules_imported": [],
+    "normalization_lock": "NORMALIZATION_LOCK.md",
+    "normalization_lock_sha256": "e771e8040569272565107ca4804c7a8ddacbc13f97bc6414b34a8387e7b23a2c",
+    "theorem_source": "paper/sections/04_small_rank_classification.tex",
+    "theorem_source_sha256": "5eaeb0c426e81abf7733953e579afae06932fb2b6e9e1a63bf9355f94cfc2170"
+  },
+  "mutation_checks": {
+    "cardinality_only_argument_rejected": true,
+    "deleted_antipodal_pair_rejected": true,
+    "duplicate_projective_image_rejected": true,
+    "identity_control_is_maximizer": true,
+    "inserted_false_exact_triple_rejected": true,
+    "modulo_3_triple_inventory_rejected": true,
+    "one_class_sign_flip_rejected": true,
+    "same_omission_mutation_rejected": true,
+    "singular_matrix_rejected": true
+  },
+  "non_claims": [
+    "novelty, priority or firstness",
+    "a theorem for another root carrier or another affine order",
+    "the complete E04 histogram by structural argument",
+    "formal proof or independent external reproduction",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "projective_lift_and_sign_rigidity": {
+    "gl23_maps_sha256": "1f8d96542e3c8fdc72e34959351e38474517455fe11cf42aa23444c8dd926358",
+    "gl23_order": 48,
+    "linear_lifts_per_projective_action": [
+      2
+    ],
+    "normalized_root_assignments_sha256": "b0e90921d5630a64d57ab64e162fe76260cc7874638790b0431db6a7a16662f5",
+    "odd_pointed_bijections_checked": 384,
+    "odd_universe_z_histogram": {
+      "4": 240,
+      "6": 96,
+      "8": 48
+    },
+    "projective_actions": 24,
+    "satisfying_sign_lifts_per_action": [
+      2
+    ],
+    "structural_equality_maps": 48,
+    "structural_maps_equal_gl23": true,
+    "structural_maps_sha256": "1f8d96542e3c8fdc72e34959351e38474517455fe11cf42aa23444c8dd926358"
+  },
+  "relation_inventory": {
+    "distinct_triple_pair_omissions": 2,
+    "exact_zero_pairs": 4,
+    "exact_zero_triple_antipodal_pairs": 2,
+    "exact_zero_triples": 4,
+    "modulo_3_zero_triples_wrong_model": 8,
+    "triple_pairs": [
+      {
+        "negative": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "omitted_projective_direction": [
+          0,
+          1
+        ],
+        "representative": [
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "negative": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "omitted_projective_direction": [
+          1,
+          2
+        ],
+        "representative": [
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    "upper_bound_decomposition": {
+      "origin_lines_at_most": 4,
+      "outer_lines_at_most": 4,
+      "reason": "A bijection sends distinct cell supports to distinct root subsets.",
+      "total": 8
+    }
+  },
+  "route_id": "S8B",
+  "schema": "p46.e17.s8b_b2_structural_maximizers.v1",
+  "scope": "Proof support for the normalized B2/q=3 upper bound and equality classification; the written proof, not the finite checker, carries theorem status.",
+  "started_utc": "2026-08-10T23:36:48.138920+00:00",
+  "status": "PASS",
+  "theorem_contract": {
+    "equality": "Z(A)=8 iff g belongs to GL(2,3)",
+    "full_universe": "without zero normalization, equality iff g belongs to AGL(2,3), giving 432 maps",
+    "normalized_universe": "pointed bijections g:F_3^2->F_3^2 induced by the unique B2 residue lift",
+    "proof_engine": "relation saturation, PGL(2,3)=S4, and two-overlapping-line sign rigidity",
+    "upper_bound": "Z(A)<=4 exact antipodal pairs + 4 exact zero triples = 8"
+  }
+}

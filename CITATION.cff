@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or its assurance package, please cite it as below."
+title: "Root-Magic Arrays: Canonical Frames, Exact Finite Classifications, and Exceptional Constructions"
+type: software
+authors:
+  - family-names: Babanskyy
+    given-names: Oleksiy
+    orcid: "https://orcid.org/0009-0001-6176-6208"
+license: MIT
+version: "0.1.0"
+keywords:
+  - root-systems
+  - magic-arrays
+  - affine-planes
+  - parseval-frames
+  - exact-classification
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Root-Magic Arrays: Canonical Frames, Exact Finite Classifications, and Exceptional Constructions"
+  authors:
+    - family-names: Babanskyy
+      given-names: Oleksiy
+      orcid: "https://orcid.org/0009-0001-6176-6208"
+  year: 2026

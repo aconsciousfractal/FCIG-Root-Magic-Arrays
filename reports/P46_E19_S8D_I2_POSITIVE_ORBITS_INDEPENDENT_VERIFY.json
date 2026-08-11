@@ -1,0 +1,141 @@
+{
+  "backend": "Q(sqrt(3)) even/odd recurrences, frozenset exact cover, explicit value/grid orbit traversal",
+  "checks": {
+    "all_mutations_rejected": true,
+    "no_primary_module_import": true,
+    "no_source_package_runtime_read": true,
+    "primary_reconciliation": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e19_s8d_i2_positive_orbits_verify.py --write-receipt",
+  "decision": "PASS_INDEPENDENT_EXACT_I2_ORBIT_RECONSTRUCTION",
+  "elapsed_ms": 20715,
+  "environment": {
+    "arithmetic": "exact Q(sqrt(3)) parity orbits, frozenset relations and finite permutations",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E19",
+  "finished_utc": "2026-08-10T23:38:23.493637+00:00",
+  "independent_pair_results": [
+    {
+      "accepted_block_orders": 4608,
+      "compatible_ordered_matching_pairs": 576,
+      "complete_square_set_sha256_high": "59ab52729511a8f3a6988048632a346c320260af05f1a44bb2a213deb8c44663",
+      "complete_square_set_sha256_low": "360a5a43e9b247ee4e57c5bda3f824d8ba51dee7f4ef78aff7b0ddeb41d8f087",
+      "complete_squares_per_ratio": 110592,
+      "high_expression": "(sqrt(6)+sqrt(2))/2",
+      "literal_block_orders": 19653120,
+      "low_expression": "(sqrt(6)-sqrt(2))/2",
+      "normal_form_manifest_sha256_high": "9f9604644c7eb29a880efb33d526b6c1e9b0254052a74c21ab06ba957bb2e9ac",
+      "normal_form_manifest_sha256_low": "5cdce0d3d7e33fcabf3c9e6c1b9472cefe8f48db048bfd0b6c1676769490a17b",
+      "orbit_count_per_ratio": 144,
+      "orbit_size_histogram": {
+        "768": 144
+      },
+      "orthogonal_pairs": 34120,
+      "pair_id": "sine_15_30",
+      "reciprocal_block_set_equality": true,
+      "reciprocal_orbit_histograms_equal": true,
+      "row_orbit_mass": 171216,
+      "row_orbits": 7198,
+      "row_resolutions": 171216,
+      "stabilizer_order_histogram": {
+        "1": 144
+      },
+      "zero_blocks_high": [
+        138,
+        384
+      ],
+      "zero_blocks_low": [
+        138,
+        384
+      ]
+    },
+    {
+      "accepted_block_orders": 2848,
+      "compatible_ordered_matching_pairs": 356,
+      "complete_square_set_sha256_high": "1dba975491d1c771970b4e254bc9661f1a9c945a9512a6fb2b2dcb6316f6ee7c",
+      "complete_square_set_sha256_low": "4404eb8255f81cde9753ea33b1d9200b93996731386a6c5e610deec40521f8ee",
+      "complete_squares_per_ratio": 25344,
+      "high_expression": "sqrt(6)/2",
+      "literal_block_orders": 446400,
+      "low_expression": "sqrt(6)/3",
+      "normal_form_manifest_sha256_high": "038bde8e37675047ef12aea6f254b4b4b3b5830d7a2e406096a4c7f6a224d5ac",
+      "normal_form_manifest_sha256_low": "953fdd69683f1f09ee80c342dad31fd84708a2c7791285affe7978d6d29147a9",
+      "orbit_count_per_ratio": 38,
+      "orbit_size_histogram": {
+        "192": 4,
+        "384": 4,
+        "768": 30
+      },
+      "orthogonal_pairs": 775,
+      "pair_id": "sine_45_60",
+      "reciprocal_block_set_equality": true,
+      "reciprocal_orbit_histograms_equal": true,
+      "row_orbit_mass": 2646,
+      "row_orbits": 116,
+      "row_resolutions": 2646,
+      "stabilizer_order_histogram": {
+        "1": 30,
+        "2": 4,
+        "4": 4
+      },
+      "zero_blocks_high": [
+        78,
+        96
+      ],
+      "zero_blocks_low": [
+        78,
+        96
+      ]
+    }
+  ],
+  "inputs": {
+    "checker": "scripts/p46_e19_s8d_i2_positive_orbits_verify.py",
+    "checker_sha256": "e146ab6fdff02f0ef30aaafe5a19c9e6365583fed11d72798310ff169c3ca663",
+    "normalization_lock": "NORMALIZATION_LOCK.md",
+    "normalization_lock_sha256": "e771e8040569272565107ca4804c7a8ddacbc13f97bc6414b34a8387e7b23a2c",
+    "primary_receipt": "reports/P46_E19_S8D_I2_POSITIVE_ORBITS.json",
+    "primary_receipt_sha256": "04386422c346ed7a6558388ae5e754c709f427557adac0755eadac75dafdb55e",
+    "producer_modules_imported": [],
+    "source_package_files_read_at_runtime": [],
+    "theorem_source": "paper/sections/05_dihedral_classification.tex",
+    "theorem_source_sha256": "aadcd39fde6042a0cb0e14a067c2e4d88fa4d67f400b7cf7639212db5ff10738"
+  },
+  "mutation_checks": {
+    "false_primary_pass_rejected": true,
+    "tampered_block_digest_rejected": true,
+    "tampered_normal_manifest_rejected": true,
+    "tampered_orbit_count_rejected": true,
+    "tampered_reciprocal_correspondence_rejected": true,
+    "tampered_square_count_rejected": true,
+    "tampered_stabilizer_histogram_rejected": true
+  },
+  "non_claims": [
+    "external peer review or source blindness",
+    "novelty, priority or firstness",
+    "classification beyond the four locked ratios",
+    "a hand-only proof or an identification with the D4 value action"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "reconciliation": {
+    "all_reciprocal_block_sets_equal": true,
+    "all_reciprocal_orbit_histograms_equal": true,
+    "all_row_orbit_masses_reconcile": true,
+    "grid_group_order_32_and_valid": true,
+    "independent_complete_views_equal_primary": true,
+    "primary_status_pass": true,
+    "project_experiment_route_ids": true,
+    "value_group_order_24": true
+  },
+  "route_id": "S8D",
+  "schema": "p46.e19.s8d_i2_positive_orbits_independent_verify.v1",
+  "scope": "Independent exact reconstruction and reconciliation of all four positive I2(12) solution universes, joint orbits and stabilizers.",
+  "started_utc": "2026-08-10T23:38:02.777711+00:00",
+  "status": "PASS",
+  "view_mismatches": {}
+}

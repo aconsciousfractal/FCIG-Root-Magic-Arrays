@@ -1,0 +1,339 @@
+{
+  "checks": {
+    "both_regime_upper_bounds_equal_12": true,
+    "e08_at_least_two_full_scope": true,
+    "e08_decision_is_restricted_only": true,
+    "e08_exact_upper_bound_12": true,
+    "e08_independent_maximum_matches": true,
+    "e08_independent_verifier_passes": true,
+    "e08_no_z13_falsifier": true,
+    "e08_primary_passes": true,
+    "e21_all_54_profiles_verified_once": true,
+    "e21_archived_verifier_reports_6428_unsat_leaves": true,
+    "e21_at_most_one_full_hypothesis": true,
+    "e21_decision_is_complementary_upper_bound": true,
+    "e21_independent_verifier_passes": true,
+    "e21_primary_passes": true,
+    "e21_unsat_conclusion_is_upper_bound_12": true,
+    "full_direction_count_is_integer_between_0_and_6": true,
+    "lower_bound_witness_has_z12": true,
+    "regimes_are_disjoint": true,
+    "regimes_are_exhaustive": true
+  },
+  "command": "python scripts/p46_e22_s9b_d4_unrestricted_extremality.py",
+  "decision": "PASS_CONDITIONAL_UNRESTRICTED_Z_D4_5_EQUALS_12_GIVEN_E21",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.13",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "evidence_boundary": {
+    "evidence_ceiling": "conditional integration; no content-tree all-leaf replay or formal proof log",
+    "formal_drat_lrat_certificate": false,
+    "formal_proof_assistant_artifact": false,
+    "replays_e21_sat_leaves": false,
+    "reproves_e08_enumeration": false,
+    "type": "conditional integration certificate over archived upstream results plus a direct exact witness check"
+  },
+  "experiment_id": "P46-E22",
+  "inputs": {
+    "producer": "scripts/p46_e22_s9b_d4_unrestricted_extremality.py",
+    "producer_sha256": "35650bde2f4b0d8da66395c9f5d5a53da720e25e261d724b981234fed81811f8",
+    "upstream_receipts": {
+      "e08_primary": {
+        "path": "reports/P46_E08_D4_RESTRICTED_EXTREMALITY.json",
+        "sha256": "d8559ba1c8cdce0e4fbad9c956ceebe22c777fae4ffd5e618433b29f667303c1"
+      },
+      "e08_verify": {
+        "path": "reports/P46_E08_D4_RESTRICTED_EXTREMALITY_INDEPENDENT_VERIFY.json",
+        "sha256": "3c19345992fd16497df93c635823b044494aa086758757a78059b825a1987b48"
+      },
+      "e21_primary": {
+        "path": "reports/P46_E21_S9A_D4_AT_MOST_ONE_FULL_CERTIFICATE.json",
+        "sha256": "2483c37bb06f10cb65aa558949ad8ed3201f9124dcfe9d02d76948112b8ce483"
+      },
+      "e21_verify": {
+        "path": "reports/P46_E21_S9A_D4_AT_MOST_ONE_FULL_CERTIFICATE_INDEPENDENT_VERIFY.json",
+        "sha256": "e8adc070124c785c99a44574854dadd9260735ce1b3a865b571f62c572e1fda7"
+      }
+    }
+  },
+  "integration_contract": {
+    "carrier": "D4 union {0}",
+    "case_1": {
+      "condition": "k <= 1",
+      "evidence": "P46-E21",
+      "upper_bound": 12
+    },
+    "case_2": {
+      "condition": "k >= 2",
+      "evidence": "P46-E08",
+      "upper_bound": 12
+    },
+    "case_parameter": "number k in {0,...,6} of full zero-sum parallel classes",
+    "conclusion": "if every E21 terminal cube is UNSAT, then Z_D4(5) = 12",
+    "domain": "AG(2,5)",
+    "invariant": "Z(A) = number of the 30 affine lines with ambient integer vector sum zero",
+    "lower_bound": {
+      "evidence": "directly rechecked E08 witness",
+      "value": 12
+    },
+    "normalization": "zero root at the affine centre"
+  },
+  "non_claims": [
+    "a hand-only proof of the two computational case bounds",
+    "an independent rerun of the E08 census or E21 SAT leaves",
+    "a DRAT/LRAT or proof-assistant certificate",
+    "an unconditional proof of Z_D4(5) = 12 from the distributed evidence package",
+    "Z_Phi(q)=2q+2 for other carriers or orders",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "results": {
+    "at_least_two_full_regime": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "at_most_one_full_regime": [
+      0,
+      1
+    ],
+    "conditional_unrestricted_maximum_z_d4_5": 12,
+    "conditional_upper_bound": 12,
+    "dependency_graph": {
+      "conditional_exact_value": [
+        "upper_bound",
+        "lower_bound",
+        "exhaustive_disjoint_dichotomy"
+      ],
+      "lower_bound": [
+        "E08 witness",
+        "E22 direct ambient-integer recomputation"
+      ],
+      "upper_bound": [
+        "P46-E08",
+        "P46-E08-VERIFY",
+        "P46-E21",
+        "P46-E21-VERIFY"
+      ]
+    },
+    "partition_intersection": [],
+    "partition_union": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "possible_full_direction_counts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "unconditional_lower_bound": 12,
+    "witness": {
+      "ambient_integer_line_sums_recomputed": true,
+      "centred": true,
+      "direction_profile": [
+        5,
+        5,
+        0,
+        1,
+        1,
+        0
+      ],
+      "full_direction_count": 2,
+      "root_bijection": true,
+      "root_vector_grid": [
+        [
+          [
+            -1,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          null,
+          [
+            -1,
+            -1,
+            0,
+            0
+          ],
+          [
+            -1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1,
+            0
+          ]
+        ]
+      ],
+      "upstream_labeling_sha256": "372469866dc7da067c2b8c18fc4a3a3ae0f607b6cd6bc40b818f48f5d37096d5",
+      "vector_grid_sha256": "52623ce214808259e9b067f048ea0aeb9abf651b98c9d71a3bd940f262356a1f",
+      "z": 12,
+      "zero_line_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        18,
+        21
+      ]
+    }
+  },
+  "route_id": "S9B",
+  "schema": "p46.e22.s9b_d4_unrestricted_extremality.v1",
+  "scope": "Conditional integration over all centred bijections AG(2,5) -> D4 union {0}; the at-most-one-full upper bound is assumed from E21.",
+  "status": "PASS"
+}

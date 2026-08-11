@@ -1,0 +1,91 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Root-Magic Arrays
+%% Public companion manuscript for the FCIG-Root-Magic-Arrays repository.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt,a4paper]{article}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,longtable,tabularx}
+\usepackage{geometry}
+\geometry{margin=2.55cm}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\Urlmuskip=0mu plus 2mu\relax
+\urlstyle{tt}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{0pt}
+\linespread{1.02}
+\flushbottom
+
+\input{macros}
+
+\hypersetup{
+  hypertexnames=false,
+  pdftitle={Root-Magic Arrays: Canonical Frames, Exact Finite Classifications, and Exceptional Constructions},
+  pdfauthor={Oleksiy Babanskyy},
+  pdfsubject={zero-sum affine arrays with prescribed root-system image},
+  pdfkeywords={magic array, root system, affine plane, Parseval frame, zero-sum line, exact classification}
+}
+
+\title{Root-Magic Arrays:\\
+Canonical Frames, Exact Finite Classifications, and Exceptional Constructions}
+\author{Oleksiy Babanskyy}
+\date{}
+
+\begin{document}
+\pagestyle{plain}
+\maketitle
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\smallskip
+\noindent\textbf{Keywords:} root system; magic array; affine plane;
+zero-sum line; Parseval frame; exact finite classification.
+
+\smallskip
+\noindent\textbf{MSC 2020:} 05B15; 20F55; 15B34; 42C15; 51E15.
+
+\input{sections/01_introduction}
+\input{sections/02_root_magic_arrays}
+\input{sections/03_canonical_frame}
+\input{sections/04_small_rank_classification}
+\input{sections/05_dihedral_classification}
+\input{sections/06_affine_extremality}
+\input{sections/07_exceptional_constructions}
+\input{sections/08_scope_and_open_problems}
+\input{sections/09_computational_methods}
+
+\appendix
+\input{appendices/A_normal_forms}
+\input{appendices/B_evidence_map}
+
+\section*{Data and code availability}
+This manuscript is accompanied by the exact-arithmetic repository
+FCIG-Root-Magic-Arrays, whose canonical public location is
+\url{https://github.com/aconsciousfractal/FCIG-Root-Magic-Arrays}.
+It contains the finite certificates, producer programs, no-import or
+independently implemented verifiers, mutation controls, environment locks and
+replay receipts described in Section~\ref{sec:computation} and
+Appendix~\ref{app:evidence}.  The exact review and release state of any copy is
+recorded by its structured receipts and Git identity, not by this prose.
+
+\section*{Acknowledgments}
+The author thanks the developers of the open-source exact-arithmetic and SAT
+tools used in the finite audits.  General dimension, frame, magic-array,
+additive-design and Coxeter-plane antecedents are credited explicitly below;
+the present work makes no priority or firstness claim.
+
+\bibliographystyle{abbrv}
+\bibliography{refs}
+
+\end{document}

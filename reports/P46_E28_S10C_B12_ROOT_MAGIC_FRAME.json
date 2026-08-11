@@ -1,0 +1,688 @@
+{
+  "affine_line_audit": {
+    "all_affine_zero_lines": 50,
+    "column_sums": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "column_zero_count": 17,
+    "direction_zero_line_profile": {
+      "slope_0": 17,
+      "slope_1": 1,
+      "slope_10": 1,
+      "slope_11": 1,
+      "slope_12": 1,
+      "slope_13": 1,
+      "slope_14": 1,
+      "slope_15": 1,
+      "slope_16": 1,
+      "slope_2": 1,
+      "slope_3": 1,
+      "slope_4": 1,
+      "slope_5": 1,
+      "slope_6": 1,
+      "slope_7": 1,
+      "slope_8": 1,
+      "slope_9": 1,
+      "vertical": 17
+    },
+    "main_diagonal_sums": {
+      "slope_minus_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slope_plus_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "main_diagonal_zero_count": 2,
+    "row_sums": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "row_zero_count": 17
+  },
+  "c12_orbit_rescaling_control": {
+    "all_affine_zero_lines": 30,
+    "direction_zero_line_profile": {
+      "slope_0": 7,
+      "slope_1": 1,
+      "slope_10": 1,
+      "slope_11": 1,
+      "slope_12": 1,
+      "slope_13": 1,
+      "slope_14": 1,
+      "slope_15": 1,
+      "slope_16": 1,
+      "slope_2": 1,
+      "slope_3": 1,
+      "slope_4": 1,
+      "slope_5": 1,
+      "slope_6": 1,
+      "slope_7": 1,
+      "slope_8": 1,
+      "slope_9": 1,
+      "vertical": 7
+    },
+    "root_magic_frame": false,
+    "zero_columns": 7,
+    "zero_main_diagonals": 2,
+    "zero_rows": 7
+  },
+  "carrier_audit": {
+    "carrier_exactly_B12_union_zero": true,
+    "distinct_nonzero_roots": 288,
+    "labels": 289,
+    "squared_norm_histogram": {
+      "1": 24,
+      "2": 264
+    },
+    "support_histogram": {
+      "1": 24,
+      "2": 264
+    },
+    "zero_multiplicity": 1
+  },
+  "central_antisymmetry_audit": {
+    "center_is_zero": true,
+    "diagonal_pair_cancellation": true,
+    "failures": [],
+    "fixed_cells": [
+      [
+        0,
+        0
+      ]
+    ],
+    "pass": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e28_s10c_b12_root_magic_frame.py --write-receipt",
+  "completed_at_utc": "2026-08-10T23:33:22.112686+00:00",
+  "construction_contract": {
+    "required_result": "the carrier is exactly B12 union {0}; all 17 rows, all 17 columns and both main diagonals have exact zero vector sum",
+    "row_0": "use the central antipodal row from the base-row certificate without change",
+    "rows_1_to_8": "at column c place the base-row entry whose source index is positive_row_source_index_at_column[row-1][c]",
+    "rows_9_to_16": "for r=1..8 define A[-r,-c] = -A[r,c] for every c modulo 17",
+    "structural_consequence": "central antisymmetry forces both main diagonal sums to zero and pairs every noncentral column sum with its negative"
+  },
+  "decision": "PASS_EXACT_B12_ROOT_MAGIC_FRAME_CONSTRUCTION",
+  "elapsed_ms": 33,
+  "environment": {
+    "arithmetic": "exact Python integers",
+    "external_solver_required": false,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "experiment_id": "P46-E28",
+  "grid_digest": "58b1c9a0ae848ff2d593cee4bc32d8fd1cce0e5cffd19920a6d58d708fc1dbc7",
+  "inputs": {
+    "data/P46_S10C_B12_ROOT_MAGIC_FRAME.json": {
+      "bytes": 3068,
+      "sha256": "65db32337a6f799d00c1602d3c5d2d929a5edbef5c07b1edde0bcc74d2fc40a6"
+    },
+    "data/P46_S10C_B12_ZERO_SUM_ROW_RESOLUTION.json": {
+      "bytes": 6526,
+      "sha256": "ea907f8800c438c8491b0147a2b4624b5c18f4cde8e49b4621fd102670df1ff1"
+    }
+  },
+  "mutation_controls": {
+    "passed": 8,
+    "results": [
+      {
+        "id": "frame_certificate_hash_bitflip_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_permutation_source_rejected",
+        "pass": true
+      },
+      {
+        "id": "single_positive_row_swap_breaks_columns",
+        "pass": true
+      },
+      {
+        "id": "single_positive_row_swap_preserves_rows",
+        "pass": true
+      },
+      {
+        "id": "single_positive_row_swap_preserves_diagonals_by_central_symmetry",
+        "pass": true
+      },
+      {
+        "id": "c12_transfer_overclaim_rejected",
+        "pass": true
+      },
+      {
+        "id": "affine_profile_minimality_overclaim_rejected",
+        "pass": true
+      },
+      {
+        "id": "solver_is_not_runtime_dependency",
+        "pass": true
+      }
+    ],
+    "total": 8
+  },
+  "non_claims": [
+    "The explicit B12 frame does not transfer to C12 under natural short/long orbit rescaling.",
+    "The certificate proves existence and its displayed affine profile, not extremality or an infinite family.",
+    "No novelty, priority or firstness claim is made.",
+    "The discovery MILP is not part of the proof and is not required for replay."
+  ],
+  "pass": true,
+  "proof_summary": {
+    "carrier_exact": "permutations and central negation use every base-certificate label exactly once",
+    "columns_zero": "all seventeen column sums are directly reconstructed and checked as zero in Z^12",
+    "diagonals_zero": "the involution (r,c)->(-r,-c) preserves each main diagonal and pairs every noncentral cell with its negative; the unique fixed cell is the zero center",
+    "negative_rows_zero": "each negative row is the entrywise negative of a reversed positive row",
+    "positive_rows_zero": "the eight positive rows are permutations of the eight exact base-certificate zero-sum rows"
+  },
+  "schema": "p46_e28_s10c_b12_root_magic_frame_v1",
+  "started_at_utc": "2026-08-10T23:33:22.079231+00:00",
+  "status": "PASS",
+  "summary": {
+    "all_affine_zero_lines": 50,
+    "carrier_exactly_B12_union_zero": true,
+    "central_antisymmetry": true,
+    "columns_zero": 17,
+    "labels": 289,
+    "main_diagonals_zero": 2,
+    "q": 17,
+    "rank": 12,
+    "root_magic_frame": true,
+    "root_system": "B12",
+    "rows_zero": 17
+  }
+}

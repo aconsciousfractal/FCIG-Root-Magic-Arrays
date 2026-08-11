@@ -1,0 +1,56 @@
+\section{Exact computational methods and replay boundary}
+\label{sec:computation}
+
+The finite parts of this paper use computation in three distinct ways.
+Discovery searches locate candidate block resolutions or permutations.
+Producers reconstruct the declared finite universe or certificate and emit a
+canonical receipt.  Verifiers use a different implementation boundary---and,
+where stated, a different solver backend---to reconstruct the mathematical
+objects and reject altered inputs.  Only the latter two layers support the
+theorems; time limits, incumbents and heuristic search histories do not.
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}
+  X>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\toprule
+result & exact proof object & independent boundary\\
+\midrule
+canonical frame & rational projector identities and holdouts & direct
+constraint-matrix reconstruction\\
+\(B_2\) & complete relation inventory and \(8!\) audit & direct integer
+line sums and projective action\\
+\(D_4\) normal forms & exact-cover universe and literal set equality &
+separate root/action/resolution construction\\
+\(I_2(12)\) & exact number-field block and orbit manifests & separate
+zero-block and reciprocal-set reconstruction\\
+\(D_4\) extremality route & weighted census plus 54-profile cube certificate &
+independent affine scanner; archived second-backend replay, with the
+at-most-one regime stated conditionally\\
+\(B_{12},C_{12},D_{21}\) & concise pair partitions/permutations or root-id grid
+& standard-library no-producer-import carrier and affine scan\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+All carrier sums use exact integer or exact number-field arithmetic.  Finite
+field arithmetic is used only for affine incidence.  At nonprime order, the
+actual field is constructed explicitly.  Equality of group orders is never
+used to identify actions: cell and value permutations are separately typed
+and applied.
+
+Completeness claims are fail-closed.  Exact-cover enumerations restore orbit
+weights to the labelled universe.  Cube-tree budget exhaustion creates a
+partition refinement rather than an unsatisfiable leaf.  Mergers require
+disjoint exhaustive coverage, and verifiers reject missing or duplicate
+pieces.  Mutation panels alter roots, identifiers, line systems, hashes,
+profile partitions or claim metadata and must be rejected.
+
+Appendix~\ref{app:evidence} records the experiment and receipt families used
+by each theorem.  The companion repository contains the manuscript-facing
+programs, certificates, receipts and environment locks needed for those
+statements.  The package verification materializes the
+committed Git \texttt{HEAD}, checks its exact tree identity and performs a
+core replay there.  This author-operated check is not source-blind or an
+external reproduction; review of an exact content tree is a separate
+gate.

@@ -1,0 +1,639 @@
+{
+  "checks": {
+    "all_53130_subsets_examined": true,
+    "all_negative_generic_unsat": true,
+    "all_row_orbits_mass_reconcile": true,
+    "e06_positive_controls": true,
+    "eight_negative_plus_generic_complete": true,
+    "mutation_controls": true,
+    "no_compatible_diagonal_pair": true,
+    "ten_reciprocal_classes": true,
+    "twenty_exceptional_ratios": true
+  },
+  "completeness_argument": {
+    "diagonal_criterion": "two zero-sum perfect matchings with relative cycle type 2+2",
+    "exact_sign_method": "certified rational intervals for sqrt(2), sqrt(3), sqrt(6)",
+    "generic_cases": 1,
+    "generic_zero_blocks": {
+      "4": 66,
+      "5": 72
+    },
+    "negative_e07_classes": 8,
+    "positive_e06_classes": 2,
+    "positive_exceptional_ratios": 20,
+    "reciprocal_candidate_classes": 10,
+    "row_symmetry_group_order": 24,
+    "subsets_examined": {
+      "4": 10626,
+      "5": 42504
+    }
+  },
+  "elapsed_ms": 26364,
+  "experiment_id": "P46-E07",
+  "mutation_checks": {
+    "candidate_class_omission_rejected": true,
+    "equal_length_represents_generic": true,
+    "exact_sign_certificates_used": true,
+    "mutated_positive_grid_rejected": true,
+    "reciprocal_pair_corruption_rejected": true,
+    "relative_double_transposition_accepted": true,
+    "relative_four_cycle_rejected": true,
+    "row_orbit_mass_loss_rejected": true,
+    "special_block_not_generic": true
+  },
+  "negative_case_bundle_sha256": "c99b1de68fd6ff426707bf4b9dfe4a39a11dcb6700e4d203aafc6e798b6df6bf",
+  "negative_generic_cases": [
+    {
+      "case_id": "class_01",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 563,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": 0.1894686909815062,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "1",
+        "0",
+        "-1/2"
+      ],
+      "ratio_expression": "sqrt(2) + (-1/2)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2163,
+      "row_orbit_representatives": 95,
+      "row_orbit_weight_histogram": {
+        "12": 8,
+        "24": 86,
+        "3": 1
+      },
+      "row_representative_sha256": "30c32d207aa18d78bc51110b0f25c2b5b0af35f5728ec7117a3e65dd9d4c557e",
+      "row_resolution_sha256": "140cd15e314fef6bd3028b6eaa6de77d18d782ba1de5419937e821c3aef2efc6",
+      "row_resolutions": 2163,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "f310c5dedd20695a9cdc8994bdea1eea168c6dd5be587f76498b09df690a02f9",
+      "zero_sum_5_blocks": 84
+    },
+    {
+      "case_id": "class_02",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 587,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": 0.2588190451025207,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "-1/4",
+        "0",
+        "1/4"
+      ],
+      "ratio_expression": "(-1/4)*sqrt(2) + (1/4)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2235,
+      "row_orbit_representatives": 99,
+      "row_orbit_weight_histogram": {
+        "12": 10,
+        "24": 88,
+        "3": 1
+      },
+      "row_representative_sha256": "c08731151853dec2e7b49f9cc1ddff9f32d653885e642305185bfee4736db03a",
+      "row_resolution_sha256": "395f680ac22c87e4744135f25544e7ef7fcc6bc3fc1c672e5e311736d5a91b3a",
+      "row_resolutions": 2235,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "c0ba2a3b4544a5a30a5652c98564ad5ed52e4cf21493b4cbe5d206baf08ec7a8",
+      "zero_sum_5_blocks": 84
+    },
+    {
+      "case_id": "class_03",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 704
+      },
+      "elapsed_ms": 801,
+      "obstruction_transcript_sha256": "4b8f2cece0d83ecaaa9841592b90c36f55a71eb7c5b2b715d00fcd99a0ec91f2",
+      "orthogonal_resolution_pairs": 704,
+      "pass": true,
+      "ratio_approx": 0.2988584907226846,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "1/2",
+        "0",
+        "-1/6"
+      ],
+      "ratio_expression": "(1/2)*sqrt(2) + (-1/6)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 3060,
+      "row_orbit_representatives": 135,
+      "row_orbit_weight_histogram": {
+        "12": 15,
+        "24": 120
+      },
+      "row_representative_sha256": "d24c698a4e17cd009de771f4ad3344392133b3380f52fe7ae5f358186e69b795",
+      "row_resolution_sha256": "b78238a141765413af1a3962a455e57a61ea4e55dc68affaf8e434b2963ec09c",
+      "row_resolutions": 3060,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "f7c71262e2aa35f45f11f3eee0fff55e9970bd8be01a93f070443a33d18dccec",
+      "zero_sum_4_blocks": 78,
+      "zero_sum_5_block_sha256": "cd4d6b1b6d1056051489cf11adba5e1c510493e64297c80abeaffc78936f946c",
+      "zero_sum_5_blocks": 108
+    },
+    {
+      "case_id": "class_04",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 581,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": 0.3789373819630124,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "2",
+        "0",
+        "-1"
+      ],
+      "ratio_expression": "(2)*sqrt(2) - sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2163,
+      "row_orbit_representatives": 95,
+      "row_orbit_weight_histogram": {
+        "12": 8,
+        "24": 86,
+        "3": 1
+      },
+      "row_representative_sha256": "d7aeded788788e9d0932278490d3915302772b1edecae17053855cff644dc1bb",
+      "row_resolution_sha256": "9cc12b560394628183783484a33480439874c1ad2103a4556166f97009ef05d9",
+      "row_resolutions": 2163,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "87ec95df91e0b7f4fa57909e8883ce3eb745dc4f255e42828b3d84ac143b7501",
+      "zero_sum_5_blocks": 84
+    },
+    {
+      "case_id": "class_05",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 596,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": 0.40824829046386296,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "0",
+        "0",
+        "1/6"
+      ],
+      "ratio_expression": "(1/6)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2244,
+      "row_orbit_representatives": 99,
+      "row_orbit_weight_histogram": {
+        "12": 11,
+        "24": 88
+      },
+      "row_representative_sha256": "609d7b37a14975ceee0ffbf51a3044a0b247ff974ce50222e7dcf1956e2e3084",
+      "row_resolution_sha256": "227b3c2ec2b92a060e2a7b525d10856818d92e942d512613948ac1289d561272",
+      "row_resolutions": 2244,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "1669f89c52ff83d3859469dfdd0d677e2991481eb3b43f375c58703d8383c2eb",
+      "zero_sum_5_blocks": 84
+    },
+    {
+      "case_id": "class_07",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 3564,
+        "1": 312,
+        "2": 6
+      },
+      "elapsed_ms": 7462,
+      "obstruction_transcript_sha256": "82ceba6cb14614c6f7548978734f86fb94a172850abc9b557a022d51da9f704e",
+      "orthogonal_resolution_pairs": 3882,
+      "pass": true,
+      "ratio_approx": 0.7071067811865476,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "ratio_expression": "(1/2)*sqrt(2)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 6,
+      "row_orbit_mass": 28818,
+      "row_orbit_representatives": 1235,
+      "row_orbit_weight_histogram": {
+        "12": 62,
+        "24": 1169,
+        "3": 2,
+        "6": 2
+      },
+      "row_representative_sha256": "7b63d8adf1866fb04254b49680714a8ab443cfe688c8b88c5ab4c4a361981956",
+      "row_resolution_sha256": "c6c8a420a40e2f7f42ef1f50c83016df99360d3e9173546aa932e304b86e1a42",
+      "row_resolutions": 28818,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 324,
+      "zero_sum_4_block_sha256": "19c27ee03563109e4a755e26368808aacf16d2a9f90b924386802a2874bcdb74",
+      "zero_sum_4_blocks": 102,
+      "zero_sum_5_block_sha256": "896aa72ed11996418573ee5ce832760fd6b6be195af71957e0e9399029a3c9cc",
+      "zero_sum_5_blocks": 252
+    },
+    {
+      "case_id": "class_09",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 704
+      },
+      "elapsed_ms": 796,
+      "obstruction_transcript_sha256": "7dd2dd15c903159bd7ec9baf22ee1b9e6130bf50097c1dc481f1ff1bfe377853",
+      "orthogonal_resolution_pairs": 704,
+      "pass": true,
+      "ratio_approx": 0.8965754721680539,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "3/2",
+        "0",
+        "-1/2"
+      ],
+      "ratio_expression": "(3/2)*sqrt(2) + (-1/2)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 3060,
+      "row_orbit_representatives": 135,
+      "row_orbit_weight_histogram": {
+        "12": 15,
+        "24": 120
+      },
+      "row_representative_sha256": "e7a15ed53b533f18b054faeb86e80aead541061ec250dabfab87e2affeeed261",
+      "row_resolution_sha256": "41d011c56eef620f5a4873e4e0bd653a8df4a14d1606ddcf8383a8654070f9b4",
+      "row_resolutions": 3060,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "d65149e29657dfd90ab6f3631ab7a0a3fda4dc4bbc607a2b66007abb53982cbb",
+      "zero_sum_4_blocks": 78,
+      "zero_sum_5_block_sha256": "1eda05309bf43a444bfc22577b66deebfa44eca05a258f392cfeaad4f2eb26ea",
+      "zero_sum_5_blocks": 108
+    },
+    {
+      "case_id": "class_10",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 587,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": 0.9659258262890682,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": [
+        "0",
+        "1/4",
+        "0",
+        "1/4"
+      ],
+      "ratio_expression": "(1/4)*sqrt(2) + (1/4)*sqrt(6)",
+      "ratio_role": "negative_reciprocal_representative",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2235,
+      "row_orbit_representatives": 99,
+      "row_orbit_weight_histogram": {
+        "12": 10,
+        "24": 88,
+        "3": 1
+      },
+      "row_representative_sha256": "a81602b5f0e9a2401630446a388120f1f22e3714a3897736b5fcffc519b8ef7c",
+      "row_resolution_sha256": "33f4d305081ee8e46e8c6c61d8f373bf275e0532425118e60bc0a9663bd5f10f",
+      "row_resolutions": 2235,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "05c12e005fb34ef71affa1a438ae6e4bb6d4411265716320f146394c05cd2198",
+      "zero_sum_5_blocks": 84
+    },
+    {
+      "case_id": "generic",
+      "compatible_main_anti_matching_pairs": 0,
+      "diagonal_matching_count_histogram": {
+        "0": 648
+      },
+      "elapsed_ms": 565,
+      "obstruction_transcript_sha256": "3da658e427d8925b1b86494f1c420ea652143d46b88415fc9ba10dabf1c55ec9",
+      "orthogonal_resolution_pairs": 648,
+      "pass": true,
+      "ratio_approx": null,
+      "ratio_coefficients_basis_1_sqrt2_sqrt3_sqrt6": null,
+      "ratio_expression": "GENERIC",
+      "ratio_role": "generic_all_nonexceptional",
+      "relative_matching_pair_checks": 0,
+      "row_orbit_mass": 2160,
+      "row_orbit_representatives": 94,
+      "row_orbit_weight_histogram": {
+        "12": 8,
+        "24": 86
+      },
+      "row_representative_sha256": "2aaffafa37fec455a57a120834262b5b0ac8bf80d6ddac25916b5af117429c54",
+      "row_resolution_sha256": "899742d538e0300d2b09d8a9047e1cf533ab0ce993c128e2d7cda0f06f0123d2",
+      "row_resolutions": 2160,
+      "solution_exists": false,
+      "valid_single_diagonal_matchings": 0,
+      "zero_sum_4_block_sha256": "df541fc3a1aa32ad3c85a1331f255cf4bcc18335f46a6f49c79292183e052872",
+      "zero_sum_4_blocks": 66,
+      "zero_sum_5_block_sha256": "fa12faf09dc5159ce6f95ccc742c2122821d295699e2fc46f617afdf5df397fe",
+      "zero_sum_5_blocks": 72
+    }
+  ],
+  "pass": true,
+  "positive_e06_controls": {
+    "(-1/2)*sqrt(2) + (1/2)*sqrt(6)": true,
+    "(1/3)*sqrt(6)": true
+  },
+  "provenance": {
+    "backend": "quartic split-sum candidate enumeration, exact-cover row/column resolutions, perfect-matching diagonal obstruction",
+    "checker_path": "scripts/p46_e07_i2_negative.py",
+    "checker_sha256": "4b38e6105085e01354a030ea37dccd2854468286dec42f32d04af42c3808012a",
+    "command": "python -X utf8 -B scripts/p46_e07_i2_negative.py --write-receipt",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "source_locks_data_only": {
+      "classify_i2_12_two_length.py": "727896879e97c3291c431cf09f703f15bcba8569f95e6f3fc6c852b1746fb966",
+      "i2_12_two_length_classification.json": "79c8d10c11c349f58357d530a9ce96149e037ed338710e2ef5bd1765d8e98f4f",
+      "verify_i2_12_classification_bundle.py": "1d2f0c25ba6841becb0ac41ee2485fcb6c2f44bbee98f48fa17cdb98b216873a"
+    },
+    "source_package_files_imported": [],
+    "source_package_files_read_at_runtime": [],
+    "third_party_packages": []
+  },
+  "reciprocal_class_catalog": [
+    {
+      "class_id": "class_01",
+      "reciprocal_coefficients": [
+        "0",
+        "2",
+        "0",
+        "1"
+      ],
+      "reciprocal_expression": "(2)*sqrt(2) + sqrt(6)",
+      "representative_approx": 0.1894686909815062,
+      "representative_coefficients": [
+        "0",
+        "1",
+        "0",
+        "-1/2"
+      ],
+      "representative_expression": "sqrt(2) + (-1/2)*sqrt(6)",
+      "special_4_subsets_per_ratio": 0,
+      "special_5_subsets_per_ratio": 12,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 66,
+      "total_zero_5_blocks": 84
+    },
+    {
+      "class_id": "class_02",
+      "reciprocal_coefficients": [
+        "0",
+        "1",
+        "0",
+        "1"
+      ],
+      "reciprocal_expression": "sqrt(2) + sqrt(6)",
+      "representative_approx": 0.2588190451025207,
+      "representative_coefficients": [
+        "0",
+        "-1/4",
+        "0",
+        "1/4"
+      ],
+      "representative_expression": "(-1/4)*sqrt(2) + (1/4)*sqrt(6)",
+      "special_4_subsets_per_ratio": 0,
+      "special_5_subsets_per_ratio": 12,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 66,
+      "total_zero_5_blocks": 84
+    },
+    {
+      "class_id": "class_03",
+      "reciprocal_coefficients": [
+        "0",
+        "3/2",
+        "0",
+        "1/2"
+      ],
+      "reciprocal_expression": "(3/2)*sqrt(2) + (1/2)*sqrt(6)",
+      "representative_approx": 0.2988584907226846,
+      "representative_coefficients": [
+        "0",
+        "1/2",
+        "0",
+        "-1/6"
+      ],
+      "representative_expression": "(1/2)*sqrt(2) + (-1/6)*sqrt(6)",
+      "special_4_subsets_per_ratio": 12,
+      "special_5_subsets_per_ratio": 36,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 78,
+      "total_zero_5_blocks": 108
+    },
+    {
+      "class_id": "class_04",
+      "reciprocal_coefficients": [
+        "0",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "reciprocal_expression": "sqrt(2) + (1/2)*sqrt(6)",
+      "representative_approx": 0.3789373819630124,
+      "representative_coefficients": [
+        "0",
+        "2",
+        "0",
+        "-1"
+      ],
+      "representative_expression": "(2)*sqrt(2) - sqrt(6)",
+      "special_4_subsets_per_ratio": 0,
+      "special_5_subsets_per_ratio": 12,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 66,
+      "total_zero_5_blocks": 84
+    },
+    {
+      "class_id": "class_05",
+      "reciprocal_coefficients": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "reciprocal_expression": "sqrt(6)",
+      "representative_approx": 0.40824829046386296,
+      "representative_coefficients": [
+        "0",
+        "0",
+        "0",
+        "1/6"
+      ],
+      "representative_expression": "(1/6)*sqrt(6)",
+      "special_4_subsets_per_ratio": 0,
+      "special_5_subsets_per_ratio": 12,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 66,
+      "total_zero_5_blocks": 84
+    },
+    {
+      "class_id": "class_06",
+      "reciprocal_coefficients": [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "reciprocal_expression": "(1/2)*sqrt(2) + (1/2)*sqrt(6)",
+      "representative_approx": 0.5176380902050414,
+      "representative_coefficients": [
+        "0",
+        "-1/2",
+        "0",
+        "1/2"
+      ],
+      "representative_expression": "(-1/2)*sqrt(2) + (1/2)*sqrt(6)",
+      "special_4_subsets_per_ratio": 72,
+      "special_5_subsets_per_ratio": 312,
+      "status": "POSITIVE_E06",
+      "total_zero_4_blocks": 138,
+      "total_zero_5_blocks": 384
+    },
+    {
+      "class_id": "class_07",
+      "reciprocal_coefficients": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "reciprocal_expression": "sqrt(2)",
+      "representative_approx": 0.7071067811865476,
+      "representative_coefficients": [
+        "0",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "representative_expression": "(1/2)*sqrt(2)",
+      "special_4_subsets_per_ratio": 36,
+      "special_5_subsets_per_ratio": 180,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 102,
+      "total_zero_5_blocks": 252
+    },
+    {
+      "class_id": "class_08",
+      "reciprocal_coefficients": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "reciprocal_expression": "(1/2)*sqrt(6)",
+      "representative_approx": 0.8164965809277259,
+      "representative_coefficients": [
+        "0",
+        "0",
+        "0",
+        "1/3"
+      ],
+      "representative_expression": "(1/3)*sqrt(6)",
+      "special_4_subsets_per_ratio": 12,
+      "special_5_subsets_per_ratio": 24,
+      "status": "POSITIVE_E06",
+      "total_zero_4_blocks": 78,
+      "total_zero_5_blocks": 96
+    },
+    {
+      "class_id": "class_09",
+      "reciprocal_coefficients": [
+        "0",
+        "1/2",
+        "0",
+        "1/6"
+      ],
+      "reciprocal_expression": "(1/2)*sqrt(2) + (1/6)*sqrt(6)",
+      "representative_approx": 0.8965754721680539,
+      "representative_coefficients": [
+        "0",
+        "3/2",
+        "0",
+        "-1/2"
+      ],
+      "representative_expression": "(3/2)*sqrt(2) + (-1/2)*sqrt(6)",
+      "special_4_subsets_per_ratio": 12,
+      "special_5_subsets_per_ratio": 36,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 78,
+      "total_zero_5_blocks": 108
+    },
+    {
+      "class_id": "class_10",
+      "reciprocal_coefficients": [
+        "0",
+        "-1",
+        "0",
+        "1"
+      ],
+      "reciprocal_expression": "-sqrt(2) + sqrt(6)",
+      "representative_approx": 0.9659258262890682,
+      "representative_coefficients": [
+        "0",
+        "1/4",
+        "0",
+        "1/4"
+      ],
+      "representative_expression": "(1/4)*sqrt(2) + (1/4)*sqrt(6)",
+      "special_4_subsets_per_ratio": 0,
+      "special_5_subsets_per_ratio": 12,
+      "status": "NEGATIVE_E07",
+      "total_zero_4_blocks": 66,
+      "total_zero_5_blocks": 84
+    }
+  ],
+  "schema": "p46_e07_i2_negative_generic_v1",
+  "scope": {
+    "claim": "eight exceptional negative reciprocal classes plus the generic/equal-length block hypergraph have no root-magic 5x5 square",
+    "not_claimed": [
+      "novelty or priority",
+      "positive-solution orbit classification",
+      "public or publication readiness"
+    ],
+    "positive_dependency": "P46-E06 supplies exact existence for the other two reciprocal classes"
+  },
+  "started_at_utc_unix": 1786153126.1056538,
+  "status": "PASS"
+}

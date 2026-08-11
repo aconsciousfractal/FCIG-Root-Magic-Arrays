@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "all_independent_actions_are_isometries": true,
+    "all_primary_comparisons": true,
+    "independent_grid_group_order": true,
+    "independent_resolution_counts": true,
+    "independent_simple_basis_action_order": true,
+    "independent_zero_block_counts": true,
+    "mutation_controls": true,
+    "normal_form_profiles_are_three": true,
+    "normal_form_union_equals_rebuilt_universe_as_sets": true,
+    "normal_forms_are_root_magic": true,
+    "reconciles_e05_independent_digest": true,
+    "three_disjoint_free_orbits": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e18_s8c_d4_orbit_structure_verify.py --write-receipt",
+  "decision": "PASS_INDEPENDENT_D4_THREE_NORMAL_FORM_VERIFY",
+  "elapsed_ms": 47090,
+  "environment": {
+    "arithmetic": "exact integer roots, frozenset relations and finite permutations",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E18-VERIFY",
+  "finished_utc": "2026-08-10T23:38:28.527206+00:00",
+  "independent_results": {
+    "complete_universe_sha256": "aa868af433474a2446c90c1d7d65b53cd2cbcb44fe76c604a8a994bb4d807cbf",
+    "complete_universe_size": 110592,
+    "exact_set_equality": true,
+    "grid_group_order": 32,
+    "joint_orbit_sizes": [
+      36864,
+      36864,
+      36864
+    ],
+    "normal_form_profiles": [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "value_group_order": 1152
+  },
+  "inputs": {
+    "checker": "scripts/p46_e18_s8c_d4_orbit_structure_verify.py",
+    "checker_sha256": "347d1263bdb3f8fe73c7d078e299b69cc52c4e539f92eaf36bcd2171c5d04184",
+    "e05_implementations_imported": false,
+    "e05_verification_receipt": "reports/P46_E05_D4_INDEPENDENT_VERIFY.json",
+    "e05_verification_receipt_sha256": "fddccaeff1ed359faebdae100b08628ee81f19c7fb728f46286a53de0e674347",
+    "primary_receipt": "reports/P46_E18_S8C_D4_STRUCTURAL_ORBITS.json",
+    "primary_receipt_sha256": "5cd46555310376ff17e11d21ec0b1f2f805931d9b488ef121c490523be41e46d",
+    "producer_imported": false
+  },
+  "mutation_checks": {
+    "cardinality_only_substitute_rejected": true,
+    "duplicate_cell_grid_action_rejected": true,
+    "missing_normal_form_fails_set_equality": true,
+    "tampered_orbit_count_rejected": true,
+    "tampered_orbit_sizes_rejected": true,
+    "tampered_profiles_rejected": true
+  },
+  "non_claims": [
+    "a hand-only proof",
+    "unrestricted D4 affine extremality",
+    "novelty, priority or firstness",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "primary_comparisons": {
+    "joint_orbit_count": true,
+    "joint_orbit_sizes": true,
+    "normal_form_profiles": true,
+    "normal_forms": true,
+    "primary_pass": true,
+    "primary_schema": true,
+    "universe_digest": true,
+    "universe_size": true
+  },
+  "project_id": "P46",
+  "route_id": "S8C",
+  "schema": "p46.e18.s8c_d4_structural_orbits_independent_verify.v1",
+  "scope": "Independent reconstruction of the complete D4 root-magic universe and exact equality with the union of three frozen normal-form orbits.",
+  "started_utc": "2026-08-10T23:37:41.436509+00:00",
+  "status": "PASS"
+}

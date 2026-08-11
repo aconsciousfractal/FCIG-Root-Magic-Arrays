@@ -1,0 +1,1130 @@
+{
+  "checks": {
+    "ag23_line_family": true,
+    "agl23_corollary_has_432_distinct_maximizers": true,
+    "all_maximizer_fingerprints_3311": true,
+    "assignments_exactly_8_factorial": true,
+    "b2_root_system": true,
+    "direction_profile_mass": true,
+    "fingerprint_histogram_matches_frozen_target": true,
+    "gl23_has_order_48": true,
+    "maximizer_and_gl_digests_equal": true,
+    "maximizers_equal_gl23_as_sets": true,
+    "maximizers_exactly_48": true,
+    "maximum_is_8": true,
+    "mutation_controls": true,
+    "z_equals_7_absent": true,
+    "z_histogram_matches_frozen_target": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e04_b2_extremality.py --write-receipt",
+  "completed_at_utc": "2026-08-07T21:53:29.226245Z",
+  "elapsed_ms": 1079,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "evidence_class": "exact finite enumeration",
+  "experiment_id": "P46-E04",
+  "implementation_boundary": {
+    "checker_sha256": "170a64dfcff4049a4a7b497b1e27d3bea4c6abfb3591ac897b2871200a5d33e1",
+    "independent_verifier": "scripts/p46_e04_b2_verify.py",
+    "line_generation": "projective normal forms n dot x = c",
+    "root_realization": "B2 simple-root coordinates",
+    "source_package_files_read_at_runtime": [],
+    "source_package_imports": [],
+    "zero_test": "ordinary integer vector equality"
+  },
+  "mutation_checks": {
+    "duplicate_root_assignment_rejected": true,
+    "missing_affine_line_rejected": true,
+    "modulo_3_trap_rejected": true,
+    "mutated_root_carrier_rejected": true
+  },
+  "non_claims": [
+    "No agent-approved claim promotion or public theorem.",
+    "No novelty, priority, or firstness conclusion.",
+    "No extremality statement for D4, F4, H4, or general q.",
+    "No modulo-3 line-sum surrogate is accepted."
+  ],
+  "pass": true,
+  "results": {
+    "absent_z_values_below_maximum": [
+      7
+    ],
+    "direction_fingerprint_histogram": [
+      {
+        "count": 13440,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 14016,
+        "profile": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 8640,
+        "profile": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 2688,
+        "profile": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 432,
+        "profile": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 192,
+        "profile": [
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 384,
+        "profile": [
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 384,
+        "profile": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 96,
+        "profile": [
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 48,
+        "profile": [
+          3,
+          3,
+          1,
+          1
+        ]
+      }
+    ],
+    "direction_order_by_normal": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "exact_z_histogram": {
+      "0": 13440,
+      "1": 14016,
+      "2": 8640,
+      "3": 2880,
+      "4": 816,
+      "5": 384,
+      "6": 96,
+      "8": 48
+    },
+    "full_9_factorial_corollary": {
+      "agl23_maximizers_sha256": "cf2919ce1cb94557b2d66d333164a32b28a82844ee94ac05133580c7504a5435",
+      "assignments": 362880,
+      "exact_z_histogram": {
+        "0": 120960,
+        "1": 126144,
+        "2": 77760,
+        "3": 25920,
+        "4": 7344,
+        "5": 3456,
+        "6": 864,
+        "8": 432
+      },
+      "justification": "Translate the unique zero cell to the origin; this is a 9-to-1 partition preserving Z and the fingerprint.",
+      "maximizers_identified_with": "AGL(2,3) under the unique B2 lift modulo 3",
+      "number_of_maximizers": 432
+    },
+    "gl23_assignments_sha256": "b0e90921d5630a64d57ab64e162fe76260cc7874638790b0431db6a7a16662f5",
+    "gl23_matrices_row_major": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        1
+      ]
+    ],
+    "integer_vs_modulo_3_mismatches": 18000,
+    "labelled_direction_profile_histogram": [
+      {
+        "count": 13440,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 3504,
+        "profile": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 48,
+        "profile": [
+          0,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "count": 3504,
+        "profile": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 48,
+        "profile": [
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 3504,
+        "profile": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 672,
+        "profile": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 48,
+        "profile": [
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          0,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 3504,
+        "profile": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 672,
+        "profile": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 1440,
+        "profile": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 672,
+        "profile": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "count": 672,
+        "profile": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 432,
+        "profile": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 24,
+        "profile": [
+          1,
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "count": 24,
+        "profile": [
+          1,
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          1,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          1,
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 24,
+        "profile": [
+          1,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          1,
+          3,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 48,
+        "profile": [
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 32,
+        "profile": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 24,
+        "profile": [
+          3,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          3,
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          3,
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "count": 8,
+        "profile": [
+          3,
+          3,
+          1,
+          1
+        ]
+      }
+    ],
+    "maximizer_fingerprint": [
+      3,
+      3,
+      1,
+      1
+    ],
+    "maximizers_sha256": "b0e90921d5630a64d57ab64e162fe76260cc7874638790b0431db6a7a16662f5",
+    "maximum_z": 8,
+    "modulo_3_z_histogram_wrong_model": {
+      "0": 9216,
+      "1": 10368,
+      "12": 48,
+      "2": 10368,
+      "3": 7296,
+      "4": 1296,
+      "6": 1728
+    },
+    "normalized_assignments_checked": 40320,
+    "number_of_maximizers": 48
+  },
+  "schema": "p46.e04.b2_extremal_census.v1",
+  "scope": "All 8! bijections from AG(2,3) minus the fixed origin to the eight B2 roots in the simple-root basis; all 12 affine lines; integer ambient sums.",
+  "started_at_utc": "2026-08-07T21:53:28.147462Z",
+  "status": "PASS",
+  "universe": {
+    "affine_line_count": 12,
+    "b2_roots": [
+      [
+        -2,
+        -1
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "coefficient_domain": "Z^2",
+    "field": "F_3",
+    "nonzero_position_order": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "position_order": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "projective_normals": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# CPython 3.12 / Windows x86-64 E21 SAT runtime.
+# Install with --require-hashes as shown in REPRODUCE.md.
+python-sat==1.8.dev24 \
+    --hash=sha256:5f6bd2d3c2a6fb5028e051c90a681db7ff962867b85c273863d54d2d3b0bc949
+six==1.17.0 \
+    --hash=sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274

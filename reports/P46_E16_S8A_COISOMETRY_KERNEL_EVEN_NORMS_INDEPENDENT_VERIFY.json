@@ -1,0 +1,121 @@
+{
+  "checks": {
+    "carrier_moments_reconstructed": 4,
+    "constraint_projector_grams_inverted": 8,
+    "holdout_even_orders": 3,
+    "primary_even_orders_compared": 5,
+    "primary_receipt_hash_bound": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e16_s8a_coisometry_verify.py --write-receipt",
+  "decision": "PASS_INDEPENDENT_CONSTRAINT_PROJECTOR_AND_CARRIER_MOMENT_VERIFY",
+  "elapsed_ms": 7087,
+  "environment": {
+    "arithmetic": "fractions.Fraction and independent exact Q(phi) pairs",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E16-VERIFY",
+  "finished_utc": "2026-08-10T23:36:47.878283+00:00",
+  "holdout_even_cases": [
+    {
+      "constraint_gram_inverted": true,
+      "constraint_rows": 29,
+      "generic_multiplicity": 168,
+      "generic_squared_norm": "1013/1176",
+      "n": 14,
+      "one_diagonal_multiplicity": 28,
+      "one_diagonal_squared_norm": "39/49",
+      "trace": 167
+    },
+    {
+      "constraint_gram_inverted": true,
+      "constraint_rows": 33,
+      "generic_multiplicity": 224,
+      "generic_squared_norm": "787/896",
+      "n": 16,
+      "one_diagonal_multiplicity": 32,
+      "one_diagonal_squared_norm": "105/128",
+      "trace": 223
+    },
+    {
+      "constraint_gram_inverted": true,
+      "constraint_rows": 37,
+      "generic_multiplicity": 288,
+      "generic_squared_norm": "2311/2592",
+      "n": 18,
+      "one_diagonal_multiplicity": 36,
+      "one_diagonal_squared_norm": "68/81",
+      "trace": 287
+    }
+  ],
+  "inputs": {
+    "primary_receipt": "reports/P46_E16_S8A_COISOMETRY_KERNEL_EVEN_NORMS.json",
+    "primary_receipt_sha256": "217d74979f6fad918d9a2ea77f10297b9a876442d0fd1adaefe31dc8c2f17949",
+    "producer_module_imported": false,
+    "verifier": "scripts/p46_e16_s8a_coisometry_verify.py",
+    "verifier_sha256": "340bcdb3e1a1106f81d893e4ffa9d3f509c1025d5b8a1c5a4c71045970dacf1a"
+  },
+  "mutation_checks": {
+    "missing_even_case": true,
+    "wrong_carrier_constant": true,
+    "wrong_even_multiplicity": true,
+    "wrong_kernel_dimension": true
+  },
+  "non_claims": [
+    "formal proof",
+    "external independent reproduction",
+    "novelty or priority",
+    "reducible-carrier scalarity",
+    "completion of later mandatory routes"
+  ],
+  "pass": true,
+  "primary_comparisons": {
+    "carrier_moments": {
+      "all_pass": true,
+      "comparisons": {
+        "B2": true,
+        "D4": true,
+        "F4_scaled2": true,
+        "H4_scaled2": true
+      }
+    },
+    "even_cases": [
+      {
+        "method": "constraint-projector diagonal leverage",
+        "n": 4,
+        "pass": true
+      },
+      {
+        "method": "constraint-projector diagonal leverage",
+        "n": 6,
+        "pass": true
+      },
+      {
+        "method": "constraint-projector diagonal leverage",
+        "n": 8,
+        "pass": true
+      },
+      {
+        "method": "constraint-projector diagonal leverage",
+        "n": 10,
+        "pass": true
+      },
+      {
+        "method": "constraint-projector diagonal leverage",
+        "n": 12,
+        "pass": true
+      }
+    ],
+    "kernel_dimension_formula_all_carriers": true,
+    "primary_shape_valid": true
+  },
+  "project_id": "P46",
+  "route_id": "S8A",
+  "schema": "p46.e16.s8a_coisometry_kernel_even_norms_independent_verify.v1",
+  "scope": "Independent exact verification of the E16 finite proof edges; the written proof remains authority for the all-order and all-array theorem.",
+  "started_utc": "2026-08-10T23:36:40.790483+00:00",
+  "status": "PASS"
+}

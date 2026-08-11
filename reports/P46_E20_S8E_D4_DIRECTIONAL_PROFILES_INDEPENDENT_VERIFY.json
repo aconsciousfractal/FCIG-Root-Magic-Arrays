@@ -1,0 +1,1436 @@
+{
+  "backend": "frozenset zero blocks; Aut(D4) from simple-basis Gram images; affine lines from subgroup cosets; independent weighted scan",
+  "checks": {
+    "all_primary_comparisons": true,
+    "independent_carrier_and_universe_counts": true,
+    "independent_fifteen_trace_orbits": true,
+    "independent_four_profiles": true,
+    "independent_group_orders": true,
+    "independent_nine_maximizer_trace_orbits": true,
+    "independent_two_maximizer_profiles": true,
+    "mutation_controls": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e20_s8e_d4_directional_profiles_verify.py --write-receipt",
+  "decision": "PASS_INDEPENDENT_D4_DIRECTIONAL_TRACE_RECONSTRUCTION",
+  "elapsed_ms": 89344,
+  "environment": {
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E20-VERIFY",
+  "finished_utc": "2026-08-10T23:41:06.767704+00:00",
+  "independent_results": {
+    "counts": {
+      "aut": 1152,
+      "normalized_labelings": 467140608,
+      "representative_orderings": 447552,
+      "representative_pairs": 777,
+      "resolutions": 171216,
+      "roots": 24,
+      "row_orbits": 165,
+      "z4": 138,
+      "z5": 384
+    },
+    "geometry_histogram": {
+      "no_extra_zero_lines": 435142656,
+      "one_centred_line": 10653696,
+      "one_off_centre_line": 20606976,
+      "two_parallel_adjacent_55": 36864,
+      "two_parallel_centre_plus_off_centre_45": 129024,
+      "two_parallel_centre_plus_off_centre_54": 129024,
+      "two_parallel_opposite_55": 73728,
+      "two_transverse_centre_44": 294912,
+      "two_transverse_generic_55": 73728
+    },
+    "group_orders": {
+      "AutD4": 1152,
+      "K": 32,
+      "joint": 36864
+    },
+    "profile_catalog": [
+      {
+        "agl_orbits": 13598208,
+        "extra_zero_lines": 0,
+        "full_restricted_labelings": 163178496000,
+        "maximizer": false,
+        "normalized_labelings": 435142656,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "z": 10
+      },
+      {
+        "agl_orbits": 976896,
+        "extra_zero_lines": 1,
+        "full_restricted_labelings": 11722752000,
+        "maximizer": false,
+        "normalized_labelings": 31260672,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "z": 11
+      },
+      {
+        "agl_orbits": 11520,
+        "extra_zero_lines": 2,
+        "full_restricted_labelings": 138240000,
+        "maximizer": true,
+        "normalized_labelings": 368640,
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ],
+        "z": 12
+      },
+      {
+        "agl_orbits": 11520,
+        "extra_zero_lines": 2,
+        "full_restricted_labelings": 138240000,
+        "maximizer": true,
+        "normalized_labelings": 368640,
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "z": 12
+      }
+    ],
+    "trace_catalog_core": [
+      {
+        "agl_orbits": 13598208,
+        "blocks": [],
+        "canonical_decorated_trace": [],
+        "full_restricted_labelings": 163178496000,
+        "normalized_labelings": 435142656,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "geometry": "empty",
+          "line_indices": []
+        },
+        "trace_id": "P10_EMPTY",
+        "trace_orbit_size_in_K_times_AutD4": 1,
+        "trace_stabilizer_order_in_K_times_AutD4": 36864
+      },
+      {
+        "agl_orbits": 50688,
+        "blocks": [
+          {
+            "antipodal_pairs": 2,
+            "inner_product_histogram": {
+              "-1": 2,
+              "-2": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 2,
+            "root_indices": [
+              3,
+              8,
+              15,
+              20
+            ],
+            "size": 4,
+            "type": "N4N"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 608256000,
+        "normalized_labelings": 1622016,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true
+          ],
+          "geometry": "centred",
+          "line_indices": [
+            21
+          ],
+          "offsets_from_centre_line": [
+            0
+          ],
+          "slopes": [
+            3
+          ]
+        },
+        "trace_id": "P11_CENTER_N4N",
+        "trace_orbit_size_in_K_times_AutD4": 192,
+        "trace_stabilizer_order_in_K_times_AutD4": 192
+      },
+      {
+        "agl_orbits": 55296,
+        "blocks": [
+          {
+            "antipodal_pairs": 2,
+            "inner_product_histogram": {
+              "-2": 2,
+              "0": 4
+            },
+            "primitive": false,
+            "rank": 2,
+            "root_indices": [
+              4,
+              8,
+              15,
+              19
+            ],
+            "size": 4,
+            "type": "N4O"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 663552000,
+        "normalized_labelings": 1769472,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true
+          ],
+          "geometry": "centred",
+          "line_indices": [
+            29
+          ],
+          "offsets_from_centre_line": [
+            0
+          ],
+          "slopes": [
+            4
+          ]
+        },
+        "trace_id": "P11_CENTER_N4O",
+        "trace_orbit_size_in_K_times_AutD4": 72,
+        "trace_stabilizer_order_in_K_times_AutD4": 512
+      },
+      {
+        "agl_orbits": 226944,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 4,
+              "0": 2
+            },
+            "primitive": true,
+            "rank": 3,
+            "root_indices": [
+              5,
+              7,
+              13,
+              19
+            ],
+            "size": 4,
+            "type": "P4"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 2723328000,
+        "normalized_labelings": 7262208,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true
+          ],
+          "geometry": "centred",
+          "line_indices": [
+            18
+          ],
+          "offsets_from_centre_line": [
+            0
+          ],
+          "slopes": [
+            2
+          ]
+        },
+        "trace_id": "P11_CENTER_P4",
+        "trace_orbit_size_in_K_times_AutD4": 288,
+        "trace_stabilizer_order_in_K_times_AutD4": 128
+      },
+      {
+        "agl_orbits": 274176,
+        "blocks": [
+          {
+            "antipodal_pairs": 1,
+            "inner_product_histogram": {
+              "-1": 5,
+              "-2": 1,
+              "0": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 3,
+            "root_indices": [
+              2,
+              8,
+              9,
+              14,
+              23
+            ],
+            "size": 5,
+            "type": "N5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              0
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 3290112000,
+        "normalized_labelings": 8773632,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false
+          ],
+          "geometry": "off_centre",
+          "line_indices": [
+            14
+          ],
+          "offsets_from_centre_line": [
+            4
+          ],
+          "slopes": [
+            1
+          ]
+        },
+        "trace_id": "P11_OFFCENTER_N5",
+        "trace_orbit_size_in_K_times_AutD4": 4608,
+        "trace_stabilizer_order_in_K_times_AutD4": 8
+      },
+      {
+        "agl_orbits": 369792,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              0,
+              12,
+              14,
+              16,
+              18
+            ],
+            "size": 5,
+            "type": "P5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              6
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 4437504000,
+        "normalized_labelings": 11833344,
+        "pair_cross_inner_product_histogram": null,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false
+          ],
+          "geometry": "off_centre",
+          "line_indices": [
+            13
+          ],
+          "offsets_from_centre_line": [
+            3
+          ],
+          "slopes": [
+            1
+          ]
+        },
+        "trace_id": "P11_OFFCENTER_P5",
+        "trace_orbit_size_in_K_times_AutD4": 1536,
+        "trace_stabilizer_order_in_K_times_AutD4": 24
+      },
+      {
+        "agl_orbits": 2304,
+        "blocks": [
+          {
+            "antipodal_pairs": 2,
+            "inner_product_histogram": {
+              "-1": 2,
+              "-2": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 2,
+            "root_indices": [
+              3,
+              8,
+              15,
+              20
+            ],
+            "size": 4,
+            "type": "N4N"
+          },
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              2,
+              6,
+              13,
+              14,
+              22
+            ],
+            "size": 5,
+            "type": "P5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            11,
+            [
+              5,
+              202
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 27648000,
+        "normalized_labelings": 73728,
+        "pair_cross_inner_product_histogram": {
+          "-1": 6,
+          "0": 8,
+          "1": 6
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true,
+            false
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            18,
+            19
+          ],
+          "offset_relation": "centre_plus_off_centre",
+          "offsets_from_centre_line": [
+            0,
+            1
+          ],
+          "slopes": [
+            2,
+            2
+          ]
+        },
+        "trace_id": "P12P_CENTER_OFF_N4N_P5",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 3456,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 4,
+              "0": 2
+            },
+            "primitive": true,
+            "rank": 3,
+            "root_indices": [
+              2,
+              9,
+              16,
+              19
+            ],
+            "size": 4,
+            "type": "P4"
+          },
+          {
+            "antipodal_pairs": 1,
+            "inner_product_histogram": {
+              "-1": 5,
+              "-2": 1,
+              "0": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 3,
+            "root_indices": [
+              0,
+              8,
+              14,
+              15,
+              22
+            ],
+            "size": 5,
+            "type": "N5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              5,
+              148
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 41472000,
+        "normalized_labelings": 110592,
+        "pair_cross_inner_product_histogram": {
+          "-1": 5,
+          "-2": 1,
+          "0": 7,
+          "1": 7
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true,
+            false
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            10,
+            13
+          ],
+          "offset_relation": "centre_plus_off_centre",
+          "offsets_from_centre_line": [
+            0,
+            3
+          ],
+          "slopes": [
+            1,
+            1
+          ]
+        },
+        "trace_id": "P12P_CENTER_OFF_P4_N5_R1",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 2304,
+        "blocks": [
+          {
+            "antipodal_pairs": 1,
+            "inner_product_histogram": {
+              "-1": 5,
+              "-2": 1,
+              "0": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 3,
+            "root_indices": [
+              3,
+              7,
+              8,
+              15,
+              23
+            ],
+            "size": 5,
+            "type": "N5"
+          },
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 4,
+              "0": 2
+            },
+            "primitive": true,
+            "rank": 3,
+            "root_indices": [
+              2,
+              11,
+              17,
+              18
+            ],
+            "size": 4,
+            "type": "P4"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              5,
+              184
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 27648000,
+        "normalized_labelings": 73728,
+        "pair_cross_inner_product_histogram": {
+          "-1": 8,
+          "0": 4,
+          "1": 8
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false,
+            true
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            17,
+            18
+          ],
+          "offset_relation": "centre_plus_off_centre",
+          "offsets_from_centre_line": [
+            4,
+            0
+          ],
+          "slopes": [
+            2,
+            2
+          ]
+        },
+        "trace_id": "P12P_CENTER_OFF_P4_N5_R2",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 1152,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              2,
+              6,
+              13,
+              14,
+              22
+            ],
+            "size": 5,
+            "type": "P5"
+          },
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              1,
+              8,
+              12,
+              16,
+              20
+            ],
+            "size": 5,
+            "type": "P5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            12,
+            [
+              5,
+              297
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 13824000,
+        "normalized_labelings": 36864,
+        "pair_cross_inner_product_histogram": {
+          "-1": 8,
+          "-2": 1,
+          "0": 6,
+          "1": 10
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false,
+            false
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            11,
+            12
+          ],
+          "offset_relation": "adjacent",
+          "offsets_from_centre_line": [
+            1,
+            2
+          ],
+          "slopes": [
+            1,
+            1
+          ]
+        },
+        "trace_id": "P12P_OFF_OFF_ADJACENT_P5_P5",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 1152,
+        "blocks": [
+          {
+            "antipodal_pairs": 1,
+            "inner_product_histogram": {
+              "-1": 5,
+              "-2": 1,
+              "0": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 3,
+            "root_indices": [
+              1,
+              3,
+              17,
+              18,
+              20
+            ],
+            "size": 5,
+            "type": "N5"
+          },
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              2,
+              6,
+              13,
+              14,
+              22
+            ],
+            "size": 5,
+            "type": "P5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            14,
+            [
+              5,
+              218
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 13824000,
+        "normalized_labelings": 36864,
+        "pair_cross_inner_product_histogram": {
+          "-1": 5,
+          "-2": 2,
+          "0": 9,
+          "1": 9
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false,
+            false
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            11,
+            14
+          ],
+          "offset_relation": "opposite",
+          "offsets_from_centre_line": [
+            1,
+            4
+          ],
+          "slopes": [
+            1,
+            1
+          ]
+        },
+        "trace_id": "P12P_OFF_OFF_OPPOSITE_N5_P5",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 1152,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              1,
+              5,
+              9,
+              20,
+              21
+            ],
+            "size": 5,
+            "type": "P5"
+          },
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              3,
+              4,
+              10,
+              18,
+              23
+            ],
+            "size": 5,
+            "type": "P5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              6
+            ]
+          ],
+          [
+            14,
+            [
+              5,
+              167
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 13824000,
+        "normalized_labelings": 36864,
+        "pair_cross_inner_product_histogram": {
+          "-1": 7,
+          "-2": 2,
+          "0": 5,
+          "1": 11
+        },
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false,
+            false
+          ],
+          "geometry": "parallel",
+          "line_indices": [
+            20,
+            22
+          ],
+          "offset_relation": "opposite",
+          "offsets_from_centre_line": [
+            4,
+            1
+          ],
+          "slopes": [
+            3,
+            3
+          ]
+        },
+        "trace_id": "P12P_OFF_OFF_OPPOSITE_P5_P5",
+        "trace_orbit_size_in_K_times_AutD4": 9216,
+        "trace_stabilizer_order_in_K_times_AutD4": 4
+      },
+      {
+        "agl_orbits": 2304,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 4,
+              "0": 2
+            },
+            "primitive": true,
+            "rank": 3,
+            "root_indices": [
+              2,
+              13,
+              14,
+              18
+            ],
+            "size": 4,
+            "type": "P4"
+          },
+          {
+            "antipodal_pairs": 2,
+            "inner_product_histogram": {
+              "-1": 2,
+              "-2": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 2,
+            "root_indices": [
+              3,
+              8,
+              15,
+              20
+            ],
+            "size": 4,
+            "type": "N4N"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            18,
+            [
+              4,
+              60
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 27648000,
+        "normalized_labelings": 73728,
+        "pair_cross_inner_product_histogram": {
+          "-1": 6,
+          "0": 4,
+          "1": 6
+        },
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true,
+            true
+          ],
+          "direction_relation": "adjacent",
+          "geometry": "transverse",
+          "intersection_locus": "centre",
+          "intersection_point": [
+            2,
+            2
+          ],
+          "line_indices": [
+            21,
+            29
+          ],
+          "offsets_from_centre_line": [
+            0,
+            0
+          ],
+          "slopes": [
+            3,
+            4
+          ]
+        },
+        "trace_id": "P12X_CENTER_ADJACENT_P4_N4N",
+        "trace_orbit_size_in_K_times_AutD4": 4608,
+        "trace_stabilizer_order_in_K_times_AutD4": 8
+      },
+      {
+        "agl_orbits": 6912,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 4,
+              "0": 2
+            },
+            "primitive": true,
+            "rank": 3,
+            "root_indices": [
+              2,
+              11,
+              17,
+              18
+            ],
+            "size": 4,
+            "type": "P4"
+          },
+          {
+            "antipodal_pairs": 2,
+            "inner_product_histogram": {
+              "-2": 2,
+              "0": 4
+            },
+            "primitive": false,
+            "rank": 2,
+            "root_indices": [
+              4,
+              8,
+              15,
+              19
+            ],
+            "size": 4,
+            "type": "N4O"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            10,
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            29,
+            [
+              4,
+              27
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 82944000,
+        "normalized_labelings": 221184,
+        "pair_cross_inner_product_histogram": {
+          "-1": 8,
+          "1": 8
+        },
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            true,
+            true
+          ],
+          "direction_relation": "opposite",
+          "geometry": "transverse",
+          "intersection_locus": "centre",
+          "intersection_point": [
+            2,
+            2
+          ],
+          "line_indices": [
+            18,
+            21
+          ],
+          "offsets_from_centre_line": [
+            0,
+            0
+          ],
+          "slopes": [
+            2,
+            3
+          ]
+        },
+        "trace_id": "P12X_CENTER_OPPOSITE_P4_N4O",
+        "trace_orbit_size_in_K_times_AutD4": 288,
+        "trace_stabilizer_order_in_K_times_AutD4": 128
+      },
+      {
+        "agl_orbits": 2304,
+        "blocks": [
+          {
+            "antipodal_pairs": 0,
+            "inner_product_histogram": {
+              "-1": 6,
+              "0": 3,
+              "1": 1
+            },
+            "primitive": true,
+            "rank": 4,
+            "root_indices": [
+              0,
+              12,
+              14,
+              16,
+              18
+            ],
+            "size": 5,
+            "type": "P5"
+          },
+          {
+            "antipodal_pairs": 1,
+            "inner_product_histogram": {
+              "-1": 5,
+              "-2": 1,
+              "0": 2,
+              "1": 2
+            },
+            "primitive": false,
+            "rank": 3,
+            "root_indices": [
+              1,
+              11,
+              12,
+              13,
+              20
+            ],
+            "size": 5,
+            "type": "N5"
+          }
+        ],
+        "canonical_decorated_trace": [
+          [
+            11,
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            17,
+            [
+              5,
+              35
+            ]
+          ]
+        ],
+        "full_restricted_labelings": 27648000,
+        "normalized_labelings": 73728,
+        "pair_cross_inner_product_histogram": {
+          "-1": 7,
+          "-2": 1,
+          "0": 9,
+          "1": 7,
+          "2": 1
+        },
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ],
+        "support": {
+          "centred_flags": [
+            false,
+            false
+          ],
+          "direction_relation": "adjacent",
+          "geometry": "transverse",
+          "intersection_locus": "generic",
+          "intersection_point": [
+            0,
+            3
+          ],
+          "line_indices": [
+            13,
+            23
+          ],
+          "offsets_from_centre_line": [
+            3,
+            2
+          ],
+          "slopes": [
+            1,
+            3
+          ]
+        },
+        "trace_id": "P12X_OFFCENTER_GENERIC_N5_P5",
+        "trace_orbit_size_in_K_times_AutD4": 36864,
+        "trace_stabilizer_order_in_K_times_AutD4": 1
+      }
+    ],
+    "trace_catalog_core_sha256": "437dd0f6122c6013ccec33554ce27407bd1a4e70f171298534e7435d35be923d",
+    "trace_types_by_profile": [
+      {
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trace_orbits": 1
+      },
+      {
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ],
+        "trace_orbits": 5
+      },
+      {
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ],
+        "trace_orbits": 3
+      },
+      {
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ],
+        "trace_orbits": 6
+      }
+    ]
+  },
+  "inputs": {
+    "checker": "scripts/p46_e20_s8e_d4_directional_profiles_verify.py",
+    "checker_sha256": "6c854e034033bc068e41305474531a939611faf3a3b639f6bb5cc7ddd6e0640d",
+    "primary_receipt": "reports/P46_E20_S8E_D4_DIRECTIONAL_PROFILES.json",
+    "primary_receipt_sha256": "aa48901945fe3bd460737e16e775a5244b31286f824ede3cc3c649bacaee22f0",
+    "producer": "scripts/p46_e20_s8e_d4_directional_profiles.py",
+    "producer_imported": false,
+    "producer_sha256": "7d4f3289f61ffe220f55654d32ce24dd73c5e2649869d91433fa12185a055e40",
+    "source_package_files_read_at_runtime": [],
+    "support_engine": "scripts/p46_e08_d4_restricted_verify.py",
+    "support_engine_sha256": "5576ed2286e671a049c6b39d2168cf2096df04d293b73379c8a32a5a1bdc541a"
+  },
+  "mutation_checks": {
+    "automatic_claim_promotion_rejected": true,
+    "early_exit_rejected": true,
+    "four_profiles_not_confused_with_four_maximizers": true,
+    "missing_profile_catalog_rejected": true,
+    "ordered_axis_group_substitution_rejected": true,
+    "profile_only_trace_collapse_rejected": true,
+    "tampered_trace_hash_rejected": true,
+    "wrong_maximizer_trace_count_rejected": true
+  },
+  "non_claims": [
+    "unrestricted Z_D4(5)",
+    "complete-square orbit counts",
+    "novelty or automatic claim promotion"
+  ],
+  "pass": true,
+  "primary_comparisons": {
+    "all_primary_witnesses_independently_match_trace": true,
+    "full_mass_equal": true,
+    "geometry_histogram_equal": true,
+    "group_orders_equal": true,
+    "maximizer_trace_counts_equal": true,
+    "normalized_mass_equal": true,
+    "primary_declares_no_early_exit": true,
+    "primary_passes": true,
+    "primary_status_passes": true,
+    "producer_not_imported": true,
+    "profile_catalog_equal": true,
+    "profile_correction_equal": true,
+    "profile_hash_valid": true,
+    "trace_catalog_core_equal": true,
+    "trace_catalog_hash_valid": true,
+    "trace_counts_equal": true,
+    "trace_types_by_profile_equal": true
+  },
+  "project_id": "P46",
+  "route_id": "S8E",
+  "schema": "p46.e20.s8e_d4_directional_profiles_independent_verify.v1",
+  "scope": "Independent frozenset/simple-basis reconstruction of all E08 profiles and decorated zero-line trace orbits.",
+  "started_utc": "2026-08-10T23:39:37.423043+00:00",
+  "status": "PASS"
+}

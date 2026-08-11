@@ -1,0 +1,136 @@
+\section{Certificate and evidence map}\label{app:evidence}
+
+All paths below are relative to the companion repository root.  The command
+form for an ordinary producer or verifier is
+\texttt{python -X utf8 -B} followed by the displayed script path; exact flags,
+expected outputs and environment locks are in \path{REPRODUCE.md}.  ``No
+import'' means that the verifier imports no producer module.  It does not mean
+independent authorship or complete source blindness.
+
+\medskip
+\noindent\textbf{Canonical frame and coisometry
+(Proposition~\ref{prop:dim-balance}, Theorem~\ref{thm:canonical-projector},
+and Theorem~\ref{thm:coisometry}; E16).}
+The written proofs are accompanied by exact rational constraint-projector,
+parity, metric, carrier-moment and kernel checks.  The E16 scripts are
+\path{scripts/p46_e16_s8a_coisometry.py} and
+\path{scripts/p46_e16_s8a_coisometry_verify.py}.  Their authoritative receipt
+hashes are respectively
+\nolinkurl{217d74979f6fad918d9a2ea77f10297b9a876442d0fd1adaefe31dc8c2f17949}
+and
+\nolinkurl{e80e26df85210ec2344eb1df12d79f5590d5afae617dee5cc1da1348afe02fce}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:b2-classification} (P46-E04/E17).}
+The structural proof is checked against the complete \(8!\) census.  The E17
+producer/verifier are \path{scripts/p46_e17_s8b_b2_structural.py} and
+\path{scripts/p46_e17_s8b_b2_structural_verify.py}; receipt hashes are
+\nolinkurl{d06e8dcd3be9520cdbaba8e75cca4651d14361dd0cdb96495ded2bd6b6f85ad9}
+and
+\nolinkurl{7d9c293330fa5be0edc2f571c0bfd2b83829eda23c66db2e3bb383213c4bfd43}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:d4-normal-forms} (P46-E05/E18).}
+Two exact complete-universe constructions verify literal set equality for the
+three expanded orbits.  The E18 scripts are
+\path{scripts/p46_e18_s8c_d4_orbit_structure.py} and
+\path{scripts/p46_e18_s8c_d4_orbit_structure_verify.py}; receipt hashes are
+\nolinkurl{5cd46555310376ff17e11d21ec0b1f2f805931d9b488ef121c490523be41e46d}
+and
+\nolinkurl{2502acbdbc51ba9e54850b84dac4993cd0ed313a4ca598e4c20466216c1be43e}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:i212-orbits} (P46-E06/E07/E19).}
+The exact \(\mathbb Q(\sqrt2,\sqrt3)\) zero-block universes, orbit manifests
+and reciprocal set equality are reconstructed by
+\path{scripts/p46_e19_s8d_i2_positive_orbits.py} and
+\path{scripts/p46_e19_s8d_i2_positive_orbits_verify.py}.  Receipt hashes are
+\nolinkurl{04386422c346ed7a6558388ae5e754c709f427557adac0755eadac75dafdb55e}
+and
+\nolinkurl{9a6d5f44770f559a164fa48ded8dc65163f8a9376948e6813ad0a83e2ae27674}.
+
+\medskip
+\noindent\textbf{Conditional Proposition~\ref{thm:d4-one-full} and
+Corollary~\ref{thm:d4-extremality} (P46-E21/E22).}
+For E21 the primary run partitions 3,492 ordered admissible profiles into 54
+canonical profiles.  Each adaptive cube-tree node records a set of assumption
+literals.  A solver-budget exhaustion is never a terminal negative: it must
+be replaced by all children of the declared exhaustive split.  The merged
+tree contains 6,428 terminal cubes, and the merger requires every profile and
+terminal leaf exactly once.  The archived verifier receipt reports
+reconstruction of a second CNF encoding and replay of every leaf.
+
+The primary backend is CaDiCaL 1.9.5 and the independently encoded backend is
+Glucose 4.2 under the CPython 3.12 lock
+\path{environment/P46_S9A_SAT_RUNTIME_LOCK.json}.  Reproduce the six primary
+shards with
+\texttt{--shard-count 6 --shard-index N --write-receipt}, merge with
+\texttt{--merge-shards 6 --write-receipt}, and analogously replay sixteen
+verifier leaf shards with \texttt{--shard-mode leaves}.  The scripts are
+\path{scripts/p46_e21_s9a_d4_at_most_one_full_certificate.py} and
+\path{scripts/p46_e21_s9a_d4_at_most_one_full_certificate_verify.py}.
+Their receipt hashes are
+\nolinkurl{2483c37bb06f10cb65aa558949ad8ed3201f9124dcfe9d02d76948112b8ce483}
+and
+\nolinkurl{e8adc070124c785c99a44574854dadd9260735ce1b3a865b571f62c572e1fda7}.
+
+E21 has no DRAT or LRAT proof log.  Its archived object is the weaker complete
+cube partition plus dual-solver receipts under different encodings.  A fresh
+replay of all terminal leaves is not included in the distributed evidence package, so
+the manuscript uses these artifacts only for the explicitly conditional
+implication.  E22 checks the disjoint integration of the two regimes using
+\path{scripts/p46_e22_s9b_d4_unrestricted_extremality.py} and its
+\path{scripts/p46_e22_s9b_d4_unrestricted_extremality_verify.py} verifier.
+The E22 receipt hashes are
+\nolinkurl{035a8746073288d271465a8786d4ec7c11c68720243253971c9cf1be95d8cd8b}
+and
+\nolinkurl{9777baf1e981f5730870be0fa08c1b5a2d6af3e7d785258b5fd58ce2ac2b3fd4}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:b12-frame} (P46-E28).}
+The frame certificate is
+\path{data/P46_S10C_B12_ROOT_MAGIC_FRAME.json}, SHA-256
+\nolinkurl{65db32337a6f799d00c1602d3c5d2d929a5edbef5c07b1edde0bcc74d2fc40a6}.
+The scripts are \path{scripts/p46_e28_s10c_b12_root_magic_frame.py} and
+\path{scripts/p46_e28_s10c_b12_root_magic_frame_verify.py}.
+Producer/verifier receipt hashes are
+\nolinkurl{164f1cc83478867a84dc10a4ba2b722228533bbebd99f71fc6bc6ad16227c262}
+and
+\nolinkurl{046b08586e0c05312686d53f36f2f9539d23ab0c46932499a28c2900155a0fe9}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:c12-frame} (P46-E29).}
+The frame certificate is
+\path{data/P46_S10C_C12_ROOT_MAGIC_FRAME.json}, SHA-256
+\nolinkurl{5699978464a1d1b09ffb99943ae527aeabfa0804fceb4e7970e187bed36616a7}.
+The scripts are \path{scripts/p46_e29_s10c_c12_root_magic_frame.py} and
+\path{scripts/p46_e29_s10c_c12_root_magic_frame_verify.py}.
+Producer/verifier receipt hashes are
+\nolinkurl{369c78f5397f50636a9ac3ffe84c60c6671f8e3260ddf1f3334b7a329e48d1c0}
+and
+\nolinkurl{c266b828a2058dd6d1ae796840dd6651b184289e86e10727e8bbdd883c145fb3}.
+
+\medskip
+\noindent\textbf{Theorem~\ref{thm:d21-frame} (E31).}
+The root-id grid is \path{data/P46_S10C_D21_ROOT_MAGIC_FRAME.json}, SHA-256
+\nolinkurl{faad9b4c065440a524ea8a559d1f6223a94fb891afeeb73c554ef464512b0ee9}.
+The scripts are \path{scripts/p46_e31_s10c_d21_root_magic_frame.py} and
+\path{scripts/p46_e31_s10c_d21_root_magic_frame_verify.py}.
+Producer/verifier receipt hashes are
+\nolinkurl{8cd0835a3d3da9ae95c2407d2d3603c5bd8fc1732d8e9b6c5cbb248cc167e3a6}
+and
+\nolinkurl{b3796c66168ebb1e137c30fce38b76981ec79c5e0ed2f075943366eac118206a}.
+
+\subsection*{Repository and review boundary}
+
+Every displayed path is materialized in the companion repository and bound by
+\path{MANIFEST_SHA256.txt}.  The complete E21 merged cube tree and its shard
+receipts are distributed together with both solver encodings and the exact
+runtime lock.  A Git-materialized clean-checkout core replay checks that no
+untracked or undistributed input is needed.  A complete E21 leaf replay procedure is
+available as an optional long-running procedure but its result is not included
+for the exact content tree and it is not a release gate because the associated
+conclusion is stated conditionally.  E21 still has no DRAT/LRAT log and is not
+promoted by the manuscript to stronger evidence.  Review, hosting, archival
+and submission state are recorded only in structured receipts or external
+registries, so this evidence description remains stable across those actions.

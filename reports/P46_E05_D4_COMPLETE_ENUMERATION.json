@@ -1,0 +1,265 @@
+{
+  "checks": {
+    "all_110592_distinct_squares_scanned": true,
+    "all_165_row_orbits_processed": true,
+    "all_447552_block_order_pairs_processed": true,
+    "all_777_representative_orthogonal_pairs_processed": true,
+    "all_aut_d4_actions_are_root_isometries": true,
+    "all_expanded_rows_map_to_resolution_universe": true,
+    "analytic_pair_incidence_lower_bound_is_two": true,
+    "canonical_d4_carrier": true,
+    "exactly_four_viable_row_orbits": true,
+    "five_block_structure": true,
+    "four_block_structure": true,
+    "frozen_reconciliation_counts": true,
+    "mutation_controls": true,
+    "no_root_magic_failures": true,
+    "orbit_weight_and_expansion_agree": true,
+    "primitive_five_block_split_96_288": true,
+    "primitive_four_block_split_72_66": true,
+    "primitive_spectrum_is_constant_three": true,
+    "representative_square_count_160": true,
+    "resolution_orbit_mass_is_171216": true,
+    "resolution_score_histogram": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e05_d4_complete.py --write-receipt",
+  "completed_at_utc": "2026-08-07T22:28:44.549045Z",
+  "elapsed_ms": 37951,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "evidence_class": "exact finite enumeration",
+  "experiment_id": "P46-E05",
+  "implementation_boundary": {
+    "aut_d4_generation": "full signed-coordinate subgroup plus an exact half-Hadamard carrier isometry, closed as root permutations",
+    "checker_sha256": "effc361c4d9a1f6f02848d867391d06c2a4910f69624b10bbe6299ac93af35de",
+    "completeness_bridge": "all row-resolution orbits, all representative orthogonal columns and 24x24 block orders, followed by explicit Aut(D4) expansion and deduplicated scan",
+    "independent_verifier": "scripts/p46_e05_d4_verify.py",
+    "resolution_backend": "integer bitmasks and minimum-option exact cover",
+    "root_generation": "canonical vectors plus/minus e_i plus/minus e_j",
+    "source_package_files_read_at_runtime": [],
+    "source_package_imports": []
+  },
+  "mutation_checks": {
+    "duplicate_root_grid_rejected": true,
+    "missing_four_block_breaks_frozen_count": true,
+    "moved_zero_rejected": true,
+    "mutated_root_carrier_rejected": true,
+    "nonpermutation_action_rejected": true
+  },
+  "non_claims": [
+    "No agent-approved claim promotion or public theorem.",
+    "No novelty, priority, firstness, or publication-readiness conclusion.",
+    "No D4 affine extremal Z value or histogram; 110592 is the diagonally filtered root-magic universe, not the complete two-full-direction universe for P46-E08.",
+    "No identification of this carrier action with the P21 projective F4 matroid action merely from the shared order 1152.",
+    "No triality-design terminology is licensed by this computation."
+  ],
+  "pass": true,
+  "results": {
+    "analytic_lower_lemma": {
+      "all_nonprimitive_pair_demand": 16,
+      "available_pair_capacity": 12,
+      "demand_for_zero_or_one_primitive_lines": {
+        "0": 16,
+        "1": 14
+      },
+      "distinct_root_antipodal_pairs": 12,
+      "maximum_prescribed_lines_through_two_distinct_cells": 1,
+      "minimum_primitive_lines_for_pair_demand_at_most_capacity": 2,
+      "pass": true
+    },
+    "aut_d4_action_set_sha256": "affa66d0daf4200e0c12b678b5dd4524dabcb4fc7402c8368d58ce93aa078d00",
+    "aut_d4_expansions_attempted": 184320,
+    "counts": {
+      "aut_d4_order": 1152,
+      "labelled_root_magic_squares": 110592,
+      "orthogonal_pairs_over_row_orbit_representatives": 777,
+      "roots": 24,
+      "row_resolution_orbits": 165,
+      "row_resolutions": 171216,
+      "zero_sum_4_blocks": 138,
+      "zero_sum_5_blocks": 384
+    },
+    "distinct_labelled_squares_scanned": 110592,
+    "early_exit": {
+      "distinct_squares_processed": 110592,
+      "representative_block_order_pairs_processed": 447552,
+      "representative_orthogonal_pairs_processed": 777,
+      "row_orbits_processed": 165,
+      "threshold": null,
+      "used": false
+    },
+    "labelled_square_set_sha256": "aa868af433474a2446c90c1d7d65b53cd2cbcb44fe76c604a8a994bb4d807cbf",
+    "ordered_orthogonal_row_column_resolution_pairs": 811008,
+    "primitive_line_count_histogram": {
+      "3": 110592
+    },
+    "primitive_profile_histogram": [
+      {
+        "count": 55296,
+        "profile": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "count": 55296,
+        "profile": [
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "primitive_profile_order": [
+      "rows",
+      "columns",
+      "two_diagonals"
+    ],
+    "primitive_zero_block_counts": {
+      "size_4": {
+        "nonprimitive": 66,
+        "primitive": 72
+      },
+      "size_5": {
+        "nonprimitive": 288,
+        "primitive": 96
+      }
+    },
+    "reconciliation_counts_in_required_order": [
+      24,
+      138,
+      384,
+      1152,
+      171216,
+      165,
+      777,
+      110592
+    ],
+    "representative_block_order_pairs_tested": 447552,
+    "representative_root_magic_squares": 160,
+    "row_resolution_orbit_size_histogram": {
+      "1152": 134,
+      "144": 1,
+      "288": 2,
+      "576": 28
+    },
+    "row_resolution_score_histogram": {
+      "0": 25920,
+      "1": 62208,
+      "2": 50112,
+      "3": 27648,
+      "4": 5328
+    },
+    "viable_row_orbits": [
+      {
+        "orthogonal_column_resolutions": 2,
+        "representative_primitive_profile_histogram": {
+          "0/2/1": 16
+        },
+        "representative_root_magic_squares": 16,
+        "row_orbit_index": 17,
+        "row_orbit_size": 1152,
+        "row_resolution": [
+          0,
+          [
+            159,
+            302,
+            325,
+            383
+          ]
+        ],
+        "row_stabilizer_order": 1,
+        "weighted_labelled_squares": 18432
+      },
+      {
+        "orthogonal_column_resolutions": 8,
+        "representative_primitive_profile_histogram": {
+          "0/2/1": 32
+        },
+        "representative_root_magic_squares": 32,
+        "row_orbit_index": 45,
+        "row_orbit_size": 576,
+        "row_resolution": [
+          0,
+          [
+            170,
+            251,
+            351,
+            365
+          ]
+        ],
+        "row_stabilizer_order": 2,
+        "weighted_labelled_squares": 18432
+      },
+      {
+        "orthogonal_column_resolutions": 5,
+        "representative_primitive_profile_histogram": {
+          "0/2/1": 16
+        },
+        "representative_root_magic_squares": 16,
+        "row_orbit_index": 68,
+        "row_orbit_size": 1152,
+        "row_resolution": [
+          4,
+          [
+            115,
+            192,
+            265,
+            306
+          ]
+        ],
+        "row_stabilizer_order": 1,
+        "weighted_labelled_squares": 18432
+      },
+      {
+        "orthogonal_column_resolutions": 20,
+        "representative_primitive_profile_histogram": {
+          "2/0/1": 96
+        },
+        "representative_root_magic_squares": 96,
+        "row_orbit_index": 72,
+        "row_orbit_size": 576,
+        "row_resolution": [
+          4,
+          [
+            115,
+            200,
+            262,
+            301
+          ]
+        ],
+        "row_stabilizer_order": 2,
+        "weighted_labelled_squares": 55296
+      }
+    ],
+    "zero_block_orbit_sizes_under_aut_d4": {
+      "size_4": [
+        18,
+        48,
+        72
+      ],
+      "size_5": [
+        96,
+        288
+      ]
+    }
+  },
+  "schema": "p46.e05.d4_complete_enumeration.v1",
+  "scope": "All normalized D4 root-magic 5x5 squares with the unique zero fixed at the centre, reconstructed from all row-resolution orbits and explicitly scanned after Aut(D4) expansion.",
+  "started_at_utc": "2026-08-07T22:28:06.598214Z",
+  "status": "PASS",
+  "terminology_lock": {
+    "action_name": "Aut(D4) on the 24 signed D4 roots",
+    "carrier": "24 roots plus a distinguished zero cell",
+    "not_inferred_from_order": [
+      "W(F4) on 48 F4 roots",
+      "P21 Aut(M(F4)) on 24 projective root pairs"
+    ],
+    "primitive": "nonempty zero-sum root subset with no proper nonempty zero-sum subset"
+  }
+}

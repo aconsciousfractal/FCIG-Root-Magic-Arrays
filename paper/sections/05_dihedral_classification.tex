@@ -1,0 +1,81 @@
+\section{Two-length \texorpdfstring{\(I_2(12)\)}{I2(12)} classification}
+\label{sec:dihedral}
+
+Let \(u_k=(\cos(k\pi/12),\sin(k\pi/12))\) for
+\(k\in\Z/24\Z\), and for \(t>0\) put
+\[
+ r_k(t)=
+ \begin{cases}
+ u_k,&k\text{ even},\\
+ t u_k,&k\text{ odd}.
+ \end{cases}                                             \tag{5.1}
+\]
+The zero is fixed at the centre of a \(5\times5\) array and each exponent
+\(0,\ldots,23\) occurs once.  All twelve prescribed line sums are required to
+vanish.  The Coxeter-plane directions and their trigonometric constants are
+classical context \cite{KocaKocaKoc2014,Reading2009}; the result below concerns
+the exact finite selections at four fixed length ratios.
+
+For fixed \(t\neq1\), the transformations
+\[
+ k\longmapsto \pm k+2a\pmod {24},\qquad a\in\Z/12\Z,
+\]
+form the order-24 value group \(\Dih_{12}\).  With the grid group
+\(\Gamma_5\) of Section~\ref{sec:small-rank},
+\[
+ H_5=\Dih_{12}\times\Gamma_5,\qquad |H_5|=768.        \tag{5.2}
+\]
+The odd exponent shift does not preserve the two length orbits.  Instead it
+relates reciprocal parameters: if \(S(k)=k+1\) and \(R\) is rotation through
+\(\pi/12\), then
+\[
+ r_{S(k)}(1/t)=t^{-1}Rr_k(t).                            \tag{5.3}
+\]
+Thus \(S\) is a bijection between the complete solution sets at \(t\) and
+\(1/t\), preserving orbit and stabilizer orders.
+
+\begin{theorem}[positive orbit classification]
+\label{thm:i212-orbits}
+The complete normalized positive solution universes are as follows.  Counts
+are per ratio, and the two members of each row are paired by (5.3).
+
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}XrrrX@{}}
+\toprule
+reciprocal pair & squares & value orbits & joint orbits & joint stabilizers\\
+\midrule
+\(\frac{\sqrt6-\sqrt2}{2},\frac{\sqrt6+\sqrt2}{2}\)
+ & 110,592 & 4,608 & 144 & all trivial\\
+\(\frac{\sqrt6}{3},\frac{\sqrt6}{2}\)
+ & 25,344 & 1,056 & 38 & 30 of order 1, four of order 2, four of order 4\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Equivalently, every orbit in the first reciprocal class has size 768.  In the
+second class the joint orbit sizes are 768 (30 times), 384 (four times) and
+192 (four times).
+\end{theorem}
+
+\begin{proof}[Computer-assisted completeness proof]
+All coordinates are represented exactly in
+\(\mathbb Q(\sqrt2,\sqrt3)\).  For a base ratio in the first reciprocal class,
+the reconstruction gives 138 zero four-blocks, 384 zero five-blocks, 171,216
+row resolutions and 7,198 \(\Dih_{12}\)-orbits of row resolutions.  Their
+representatives admit 34,120 orthogonal column resolutions.  The corresponding
+numbers in the second class are 78, 96, 2,646, 116 and 775.
+
+For each orthogonal pair, the two diagonals are encoded as compatible perfect
+matchings of the outer \(4\times4\) intersection matrix.  Enumerating all
+compatible orders and checking all twelve line sums gives exactly the square
+sets in the table.  Direct application of all 768 elements of \(H_5\) gives
+the stated orbit and stabilizer manifests.  A separately implemented verifier
+reconstructs the zero-block sets, quotient actions and normal forms.  Finally,
+the reciprocal zero-block sets agree literally with the shifted base sets, so
+(5.3) proves completeness at the reciprocal ratios rather than merely equal
+cardinalities.
+\end{proof}
+
+The odd shift in (5.3) is a transport between two different fixed-ratio
+problems, not a symmetry within one problem.  Theorem~\ref{thm:i212-orbits}
+does not extend to another ratio, order, carrier or dihedral family.

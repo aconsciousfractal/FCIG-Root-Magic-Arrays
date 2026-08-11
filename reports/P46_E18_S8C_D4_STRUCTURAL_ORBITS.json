@@ -1,0 +1,393 @@
+{
+  "checks": {
+    "all_antipodal_pairs_are_aligned": true,
+    "all_grid_actions_preserve_prescribed_lines": true,
+    "all_reconstructed_squares_are_root_magic": true,
+    "all_value_actions_are_isometries": true,
+    "canonical_d4_roots": true,
+    "e05_count_and_digest_reconcile": true,
+    "eight_antipodal_templates": true,
+    "eight_primitive_position_patterns": true,
+    "exactly_three_joint_orbits": true,
+    "grid_group_order_32": true,
+    "joint_orbits_are_disjoint": true,
+    "joint_orbits_are_free_size_36864": true,
+    "joint_orbits_equal_complete_universe_as_sets": true,
+    "mutation_controls": true,
+    "normal_form_profiles": true,
+    "reconstruction_counts": true,
+    "shape_signatures_separate_normal_forms": true,
+    "three_normal_forms_have_three_primitive_lines": true,
+    "value_group_order_1152": true,
+    "value_orbit_count_96": true,
+    "zero_block_counts": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e18_s8c_d4_orbit_structure.py --write-receipt",
+  "decision": "PASS_D4_THREE_NORMAL_FORM_THEOREM",
+  "elapsed_ms": 61677,
+  "environment": {
+    "arithmetic": "exact integer D4 coordinates and finite permutation actions",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E18",
+  "finished_utc": "2026-08-10T23:37:41.134496+00:00",
+  "inputs": {
+    "checker": "scripts/p46_e18_s8c_d4_orbit_structure.py",
+    "checker_sha256": "79d105c031b62dfa8dc3b89f3821205467ee7bd0e1391428559fa7f6c0ab8f2b",
+    "e05_receipt": "reports/P46_E05_D4_COMPLETE_ENUMERATION.json",
+    "e05_receipt_sha256": "04dc8e84d613324cc9db7a44f55b840d53231c977f6cee1f49f8e39fa0b09775",
+    "earlier_p46_modules_imported": [],
+    "normalization_lock": "NORMALIZATION_LOCK.md",
+    "normalization_lock_sha256": "e771e8040569272565107ca4804c7a8ddacbc13f97bc6414b34a8387e7b23a2c",
+    "theorem_source": "paper/sections/04_small_rank_classification.tex",
+    "theorem_source_sha256": "5eaeb0c426e81abf7733953e579afae06932fb2b6e9e1a63bf9355f94cfc2170"
+  },
+  "mutation_checks": {
+    "cardinality_only_is_not_used": true,
+    "duplicated_normal_form_does_not_create_third_orbit": true,
+    "moved_center_rejected": true,
+    "noncommuting_index_permutation_rejected": true,
+    "template_primitivity_correspondence_is_exact": true,
+    "two_normal_forms_do_not_cover_universe": true
+  },
+  "non_claims": [
+    "a structural theorem for unrestricted D4 affine extremality",
+    "novelty, priority or firstness",
+    "a hand-only proof with no finite classification step",
+    "identification with another order-1152 action by cardinality",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "route_id": "S8C",
+  "schema": "p46.e18.s8c_d4_structural_orbits.v1",
+  "scope": "Exact orbit-normal-form classification of the normalized E05 D4 root-magic universe under Aut(D4) and the natural 32-element prescribed-grid symmetry group.",
+  "started_utc": "2026-08-10T23:36:39.456558+00:00",
+  "status": "PASS",
+  "structural_results": {
+    "antipodal_position_templates": 8,
+    "antipodal_template_vectors": [
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0
+      ]
+    ],
+    "central_row_column_always_nonprimitive": true,
+    "complete_universe_sha256": "aa868af433474a2446c90c1d7d65b53cd2cbcb44fe76c604a8a994bb4d807cbf",
+    "complete_universe_size": 110592,
+    "exactly_one_primitive_diagonal": true,
+    "joint_orbit_sizes": [
+      36864,
+      36864,
+      36864
+    ],
+    "joint_orbits": 3,
+    "normal_form_profiles": [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "normal_form_shape_signatures_axis_l_and_prescribed_corner": [
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "normal_forms": [
+      [
+        [
+          "12--",
+          "13--",
+          "34+-",
+          "12++",
+          "14++"
+        ],
+        [
+          "14-+",
+          "13++",
+          "23+-",
+          "14--",
+          "12+-"
+        ],
+        [
+          "13+-",
+          "24+-",
+          "0",
+          "24-+",
+          "13-+"
+        ],
+        [
+          "14+-",
+          "23--",
+          "23-+",
+          "24++",
+          "12-+"
+        ],
+        [
+          "23++",
+          "34++",
+          "34-+",
+          "24--",
+          "34--"
+        ]
+      ],
+      [
+        [
+          "12--",
+          "13--",
+          "34+-",
+          "12++",
+          "14++"
+        ],
+        [
+          "14-+",
+          "13++",
+          "12+-",
+          "14--",
+          "23+-"
+        ],
+        [
+          "13+-",
+          "24+-",
+          "0",
+          "24-+",
+          "13-+"
+        ],
+        [
+          "14+-",
+          "23--",
+          "12-+",
+          "24++",
+          "23-+"
+        ],
+        [
+          "23++",
+          "34++",
+          "34-+",
+          "24--",
+          "34--"
+        ]
+      ],
+      [
+        [
+          "12--",
+          "13--",
+          "34+-",
+          "12++",
+          "14++"
+        ],
+        [
+          "24-+",
+          "13++",
+          "12-+",
+          "23--",
+          "24+-"
+        ],
+        [
+          "23+-",
+          "13+-",
+          "0",
+          "13-+",
+          "23-+"
+        ],
+        [
+          "14+-",
+          "14--",
+          "12+-",
+          "24++",
+          "14-+"
+        ],
+        [
+          "23++",
+          "34++",
+          "34-+",
+          "24--",
+          "34--"
+        ]
+      ]
+    ],
+    "primitive_outer_pair_is_opposite": true,
+    "primitive_position_patterns": [
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        5,
+        9,
+        10
+      ],
+      [
+        5,
+        9,
+        11
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        6,
+        8,
+        11
+      ]
+    ],
+    "value_orbits": 96
+  },
+  "theorem_contract": {
+    "classification": "three free joint orbits, each of size 36864",
+    "grid_group": "Gamma_5 preserving rows, columns, the two diagonals and the centre, order 32",
+    "joint_group_order": 36864,
+    "primitive_consequence": "each normal form has three primitive prescribed lines, hence every square does",
+    "value_group": "Aut(D4) on the 24 signed roots, order 1152"
+  }
+}

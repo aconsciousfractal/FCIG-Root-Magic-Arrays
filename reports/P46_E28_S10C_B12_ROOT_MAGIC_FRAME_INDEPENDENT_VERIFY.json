@@ -1,0 +1,80 @@
+{
+  "base_certificate_sha256": "ea907f8800c438c8491b0147a2b4624b5c18f4cde8e49b4621fd102670df1ff1",
+  "checks": {
+    "affine_profile": true,
+    "all_columns_zero": true,
+    "all_rows_zero": true,
+    "base_pair_partition_exact": true,
+    "base_positive_rows_zero": true,
+    "both_main_diagonals_zero": true,
+    "c12_nontransfer": true,
+    "carrier_bijection": true,
+    "central_antisymmetry": true,
+    "certificate_schema": true,
+    "eight_permutations_exact": true,
+    "existence_not_extremality": true,
+    "fifty_affine_zero_lines": true,
+    "grid_digest": true,
+    "mutations_pass": true,
+    "primary_status_pass": true,
+    "producer_not_imported": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e28_s10c_b12_root_magic_frame_verify.py --write-receipt",
+  "completed_at_utc": "2026-08-10T23:46:04.900764+00:00",
+  "elapsed_ms": 21,
+  "environment": {
+    "arithmetic": "exact Python integers",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "experiment_id": "P46-E28-INDEPENDENT-VERIFY",
+  "frame_certificate_sha256": "65db32337a6f799d00c1602d3c5d2d929a5edbef5c07b1edde0bcc74d2fc40a6",
+  "imports_producer": false,
+  "mutation_controls": {
+    "passed": 8,
+    "results": [
+      {
+        "id": "primary_hash_bitflip_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_permutation_index_rejected",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_column_gate",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_keeps_row_gate",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_keeps_diagonal_gate",
+        "pass": true
+      },
+      {
+        "id": "broken_negative_cell_rejects_central_symmetry",
+        "pass": true
+      },
+      {
+        "id": "duplicate_root_label_rejected",
+        "pass": true
+      },
+      {
+        "id": "c12_frame_overclaim_rejected",
+        "pass": true
+      }
+    ],
+    "total": 8
+  },
+  "non_claims": [
+    "The verifier certifies one explicit B12 frame and its profile, not extremality or an infinite family.",
+    "No novelty, priority or firstness claim is made."
+  ],
+  "pass": true,
+  "primary_receipt_sha256": "164f1cc83478867a84dc10a4ba2b722228533bbebd99f71fc6bc6ad16227c262",
+  "schema": "p46_e28_s10c_b12_root_magic_frame_independent_verify_v1",
+  "started_at_utc": "2026-08-10T23:46:04.880187+00:00",
+  "status": "PASS"
+}

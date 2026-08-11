@@ -1,0 +1,140 @@
+{
+  "checks": {
+    "all_110592_distinct_squares_scanned": true,
+    "all_block_order_pairs_processed": true,
+    "all_independent_actions_are_root_isometries": true,
+    "all_primary_comparisons": true,
+    "all_representative_orthogonal_pairs_processed": true,
+    "all_row_orbits_processed": true,
+    "four_viable_row_orbits": true,
+    "independent_primitive_splits": true,
+    "independent_reconciliation_counts": true,
+    "independent_simple_basis_action_order_1152": true,
+    "mutation_controls": true,
+    "no_invalid_expanded_square": true,
+    "primitive_spectrum_constant_three": true,
+    "representative_square_count_160": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e05_d4_verify.py --write-receipt",
+  "completed_at_utc": "2026-08-07T22:49:09.621126Z",
+  "elapsed_ms": 49135,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "evidence_class": "independent exact finite verification; no claim promotion authority",
+  "experiment_id": "P46-E05-VERIFY",
+  "implementation_boundary": {
+    "aut_d4_generation": "all simple-root basis images with identical Gram matrix; root signatures determine actions",
+    "block_representation": "frozensets of root indices",
+    "checker_sha256": "209aefc1006429d68fb8ca82a6c598fd035a95f04c32645ace04115ce67f0404",
+    "primary_receipt_sha256": "04dc8e84d613324cc9db7a44f55b840d53231c977f6cee1f49f8e39fa0b09775",
+    "producer_imported": false,
+    "producer_sha256": "effc361c4d9a1f6f02848d867391d06c2a4910f69624b10bbe6299ac93af35de",
+    "resolution_backend": "first-uncovered-root exact cover",
+    "source_package_files_read_at_runtime": [],
+    "source_package_imports": [],
+    "zero_and_primitive_test": "membership in independently enumerated zero-relation families and proper-relation containment"
+  },
+  "mutation_checks": {
+    "duplicate_root_square_rejected": true,
+    "tampered_action_digest_rejected": true,
+    "tampered_early_exit_flag_rejected": true,
+    "tampered_primitive_spectrum_rejected": true,
+    "tampered_square_digest_rejected": true,
+    "tampered_total_count_rejected": true
+  },
+  "non_claims": [
+    "No novelty, priority, firstness, publication, or public-promotion decision.",
+    "No affine extremal Z result for D4.",
+    "No identification of distinct order-1152 actions by cardinality alone.",
+    "No source-package code or hidden verifier is imported."
+  ],
+  "pass": true,
+  "primary_comparisons": {
+    "action_set_digest_equal": true,
+    "ordered_orthogonal_pair_count_equal": true,
+    "primary_declares_no_early_exit": true,
+    "primary_passes": true,
+    "primitive_profiles_equal": true,
+    "primitive_spectrum_equal": true,
+    "reconciliation_counts_equal": true,
+    "representative_square_count_equal": true,
+    "square_set_digest_equal": true,
+    "viable_orbit_signature_equal": true
+  },
+  "results": {
+    "aut_d4_action_set_sha256": "affa66d0daf4200e0c12b678b5dd4524dabcb4fc7402c8368d58ce93aa078d00",
+    "distinct_labelled_squares_scanned": 110592,
+    "early_exit_used": false,
+    "labelled_square_set_sha256": "aa868af433474a2446c90c1d7d65b53cd2cbcb44fe76c604a8a994bb4d807cbf",
+    "ordered_orthogonal_row_column_resolution_pairs": 811008,
+    "primitive_line_count_histogram": {
+      "3": 110592
+    },
+    "primitive_profile_histogram": [
+      {
+        "count": 55296,
+        "profile": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "count": 55296,
+        "profile": [
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "reconciliation_counts_in_required_order": [
+      24,
+      138,
+      384,
+      1152,
+      171216,
+      165,
+      777,
+      110592
+    ],
+    "representative_block_order_pairs_tested": 447552,
+    "representative_root_magic_squares": 160,
+    "viable_orbit_signature_orbit_size_rep_squares_weight": [
+      [
+        576,
+        32,
+        18432
+      ],
+      [
+        576,
+        96,
+        55296
+      ],
+      [
+        1152,
+        16,
+        18432
+      ],
+      [
+        1152,
+        16,
+        18432
+      ]
+    ],
+    "zero_sum_relation_counts_sizes_2_to_5": {
+      "2": 12,
+      "3": 32,
+      "4": 138,
+      "5": 384
+    }
+  },
+  "schema": "p46.e05.d4_independent_verify.v1",
+  "scope": "Independent reconstruction and full scan of the normalized 110592-square D4 root-magic universe, including all reconciliation counts and primitive-line profiles.",
+  "started_at_utc": "2026-08-07T22:48:20.486486Z",
+  "status": "PASS"
+}

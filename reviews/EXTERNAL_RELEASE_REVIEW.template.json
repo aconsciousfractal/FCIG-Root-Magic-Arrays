@@ -1,0 +1,18 @@
+{
+  "schema": "root_magic_arrays_external_review_v1",
+  "review_id": "REPLACE_ME",
+  "reviewer": {
+    "identity": "REPLACE_ME",
+    "independent_of_package_builder": true
+  },
+  "reviewed": {
+    "commit": "REPLACE_WITH_EXACT_COMMIT",
+    "tree": "REPLACE_WITH_EXACT_TREE",
+    "pdf_sha256": "REPLACE_WITH_EXACT_SHA256",
+    "tracked_file_count": 0
+  },
+  "verdict": "PASS_OR_HOLD",
+  "mathematics_verdict": "PASS_OR_HOLD",
+  "source_report_sha256": "REPLACE_WITH_EXACT_SHA256",
+  "findings": []
+}

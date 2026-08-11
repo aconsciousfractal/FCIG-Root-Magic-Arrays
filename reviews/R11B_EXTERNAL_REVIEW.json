@@ -1,0 +1,59 @@
+{
+  "schema": "root_magic_arrays_external_review_v1",
+  "review_id": "R11B",
+  "reviewer": {
+    "identity": "external red-team report supplied by the repository owner",
+    "independent_of_package_builder": true
+  },
+  "reviewed": {
+    "commit": "052198929d57d1e34aa9b08ea4feeeaedf2a0740",
+    "tree": "462f4c6ecec7b31ec998bdba2500914a27c7bc60",
+    "pdf_sha256": "b780444e186fd66fc5afc373817e2fbf48421c484e3d86c8c4a5002bbbf55909",
+    "tracked_file_count": 163
+  },
+  "verdict": "HOLD_R11B_PUBLIC_REPOSITORY_AND_PAPER",
+  "mathematics_verdict": "PASS_WITH_DECLARED_COMPUTATIONAL_LIMITS",
+  "source_report_sha256": "ef52ae7032df7ec91da6dc3cc4520e67971ce33549bb4ef92f4c41ba4a6d192b",
+  "findings": [
+    {
+      "id": "R11B-P1-01",
+      "severity": "P1",
+      "title": "Internal and sequel material reachable in public history",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R11B-P1-02",
+      "severity": "P1",
+      "title": "Checkout receipt materializes the worktree instead of committed HEAD",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R11B-P1-03",
+      "severity": "P1",
+      "title": "Manuscript cites exploratory computations without public evidence",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R11B-P1P2-04",
+      "severity": "P1/P2",
+      "title": "E21 requires exact-candidate replay or a weaker historical-certificate claim",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R11B-P2-05",
+      "severity": "P2",
+      "title": "Add adjacent root-balance and zero-sum-partition prior art",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R11B-P2-06",
+      "severity": "P2",
+      "title": "Use structured review receipts bound to Git and PDF identities",
+      "status": "OPEN_AT_REVIEW"
+    }
+  ],
+  "notes": [
+    "This receipt preserves the supplied HOLD verdict; it is not a release PASS.",
+    "The source prose is retained outside the public repository and identified here only by SHA-256."
+  ]
+}

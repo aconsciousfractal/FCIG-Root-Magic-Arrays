@@ -1,0 +1,74 @@
+{
+  "certificate_sha256": "faad9b4c065440a524ea8a559d1f6223a94fb891afeeb73c554ef464512b0ee9",
+  "checks": {
+    "affine_energy": true,
+    "affine_profile": true,
+    "all_columns_zero": true,
+    "all_rows_zero": true,
+    "both_main_diagonals_zero": true,
+    "carrier_bijection": true,
+    "central_antisymmetry": true,
+    "certificate_schema": true,
+    "eighty_six_affine_zero_lines": true,
+    "existence_not_extremality": true,
+    "grid_digest": true,
+    "identifier_bijection": true,
+    "mutations_pass": true,
+    "primary_status_pass": true,
+    "producer_not_imported": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e31_s10c_d21_root_magic_frame_verify.py --write-receipt",
+  "completed_at_utc": "2026-08-10T23:46:05.597556+00:00",
+  "elapsed_ms": 109,
+  "environment": {
+    "arithmetic": "exact Python integers",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "experiment_id": "P46-E31-INDEPENDENT-VERIFY",
+  "imports_producer": false,
+  "mutation_controls": {
+    "passed": 7,
+    "results": [
+      {
+        "id": "primary_hash_bitflip_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_identifier_rejected",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_keeps_rows",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_columns",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_central_antisymmetry",
+        "pass": true
+      },
+      {
+        "id": "nonzero_origin_rejected",
+        "pass": true
+      },
+      {
+        "id": "exact_extremality_overclaim_rejected",
+        "pass": true
+      }
+    ],
+    "total": 7
+  },
+  "non_claims": [
+    "The verifier certifies one D21 frame and the lower bound Z_D21(29)>=86, not exact affine extremality.",
+    "It proves no exact maximum or infinite family.",
+    "No novelty, priority or firstness claim is made."
+  ],
+  "pass": true,
+  "primary_receipt_sha256": "8cd0835a3d3da9ae95c2407d2d3603c5bd8fc1732d8e9b6c5cbb248cc167e3a6",
+  "schema": "p46_e31_s10c_d21_root_magic_frame_independent_verify_v1",
+  "started_at_utc": "2026-08-10T23:46:05.488683+00:00",
+  "status": "PASS"
+}

@@ -1,0 +1,456 @@
+{
+  "affine_plane": {
+    "direction_partition_sizes": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "distinct_line_count": 30,
+    "line_count": 30,
+    "pair_incidence_values": [
+      1
+    ],
+    "pass": true,
+    "point_incidence_values": [
+      6
+    ]
+  },
+  "checks": {
+    "all_447552_orderings_processed": true,
+    "all_777_representative_pairs_processed": true,
+    "all_actions_are_root_isometries": true,
+    "all_primary_comparisons": true,
+    "complete_weighted_universe": true,
+    "coordinate_directions_full": true,
+    "e05_diagonal_subcount_reconciled": true,
+    "exactly_two_full_directions": true,
+    "full_restricted_conversion_integral": true,
+    "independent_affine_plane_axioms": true,
+    "independent_agl_normalization": true,
+    "independent_d4_counts": true,
+    "mutation_controls": true,
+    "parallel_class_lemma_respected": true,
+    "primary_witnesses_validate": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e08_d4_restricted_verify.py --write-receipt",
+  "completed_at_utc": "2026-08-08T02:27:15.637279Z",
+  "elapsed_ms": 66574,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "evidence_class": "independent exact finite verification; no claim-promotion authority",
+  "experiment_id": "P46-E08-VERIFY",
+  "implementation_boundary": {
+    "affine_backend": "projective direction-subgroup cosets in F5^2",
+    "checker_sha256": "f960eb592db69c286061cef9d97cbb494170cb784b8c13aa48fdff2484c6a762",
+    "primary_receipt_sha256": "49209d4764e30e1831b40d454d262dec676df5d8e0aeacaa3a9c5ac49821befc",
+    "producer_imported": false,
+    "producer_sha256": "48c6caef191b8fa0ffb1f8bb713c233d87c2083d5ef57a3c3d06b0b9b9a19072",
+    "root_backend": "frozenset relations and simple-basis Gram-image Aut(D4)",
+    "scan_backend": "independent zero-relation membership and orbit-mass restoration",
+    "source_package_files_read_at_runtime": [],
+    "source_package_imports": [],
+    "support_engine": "scripts/p46_e05_d4_verify.py",
+    "support_engine_sha256": "209aefc1006429d68fb8ca82a6c598fd035a95f04c32645ace04115ce67f0404"
+  },
+  "mutation_checks": {
+    "duplicate_root_witness_rejected": true,
+    "early_exit_flag_rejected": true,
+    "missing_profile_histogram_rejected": true,
+    "parallel_class_four_absent": true,
+    "source_runtime_violation_rejected": true,
+    "tampered_diagonal_subcount_rejected": true,
+    "tampered_maximum_rejected": true,
+    "tampered_normalized_total_rejected": true,
+    "tampered_z_histogram_rejected": true
+  },
+  "non_claims": [
+    "No unrestricted Z_D4(5) value.",
+    "No general Z_Phi(q) theorem.",
+    "No novelty, priority or firstness claim."
+  ],
+  "normalization_check": {
+    "generator_translation_line_failures": 0,
+    "gl_order": 480,
+    "ordered_pair_orbit_size": 30,
+    "pass": true,
+    "point_ordered_pair_target_count": 750,
+    "projective_direction_count": 6,
+    "target_stabilizer_order": 16
+  },
+  "pass": true,
+  "primary_comparisons": {
+    "agl_orbit_histogram_equal": true,
+    "canonical_profile_histogram_equal": true,
+    "counts_equal": true,
+    "direction_order_equal": true,
+    "falsifier_flags_equal": true,
+    "full_maximizer_count_equal": true,
+    "full_restricted_profile_histogram_equal": true,
+    "full_restricted_z_histogram_equal": true,
+    "histogram_digest_equal": true,
+    "line_digest_equal": true,
+    "maximizer_agl_orbits_equal": true,
+    "maximum_equal": true,
+    "no_early_exit": true,
+    "normalized_maximizer_count_equal": true,
+    "normalized_z_full_histogram_equal": true,
+    "normalized_z_histogram_equal": true,
+    "ordered_profile_histogram_equal": true,
+    "primary_passes": true,
+    "primary_source_runtime_isolated": true,
+    "primary_witnesses_validate": true,
+    "representative_histogram_equal": true,
+    "root_digest_equal": true
+  },
+  "results": {
+    "affine_line_set_sha256": "a4ccb37582cc3ef14dda574ca4383caf11e45c379e986fa1ecc1275969781f38",
+    "agl_orbit_histogram_by_z_and_full_directions": [
+      {
+        "count": 13598208,
+        "full_directions": 2,
+        "z": 10
+      },
+      {
+        "count": 976896,
+        "full_directions": 2,
+        "z": 11
+      },
+      {
+        "count": 23040,
+        "full_directions": 2,
+        "z": 12
+      }
+    ],
+    "counts": {
+      "agl_orbits_in_full_restricted_universe": 14598144,
+      "aut_d4_order": 1152,
+      "e05_diagonal_valid_subcount": 110592,
+      "full_restricted_labelings": 175177728000,
+      "normalized_labelings": 467140608,
+      "ordered_orthogonal_pairs": 811008,
+      "representative_block_orderings": 447552,
+      "representative_orthogonal_pairs": 777,
+      "roots": 24,
+      "row_resolution_orbits": 165,
+      "row_resolutions": 171216,
+      "zero_sum_4_blocks": 138,
+      "zero_sum_5_blocks": 384
+    },
+    "direction_order": [
+      "rows",
+      "columns",
+      "slope_1",
+      "slope_2",
+      "slope_3",
+      "slope_4"
+    ],
+    "early_exit_used": false,
+    "full_restricted_canonical_profile_histogram": [
+      {
+        "count": 163178496000,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 11722752000,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 138240000,
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 138240000,
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "full_restricted_z_histogram": {
+      "10": 163178496000,
+      "11": 11722752000,
+      "12": 276480000
+    },
+    "independent_representative_scan_sha256": "cae3da78202626dcb97640a2cffba92cf4929db4784bfe06a4ce67ee0fca6cd5",
+    "maximum_z2_d4_5": 12,
+    "normalized_canonical_profile_histogram": [
+      {
+        "count": 435142656,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 31260672,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 368640,
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 368640,
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "normalized_histograms_sha256": "4a7596ad08afdcccee00a1ae1fac870346ddf0db7d139dc14290892005147b72",
+    "normalized_ordered_profile_histogram": [
+      {
+        "count": 435142656,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 7815168,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 92160,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "count": 7815168,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 36864,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "count": 92160,
+        "profile": [
+          5,
+          5,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "count": 7815168,
+        "profile": [
+          5,
+          5,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 36864,
+        "profile": [
+          5,
+          5,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 110592,
+        "profile": [
+          5,
+          5,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 92160,
+        "profile": [
+          5,
+          5,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 7815168,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 110592,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "count": 36864,
+        "profile": [
+          5,
+          5,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "count": 36864,
+        "profile": [
+          5,
+          5,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "count": 92160,
+        "profile": [
+          5,
+          5,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "normalized_z_by_full_direction_count": [
+      {
+        "count": 435142656,
+        "full_directions": 2,
+        "z": 10
+      },
+      {
+        "count": 31260672,
+        "full_directions": 2,
+        "z": 11
+      },
+      {
+        "count": 737280,
+        "full_directions": 2,
+        "z": 12
+      }
+    ],
+    "normalized_z_histogram": {
+      "10": 435142656,
+      "11": 31260672,
+      "12": 737280
+    },
+    "representative_unweighted_z_histogram": {
+      "10": 415920,
+      "11": 30816,
+      "12": 816
+    },
+    "root_set_sha256": "e3a01083a5a681ed78c16906655791fc10458b2c97d283ffd681828cc9149700"
+  },
+  "schema": "p46.e08.d4_restricted_extremality_independent_verify.v1",
+  "scope": "Independent reconstruction of the complete normalized and full restricted D4 q=5 universes.",
+  "started_at_utc": "2026-08-08T02:26:09.062467Z",
+  "status": "PASS",
+  "witness_failures": []
+}

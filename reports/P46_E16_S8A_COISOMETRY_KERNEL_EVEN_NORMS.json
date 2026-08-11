@@ -1,0 +1,355 @@
+{
+  "b2_exact_model": {
+    "carrier_rank": 2,
+    "kernel_dimension": 0,
+    "kernel_residual_zero_checks": 9,
+    "magic_dimension": 2,
+    "moment_constant": 6,
+    "q": 3,
+    "quotient_projection_equals_identity_checks": 9,
+    "t_of_v_equals_label_checks": 9,
+    "wrong_scale_rejected_nonzero_cells": 8
+  },
+  "carrier_moments": [
+    {
+      "carrier": "B2",
+      "kernel_dimension": 0,
+      "magic_dimension": 2,
+      "moment_constant": "6",
+      "moment_operator": [
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ]
+      ],
+      "normalization": "simple-root coordinates with invariant Gram [[1,-1],[-1,2]]",
+      "q": 3,
+      "rank": 2,
+      "root_count": 8,
+      "t_star_t_spectrum": {
+        "0": 0,
+        "6": 2
+      },
+      "total_squared_length": "12"
+    },
+    {
+      "carrier": "D4",
+      "kernel_dimension": 10,
+      "magic_dimension": 14,
+      "moment_constant": "12",
+      "moment_operator": [
+        [
+          "12",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "12",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "12"
+        ]
+      ],
+      "normalization": "standard Euclidean coordinates; every root has squared length 2",
+      "q": 5,
+      "rank": 4,
+      "root_count": 24,
+      "t_star_t_spectrum": {
+        "0": 10,
+        "12": 4
+      },
+      "total_squared_length": "48"
+    },
+    {
+      "carrier": "F4_scaled2",
+      "kernel_dimension": 30,
+      "magic_dimension": 34,
+      "moment_constant": "72",
+      "moment_operator": [
+        [
+          "72",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "72",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "72",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "72"
+        ]
+      ],
+      "normalization": "stored scaled-by-2 Euclidean coordinates; standard-scale constant is 18",
+      "q": 7,
+      "rank": 4,
+      "root_count": 48,
+      "t_star_t_spectrum": {
+        "0": 30,
+        "72": 4
+      },
+      "total_squared_length": "288"
+    },
+    {
+      "carrier": "H4_scaled2",
+      "kernel_dimension": 94,
+      "magic_dimension": 98,
+      "moment_constant": "120",
+      "moment_operator": [
+        [
+          "120",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "120",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "120",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "120"
+        ]
+      ],
+      "normalization": "stored scaled-by-2 Euclidean Q(phi) coordinates; standard-scale constant is 30",
+      "q": 11,
+      "rank": 4,
+      "root_count": 120,
+      "t_star_t_spectrum": {
+        "0": 94,
+        "120": 4
+      },
+      "total_squared_length": "480"
+    }
+  ],
+  "checks": {
+    "b2_scaled_coisometry_model": true,
+    "carrier_moment_operators_scalar": 4,
+    "carrier_trace_energy_identities": 4,
+    "even_cell_norm_checks": 360,
+    "even_orders_checked": 5,
+    "kernel_spectrum_table_consistent": true
+  },
+  "command": "python -X utf8 -B scripts/p46_e16_s8a_coisometry.py --write-receipt",
+  "decision": "PASS_SCALED_COISOMETRY_KERNEL_AND_EVEN_NORMS",
+  "elapsed_ms": 1085,
+  "environment": {
+    "arithmetic": "fractions.Fraction and exact Q(phi) pairs",
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "even_norm_strata": {
+    "cases": [
+      {
+        "diagonal_gram": {
+          "coupling": -1,
+          "determinant": 8,
+          "diagonal": 3
+        },
+        "magic_dimension": 7,
+        "n": 4,
+        "strata": {
+          "generic": {
+            "multiplicity": 8,
+            "squared_norm": "1/2"
+          },
+          "one_diagonal": {
+            "multiplicity": 8,
+            "squared_norm": "3/8"
+          }
+        },
+        "trace": 7,
+        "wrong_zero_coupling_mismatches": 16
+      },
+      {
+        "diagonal_gram": {
+          "coupling": -1,
+          "determinant": 24,
+          "diagonal": 5
+        },
+        "magic_dimension": 23,
+        "n": 6,
+        "strata": {
+          "generic": {
+            "multiplicity": 24,
+            "squared_norm": "49/72"
+          },
+          "one_diagonal": {
+            "multiplicity": 12,
+            "squared_norm": "5/9"
+          }
+        },
+        "trace": 23,
+        "wrong_zero_coupling_mismatches": 36
+      },
+      {
+        "diagonal_gram": {
+          "coupling": -1,
+          "determinant": 48,
+          "diagonal": 7
+        },
+        "magic_dimension": 47,
+        "n": 8,
+        "strata": {
+          "generic": {
+            "multiplicity": 48,
+            "squared_norm": "73/96"
+          },
+          "one_diagonal": {
+            "multiplicity": 16,
+            "squared_norm": "21/32"
+          }
+        },
+        "trace": 47,
+        "wrong_zero_coupling_mismatches": 64
+      },
+      {
+        "diagonal_gram": {
+          "coupling": -1,
+          "determinant": 80,
+          "diagonal": 9
+        },
+        "magic_dimension": 79,
+        "n": 10,
+        "strata": {
+          "generic": {
+            "multiplicity": 80,
+            "squared_norm": "323/400"
+          },
+          "one_diagonal": {
+            "multiplicity": 20,
+            "squared_norm": "18/25"
+          }
+        },
+        "trace": 79,
+        "wrong_zero_coupling_mismatches": 100
+      },
+      {
+        "diagonal_gram": {
+          "coupling": -1,
+          "determinant": 120,
+          "diagonal": 11
+        },
+        "magic_dimension": 119,
+        "n": 12,
+        "strata": {
+          "generic": {
+            "multiplicity": 120,
+            "squared_norm": "151/180"
+          },
+          "one_diagonal": {
+            "multiplicity": 24,
+            "squared_norm": "55/72"
+          }
+        },
+        "trace": 119,
+        "wrong_zero_coupling_mismatches": 144
+      }
+    ],
+    "difference_generic_minus_diagonal": "(n-3)/(n*(n-2))",
+    "generic_formula": "((n-1)^2*(n-2)-2)/(n^2*(n-2))",
+    "generic_multiplicity": "n*(n-2)",
+    "one_diagonal_formula": "(n-1)*(n-2)/n^2",
+    "one_diagonal_multiplicity": "2*n",
+    "range": "every even integer n>=4",
+    "trace_identity": "sum cell squared norms = n^2-2n-1"
+  },
+  "experiment_id": "P46-E16",
+  "finished_utc": "2026-08-10T23:36:40.529863+00:00",
+  "i2_12_symbolic_consequence": {
+    "base_squared_length": "1",
+    "kernel_dimension": 12,
+    "magic_dimension": 14,
+    "moment_constant": "6*(1+rho^2)",
+    "q": 5,
+    "rank": 2,
+    "root_orbit_sizes": [
+      12,
+      12
+    ],
+    "second_squared_length": "rho^2"
+  },
+  "inputs": {
+    "checker": "scripts/p46_e16_s8a_coisometry.py",
+    "checker_sha256": "47f61a3e003fc45c715d0a0fa4e0dd75aaf673b71596fe743389b370b74fc6a7",
+    "earlier_p46_modules_imported": [],
+    "normalization_lock": "NORMALIZATION_LOCK.md",
+    "normalization_lock_sha256": "e771e8040569272565107ca4804c7a8ddacbc13f97bc6414b34a8387e7b23a2c",
+    "theorem_source": "paper/sections/03_canonical_frame.tex",
+    "theorem_source_sha256": "ad68377b453eaf0a54521d67c58550206c0c7f5eab0c550cdbd29e8136ddcf7c"
+  },
+  "mutation_checks": {
+    "b2_identity_metric_rejected": true,
+    "deleted_d4_root_rejected": true,
+    "even_zero_coupling_rejected_every_case": true,
+    "f4_raw_scale_not_confused_with_standard_scale": true,
+    "h4_raw_scale_not_confused_with_standard_scale": true,
+    "n2_singular_boundary_rejected": true,
+    "odd_norm_formulas_rejected_every_even_case": true,
+    "unequal_reducible_blocks_not_scalar": true
+  },
+  "non_claims": [
+    "novelty, priority or firstness",
+    "a global scalar coisometry theorem for arbitrary reducible carriers",
+    "classification beyond the stated carriers and hypotheses",
+    "novelty, priority or firstness",
+    "formal proof or independent external reproduction"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "route_id": "S8A",
+  "schema": "p46.e16.s8a_coisometry_kernel_even_norms.v1",
+  "scope": "Exact support for the manuscript coisometry theorem; finite checks do not replace the written general proof.",
+  "started_utc": "2026-08-10T23:36:39.444696+00:00",
+  "status": "PASS",
+  "theorem_contract": {
+    "irreducibility_boundary": "reducible carriers are generally block-scaled, not globally scaled coisometries",
+    "kernel_dimension": "q^2-2q-1-rank(Phi)",
+    "kernel_gram": "<v_p,v_s>-<A_p,A_s>/c_Phi",
+    "kernel_projector": "I-(1/c_Phi)T_A^*T_A on M_q",
+    "root_moment": "sum_{alpha in Phi} alpha tensor alpha = c_Phi I with c_Phi=(sum ||alpha||^2)/rank(Phi)",
+    "scaled_coisometry": "T_A T_A^*=c_Phi I",
+    "synthesis": "T_A(X)=sum_p X_p A_p and T_A(v_p)=A_p"
+  }
+}

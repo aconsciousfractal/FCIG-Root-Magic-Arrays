@@ -1,0 +1,669 @@
+{
+  "checks": {
+    "all_four_upstream_hashes_match": true,
+    "alternate_e08_witness_recomputed_at_z12": true,
+    "e08_primary_and_verifier_pass": true,
+    "e08_upper_bound_is_12": true,
+    "e21_contract_is_z13_unsat_in_k_le_1": true,
+    "e21_primary_and_verifier_pass": true,
+    "independent_partition_is_disjoint_and_exhaustive": true,
+    "independent_upper_and_lower_bounds_coincide": true,
+    "primary_conditional_claim_boundary_is_fail_closed": true,
+    "primary_conditional_value_matches_independent_integration": true,
+    "primary_decision_matches": true,
+    "primary_passes": true,
+    "primary_witness_recomputed_at_z12": true,
+    "producer_not_imported": true
+  },
+  "command": "python scripts/p46_e22_s9b_d4_unrestricted_extremality_verify.py",
+  "decision": "PASS_INDEPENDENT_CONDITIONAL_S9B_INTEGRATION_AND_DUAL_WITNESS_CHECK",
+  "environment": {
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.13",
+    "random_seed": null,
+    "third_party_packages": []
+  },
+  "experiment_id": "P46-E22-VERIFY",
+  "independent_backend": {
+    "affine_lines": "frozenset cosets of six linear equations over F5",
+    "independence_ceiling": "integration logic and witnesses independently checked; upstream exhaustive computations are trusted through their pinned dual receipts, not rerun",
+    "line_sums": "direct ambient integer accumulation",
+    "lower_bound": "primary E22 witness plus the second E08 maximizing-profile witness",
+    "root_carrier": "independent coordinate-pair comprehension for D4",
+    "upper_bound": "conditional semantic and hash checks on both upstream case records"
+  },
+  "inputs": {
+    "checker": "scripts/p46_e22_s9b_d4_unrestricted_extremality_verify.py",
+    "checker_sha256": "0ce06cd8850233fa693a608bc361878f9141aa8165b130042e703b55dafe8e48",
+    "primary_receipt": "reports/P46_E22_S9B_D4_UNRESTRICTED_EXTREMALITY.json",
+    "primary_receipt_sha256": "035a8746073288d271465a8786d4ec7c11c68720243253971c9cf1be95d8cd8b",
+    "producer": "scripts/p46_e22_s9b_d4_unrestricted_extremality.py",
+    "producer_imported": false,
+    "producer_sha256": "35650bde2f4b0d8da66395c9f5d5a53da720e25e261d724b981234fed81811f8",
+    "upstream_receipt_sha256": {
+      "P46_E08_D4_RESTRICTED_EXTREMALITY.json": "d8559ba1c8cdce0e4fbad9c956ceebe22c777fae4ffd5e618433b29f667303c1",
+      "P46_E08_D4_RESTRICTED_EXTREMALITY_INDEPENDENT_VERIFY.json": "3c19345992fd16497df93c635823b044494aa086758757a78059b825a1987b48",
+      "P46_E21_S9A_D4_AT_MOST_ONE_FULL_CERTIFICATE.json": "2483c37bb06f10cb65aa558949ad8ed3201f9124dcfe9d02d76948112b8ce483",
+      "P46_E21_S9A_D4_AT_MOST_ONE_FULL_CERTIFICATE_INDEPENDENT_VERIFY.json": "e8adc070124c785c99a44574854dadd9260735ce1b3a865b571f62c572e1fda7"
+    }
+  },
+  "mutation_checks": {
+    "duplicate_root_rejected": true,
+    "noncentred_witness_rejected": true,
+    "partition_gap_rejected": true,
+    "partition_overlap_rejected": true,
+    "primary_status_rechecked": true,
+    "tampered_upstream_hash_rejected": true,
+    "unconditional_claim_promotion_rejected": true,
+    "wrong_upper_bound_rejected": true
+  },
+  "non_claims": [
+    "a rerun of the 467140608-labeling E08 weighted census",
+    "a replay of the 6428 E21 UNSAT leaves",
+    "a hand-only, DRAT/LRAT, or proof-assistant proof",
+    "an unconditional proof of Z_D4(5) = 12 from the distributed evidence package",
+    "an extremal theorem for any other carrier or order",
+    "novelty, priority or firstness"
+  ],
+  "pass": true,
+  "project_id": "P46",
+  "results": {
+    "alternate_witness": {
+      "centred": true,
+      "direction_profile_in_equation_order": [
+        5,
+        5,
+        0,
+        0,
+        0,
+        2
+      ],
+      "full_direction_count": 2,
+      "root_bijection": true,
+      "z": 12,
+      "zero_supports_by_direction": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      ]
+    },
+    "conditional_unrestricted_maximum_z_d4_5": 12,
+    "independent_partition": {
+      "at_least_two": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "at_most_one": [
+        0,
+        1
+      ]
+    },
+    "primary_witness": {
+      "centred": true,
+      "direction_profile_in_equation_order": [
+        5,
+        5,
+        0,
+        1,
+        1,
+        0
+      ],
+      "full_direction_count": 2,
+      "root_bijection": true,
+      "z": 12,
+      "zero_supports_by_direction": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        []
+      ]
+    }
+  },
+  "route_id": "S9B",
+  "schema": "p46.e22.s9b_d4_unrestricted_extremality_independent_verify.v1",
+  "status": "PASS"
+}

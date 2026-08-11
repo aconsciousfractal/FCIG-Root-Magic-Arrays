@@ -1,0 +1,118 @@
+\section{Root-magic arrays and affine zero-line profiles}
+\label{sec:definitions}
+
+Let \(q\) be an odd prime power and identify the affine plane with
+\(V=\F_q^2\).  Its lines are the cosets of the \(q+1\) one-dimensional
+subspaces of \(V\).  We use coordinates \((x,y)\); the rows and columns are
+two parallel classes, while the two distinguished diagonals through the
+origin have equations \(x=y\) and \(x=-y\); odd characteristic makes them
+distinct.  At nonprime order all incidence
+arithmetic is performed in the actual field \(\F_q\), never in the residue
+ring \(\Z/q\Z\).
+
+Whenever the affine plane is displayed as a \(q\times q\) matrix, fix a
+bijection
+\[
+ \iota:\{0,\ldots,q-1\}\longrightarrow\F_q,
+ \qquad \iota(q-1-i)=-\iota(i).                       \tag{2.1}
+\]
+Such an ordering exists because \(q\) is odd, and its middle index represents
+zero.  Matrix cell \((i,j)\) represents
+\((\iota(i),\iota(j))\).  Thus the main and antidiagonal index sets represent
+exactly \(x=y\) and \(x=-y\).  This ordering is part of the root-magic
+normalization, not an implicit identification of field elements with integers.
+
+Let \(E\) be a finite-dimensional real inner-product space and let
+\(\PhiRoot\subset E\) be a finite centrally symmetric spanning
+configuration.  Root systems are always used in a declared exact
+realization.  In particular, the line sums below are equalities in \(E\) (or
+in an exact coordinate ring embedded in \(E\)); they are not congruences in
+\(\F_q\).
+
+\begin{definition}\label{def:root-magic}
+Assume \(|\PhiRoot|=q^2-1\).  A \emph{root-magic array} of order \(q\) on
+\(\PhiRoot\) is a bijection
+\[
+ A:\F_q^2\longrightarrow \PhiRoot\cup\{0\}
+\]
+for which every row, every column and the two distinguished diagonals have
+zero sum in \(E\).
+\end{definition}
+
+We call \((\PhiRoot,q)\) an \emph{admissible irreducible root-system pair}
+when \(q\) is an odd prime power, \(\PhiRoot\) is an irreducible finite real
+reflection root system in a declared exact realization, and
+\(|\PhiRoot|=q^2-1\).
+
+For the complete affine-line invariant \(Z(A)\), precomposition by an affine
+collineation permutes affine lines and therefore preserves \(Z(A)\); in that
+setting a translation may move the unique zero to the origin.  A translation
+need not preserve the two named diagonal lines through the origin, so it does
+not automatically preserve the displayed root-magic normalization.
+Postcomposition by an invertible linear map of \(E\) preserves which line
+sums vanish.  We state the precise cell and value actions in every finite
+quotient.
+
+For a projective direction \(d\in\mathbb P^1(\F_q)\), define
+\[
+ p_A(d)=\#\set{L:L\text{ is parallel to }d,
+                       \ \sum_{x\in L}A(x)=0}.
+\]
+The labelled directional profile is \(d\mapsto p_A(d)\), and its canonical
+fingerprint is the decreasing rearrangement of these \(q+1\) numbers.  Put
+\[
+ Z(A)=\sum_{d\in\mathbb P^1(\F_q)}p_A(d),\qquad
+ Z_\Phi(q)=\max_A Z(A),                                  \tag{2.2}
+\]
+where the maximum ranges over all bijective labelings, whether or not they
+are root-magic.
+
+\begin{lemma}[parallel-class completion]\label{lem:parallel-completion}
+If the total label sum is zero, then \(q-1\) zero lines in a parallel class
+force the remaining line in that class to have zero sum.
+\end{lemma}
+
+\begin{proof}
+The \(q\) lines of a parallel class partition \(\F_q^2\).  Their vector sums
+therefore add to the total label sum.  If all but one vanish, so does the last.
+\end{proof}
+
+\begin{proposition}[generic affine upper bound]\label{prop:generic-bound}
+For every bijective labeling by \(\PhiRoot\cup\{0\}\),
+\[
+ Z(A)\leq q^2+q-2.                                      \tag{2.3}
+\]
+\end{proposition}
+
+\begin{proof}
+Let \(B\) be the line--point incidence matrix of \(\AG(2,q)\).  Two distinct
+points lie on one line and every point lies on \(q+1\) lines, whence
+\(B^{\mathsf T}B=qI+J\).  This matrix is positive definite over \(\R\), so no
+nonzero scalar coordinate vector of the labeling can have every line sum
+zero.  Thus some affine line has nonzero vector sum.  By
+Lemma~\ref{lem:parallel-completion}, its parallel class contains at least two
+nonzero lines.  There are \(q(q+1)\) lines in total, proving (2.3).
+\end{proof}
+
+We distinguish three notions.  For odd \(q\), a root-magic array satisfies
+the selected \(2q+2\) distinct line constraints.  It is \emph{line-exact}
+when no additional affine line
+vanishes, so \(Z(A)=2q+2\).  It is \emph{extremal} only when
+\(Z(A)=Z_\Phi(q)\).  Neither implication ``line-exact implies extremal'' nor
+the universal equality \(Z_\Phi(q)=2q+2\) is assumed.
+
+The larger constructions use the following elementary device.
+
+\begin{lemma}[central antisymmetry]\label{lem:antisymmetry}
+Let \(q\) be odd, \(A(0)=0\), and
+\[
+ A(-x)=-A(x)\qquad(x\in\F_q^2).                         \tag{2.4}
+\]
+Then every affine line through the origin has zero label sum.
+\end{lemma}
+
+\begin{proof}
+Negation preserves each line through the origin.  Its only fixed point is the
+origin, while every other point occurs in a pair \(\{x,-x\}\) whose labels
+cancel by (2.4).
+\end{proof}

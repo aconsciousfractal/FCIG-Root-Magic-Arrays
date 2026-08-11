@@ -1,0 +1,123 @@
+{
+  "affine_line_audit": {
+    "affine_line_sum_energy": 48720,
+    "all_affine_zero_lines": 86,
+    "column_zero_count": 29,
+    "direction_zero_line_profile": [
+      29,
+      29,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "main_diagonal_zero_count": 2,
+    "row_zero_count": 29
+  },
+  "carrier_audit": {
+    "carrier_exactly_D21_union_zero": true,
+    "distinct_nonzero_roots": 840,
+    "labels": 841,
+    "squared_norm_histogram": {
+      "2": 840
+    },
+    "zero_multiplicity": 1
+  },
+  "central_antisymmetry_audit": {
+    "failures": [],
+    "fixed_cell_zero": true,
+    "pass": true
+  },
+  "certificate": {
+    "bytes": 10440,
+    "path": "data/P46_S10C_D21_ROOT_MAGIC_FRAME.json",
+    "sha256": "faad9b4c065440a524ea8a559d1f6223a94fb891afeeb73c554ef464512b0ee9"
+  },
+  "command": "python -X utf8 -B scripts/p46_e31_s10c_d21_root_magic_frame.py --write-receipt",
+  "completed_at_utc": "2026-08-10T23:33:22.765407+00:00",
+  "construction_contract": {
+    "central_antisymmetry": "A[-r,-c]=-A[r,c] on F_29^2",
+    "proof_dependency": "the integer root-id grid only; no optimizer is required for replay"
+  },
+  "decision": "PASS_EXACT_D21_ROOT_MAGIC_FRAME_CONSTRUCTION",
+  "elapsed_ms": 105,
+  "environment": {
+    "arithmetic": "exact Python integers",
+    "external_solver_required": false,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "experiment_id": "P46-E31",
+  "grid_digest": "f7b0c5a6864ac2b82bfebfdddb87c6b7fa7a7ac46e68307c7e65cdfb41e65cec",
+  "mutation_controls": {
+    "passed": 8,
+    "results": [
+      {
+        "id": "certificate_hash_bitflip_rejected",
+        "pass": true
+      },
+      {
+        "id": "duplicate_root_identifier_rejected",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_preserves_rows",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_column_gate",
+        "pass": true
+      },
+      {
+        "id": "positive_row_swap_breaks_central_symmetry",
+        "pass": true
+      },
+      {
+        "id": "single_negative_cell_rejects_carrier_or_symmetry",
+        "pass": true
+      },
+      {
+        "id": "extremality_overclaim_rejected",
+        "pass": true
+      },
+      {
+        "id": "solver_is_not_runtime_dependency",
+        "pass": true
+      }
+    ],
+    "total": 8
+  },
+  "non_claims": [
+    "The certificate proves one D21 frame and the lower bound Z_D21(29)>=86, not exact D21 affine extremality.",
+    "No infinite-family, novelty, priority or firstness claim is made.",
+    "Discovery-time MILP and meet-in-the-middle code are not proof dependencies."
+  ],
+  "pass": true,
+  "schema": "p46_e31_s10c_d21_root_magic_frame_v1",
+  "started_at_utc": "2026-08-10T23:33:22.660575+00:00",
+  "status": "PASS"
+}

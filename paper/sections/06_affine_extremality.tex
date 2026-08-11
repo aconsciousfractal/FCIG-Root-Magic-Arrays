@@ -1,0 +1,105 @@
+\section{A conditional affine-extremality route for
+\texorpdfstring{\(D_4\)}{D4} at order five}
+\label{sec:extremality}
+
+For a centered bijection, meaning one with \(A(0)=0\),
+\(A:\AG(2,5)\to\PhiRoot(D_4)\cup\{0\}\), a direction is \emph{full} if all
+five of its parallel lines have zero sum.  Let \(k(A)\) be the number of full
+directions.  The proposed exact maximum separates naturally into the two
+regimes \(k(A)\geq2\) and \(k(A)\leq1\).  The first is settled
+unconditionally below; the second is recorded as a conditional certificate
+implication.
+
+\subsection{At least two full directions}
+
+Affine invariance lets us normalize two full classes as rows and columns.
+The exact row/column-resolution census contains 467,140,608 normalized
+labelings.  Scanning the other twenty affine lines gives precisely the four
+profile strata
+\[
+\begin{array}{c|r}
+\text{profile}&\text{normalized mass}\\ \hline
+(5,5,0,0,0,0)&435,142,656\\
+(5,5,1,0,0,0)&31,260,672\\
+(5,5,1,1,0,0)&368,640\\
+(5,5,2,0,0,0)&368,640.
+\end{array}                                               \tag{6.1}
+\]
+In particular, this regime has maximum 12.  The two maximizing strata are
+the last two rows of (6.1), not four distinct maximizing profiles.
+
+The computation is organized structurally.  The 138 zero four-blocks and 384
+zero five-blocks split into five \(\Aut(D_4)\)-types according to size,
+primitivity, rank and antipodal-pair data.  There are 171,216 row resolutions,
+165 value orbits and 777 orthogonal column resolutions over the representatives.
+After restoring exact orbit weights, the decorated extra zero-line traces
+form fifteen orbits under the order-32 centered axis-pair stabilizer times
+\(\Aut(D_4)\).  Their masses sum to (6.1).  An independently implemented
+exact scanner agrees on every profile, trace type, mass and stabilizer.
+
+\subsection{At most one full direction}
+
+Lemma~\ref{lem:parallel-completion} implies that each directional count lies
+in \(\{0,1,2,3,5\}\).  Any counterexample with \(Z(A)\geq13\) and at most
+one full direction therefore belongs to one of 3,492 ordered profiles.  The
+induced \(\PGL(2,5)\)-action on the six directions reduces these to 54
+canonical profiles.
+
+\begin{proposition}[conditional E21 implication]\label{thm:d4-one-full}
+Assume that the distributed E21 cube trees form the declared complete
+partition and that every one of their 6,428 terminal cubes is unsatisfiable.
+If \(k(A)\leq1\), then \(Z(A)\leq12\).
+\end{proposition}
+
+\begin{proof}[Proof of the conditional implication]
+For each canonical profile an exact Boolean encoding assigns the 24 distinct
+\(D_4\) roots to the noncentral cells, computes every selected affine-line
+coordinate sum by exact partial-sum automata, enforces the six directional
+counts and excludes a second full direction.  Selected zero-line variables
+may omit actual zero lines; this relaxation is complete for an upper bound,
+since any labeling with \(Z\geq13\) may select thirteen of its zero lines.
+
+Adaptive cube trees partition every hard profile.  Budget exhaustion creates
+children and is never treated as an unsatisfiable leaf.  Under the stated E21
+premise, every terminal subproblem is unsatisfiable, so no
+one-full-direction counterexample exists.  The distributed artifacts record a
+CaDiCaL construction and a no-producer-import Glucose replay using a different
+permutation encoding and totalizer, together with missing-child, false-leaf,
+wrong-profile and hash mutations.
+\end{proof}
+
+The archived receipts report a dual-solver exact computation, but they are not
+a hand proof or a DRAT/LRAT formal proof.  A fresh full replay of every leaf
+is not included in the distributed evidence package; accordingly the UNSAT premise is
+not promoted here to an unconditional theorem.
+
+\begin{corollary}[conditional unrestricted \(D_4\) value]
+\label{thm:d4-extremality}
+Under the E21 premise in Proposition~\ref{thm:d4-one-full}, every centered
+bijection
+\(A:\AG(2,5)\to\PhiRoot(D_4)\cup\{0\}\),
+\[
+ Z(A)\leq12,\qquad Z_{D_4}(5)=12.                      \tag{6.2}
+\]
+\end{corollary}
+
+\begin{proof}
+If \(k(A)\leq1\), apply Proposition~\ref{thm:d4-one-full}.  If \(k(A)\geq2\),
+apply the exact census summarized in (6.1).  These cases are disjoint and
+exhaust all possibilities.  Two retained labelings have profiles
+\[
+ (5,5,0,1,1,0),\qquad (5,5,0,0,0,2),
+\]
+and direct ambient-integer recomputation verifies that each has exactly twelve
+zero lines.  Thus the upper bound is attained.
+For an arbitrary (not initially centered) bijection, translate the affine
+domain so that the unique cell carrying zero moves to the origin.  Translation
+permutes affine lines and preserves their sums, reducing to the centered case.
+\end{proof}
+
+The E22 integration certificate independently reconstructs the affine plane,
+the \(D_4\) carrier, the case partition and both witnesses, while pinning the
+two upstream receipt pairs.  It does not rerun either large enumeration and
+therefore verifies the logical integration conditionally on E21.  Equation
+(6.2) supplies no unconditional claim from the distributed evidence and no universal
+formula for other root systems.

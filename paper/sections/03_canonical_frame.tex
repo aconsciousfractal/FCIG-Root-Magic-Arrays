@@ -1,0 +1,209 @@
+\section{The canonical balance frame}\label{sec:frame}
+
+We now separate the linear algebra of the displayed square from its eventual
+root-system image.  Let \(V_n=\R^{n\times n}\), with Frobenius inner product,
+and let \(\cW_n\) be the matrices with zero row and column sums.  Let
+\(\cM_n\subset\cW_n\) impose in addition zero main- and antidiagonal sums.
+Indices run from \(0\) to \(n-1\), and
+\(\baridx{j}=n-1-j\).
+
+Put
+\[
+ P=I-\frac1nJ,\qquad R e_j=e_{\baridx j},\qquad
+ D=P,\qquad H=PR.                                    \tag{3.1}
+\]
+Then \(X\mapsto PXP\) is the orthogonal projector onto \(\cW_n\).  On that
+space, \(D\) and \(H\) represent the two diagonal functionals.  With
+\[
+ a=n-1,\qquad c=\tr(R)-1,\qquad \Delta=a^2-c^2,       \tag{3.2}
+\]
+their Gram matrix is
+\[
+ G_n=\begin{pmatrix}a&c\\c&a\end{pmatrix}.
+\]
+Thus \(c=0\) for odd \(n\), but \(c=-1\) for even \(n\).  This coupling is
+the parity correction that must not be omitted.
+
+\begin{proposition}\label{prop:dim-balance}
+For every integer \(n\geq3\),
+\[
+ \dim\cM_n=(n-1)^2-2=n^2-2n-1.                         \tag{3.3}
+\]
+Equivalently, the row, column and two diagonal equations have rank \(2n+1\).
+\end{proposition}
+
+\begin{proof}
+The row and column constraints have rank \(2n-1\) and kernel \(\cW_n\), of
+dimension \((n-1)^2\).  Moreover
+\[
+ \det G_n=
+ \begin{cases}
+ (n-1)^2,&n\text{ odd},\\
+ n(n-2),&n\text{ even},
+ \end{cases}
+\]
+which is positive for \(n\geq3\).  The two diagonal functionals are therefore
+independent on \(\cW_n\), proving (3.3).  This recovers the known dimension
+result in our normalization \cite{Ward1980,HouEtAl2013}.
+\end{proof}
+
+For \(X\in V_n\), set \(Y=PXP\), \(d(X)=\ip{Y}{D}\) and
+\(h(X)=\ip{Y}{H}\), and define
+\[
+ \lambda(X)=\frac{a d(X)-c h(X)}{\Delta},\qquad
+ \mu(X)=\frac{a h(X)-c d(X)}{\Delta}.                  \tag{3.4}
+\]
+
+\begin{theorem}[canonical projector]\label{thm:canonical-projector}
+For \(n\geq3\), the orthogonal projector \(Q_n:V_n\to\cM_n\) is
+\[
+ Q_n(X)=PXP-\lambda(X)P-\mu(X)PR.                      \tag{3.5}
+\]
+For the matrix unit \(E_{ij}\), writing \(u_i=Pe_i\),
+\(d_{ij}=\delta_{ij}-1/n\) and
+\(h_{ij}=\delta_{i,\baridx j}-1/n\), its projected cell vector is
+\[
+ v_{ij}=u_i u_j^{\mathsf T}-\lambda_{ij}P-\mu_{ij}PR, \tag{3.6}
+\]
+where (3.4) is evaluated at \((d_{ij},h_{ij})\).
+\end{theorem}
+
+\begin{proof}
+Projection onto \(\cW_n\) gives \(PXP\).  The coefficients (3.4) solve the
+Gram system for its projection onto \(\operatorname{span}\{D,H\}\).
+Subtracting that component gives a self-adjoint idempotent whose image is
+exactly the simultaneous kernel of the row, column and two diagonal
+functionals.  Formula (3.6) is (3.5) applied to a matrix unit.
+\end{proof}
+
+\begin{proposition}[projected-cell Parseval frame]\label{prop:parseval}
+The \(n^2\) vectors \(v_{ij}=Q_n(E_{ij})\) form a Parseval frame for
+\(\cM_n\): for every \(X\in\cM_n\),
+\[
+ \sum_{i,j}|\ip{X}{v_{ij}}|^2=\norm{X}_F^2,\qquad
+ X=\sum_{i,j}\ip{X}{v_{ij}}v_{ij}.                    \tag{3.7}
+\]
+Their sums along every row, every column and the two main diagonals vanish.
+\end{proposition}
+
+\begin{proof}
+The matrix units are an orthonormal basis of \(V_n\), and \(Q_nX=X\) on
+\(\cM_n\).  Hence
+\(\ip{X}{Q_nE_{ij}}=\ip{X}{E_{ij}}\), so (3.7) is ordinary Parseval and
+reconstruction followed by \(Q_n\).  Each selected line indicator lies in
+\(\cM_n^\perp\), which gives the line identities.  This is the standard
+projected-orthonormal-basis frame mechanism, specialized by (3.5).
+\end{proof}
+
+\subsection{Norm strata}
+
+For odd \(n\), the squared cell norms have three values:
+\begin{align*}
+ \norm{v_{ij}}^2
+ &=\frac{(n-1)^3-2}{n^2(n-1)}
+ &&\text{off both diagonals},\\
+ &=\frac{(n-1)^2(n-2)-1}{n^2(n-1)}
+ &&\text{on exactly one diagonal},\\
+ &=\frac{(n-1)(n-3)}{n^2}
+ &&\text{at the centre}.
+\end{align*}
+The multiplicities are \((n-1)^2\), \(2(n-1)\) and one.  For even
+\(n\geq4\) there are two strata:
+\begin{align*}
+ \norm{v_{ij}}^2
+ &=\frac{(n-1)^2(n-2)-2}{n^2(n-2)}
+ &&\text{off both diagonals},\\
+ &=\frac{(n-1)(n-2)}{n^2}
+ &&\text{on a diagonal},
+\end{align*}
+with multiplicities \(n(n-2)\) and \(2n\).  These formulas follow by taking
+the diagonal entries of the projector (3.5).  Their weighted sums equal
+\(\dim\cM_n\), as required by \(\tr Q_n\).  At \(n=3\) the centre vector
+vanishes and the other eight cells form, after one uniform similarity, the
+root configuration \(B_2\).
+
+\subsection{Root-magic synthesis}
+
+Let \(A:\F_q^2\to\PhiRoot\cup\{0\}\) be root-magic, use the ordering
+\(\iota\) in (2.1), and write
+\(A_{ij}=A(\iota(i),\iota(j))\).  Suppose that \(\PhiRoot\) is invariant
+under a group \(G_\Phi\leq O(E)\) whose representation on
+\(E=\operatorname{span}_{\mathbb R}\PhiRoot\) is irreducible.  For a root
+system we take \(G_\Phi\) to be its reflection group.  Define
+\[
+ T_A:\cM_q\longrightarrow E,\qquad
+ T_A(X)=\sum_{i,j}X_{ij}A_{ij}.                         \tag{3.8}
+\]
+Every scalar coordinate matrix \((\ip{A_{ij}}y)_{ij}\) belongs to
+\(\cM_q\), because the two matrix diagonals are exactly the two named affine
+diagonals under (2.1).  Hence
+\[
+ T_A(v_{ij})=A_{ij},\qquad
+ T_A^*y=(\ip{A_{ij}}y)_{i,j}.                          \tag{3.9}
+\]
+
+Writing \(c_\Phi=r^{-1}\sum_{\alpha\in\PhiRoot}\norm{\alpha}^2\), the inner
+products and resulting moment constants used in this paper are:
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}
+\toprule
+carrier realization & declared inner product & \(c_\Phi\)\\
+\midrule
+\(B_2\) in (4.1) &
+\(\ip{x}{y}=x^{\mathsf T}\!\begin{psmallmatrix}1&-1\\-1&2\end{psmallmatrix}y\)
+& \(6\)\\
+\(D_r=\{\pm e_i\pm e_j\}\) & Euclidean & \(4(r-1)\)\\
+\(B_r=\{\pm e_i\}\cup\{\pm e_i\pm e_j\}\) & Euclidean & \(4r-2\)\\
+\(C_r=\{\pm2e_i\}\cup\{\pm e_i\pm e_j\}\) & Euclidean & \(4(r+1)\)\\
+\(I_2(12;t)\) in (5.1) & Euclidean & \(6(1+t^2)\)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The additive classifications use only vector addition; the metric is needed
+for the coisometry, norms and Gram data.
+
+\begin{theorem}[scaled coisometry and kernel]\label{thm:coisometry}
+Let
+\[
+ c_\Phi=\frac1r\sum_{\alpha\in\PhiRoot}\norm{\alpha}^2.
+\]
+Then
+\[
+ T_AT_A^*=c_\Phi I_E.                                 \tag{3.10}
+\]
+Consequently \(T_A\) is the unique linear map with the cell images (3.9), is
+surjective, and has nonzero singular values all equal to \(\sqrt{c_\Phi}\).
+Moreover
+\[
+ \dim\ker T_A=q^2-2q-1-r,                             \tag{3.11}
+\]
+and \(c_\Phi^{-1}T_A^*T_A\) is the orthogonal projector onto
+\((\ker T_A)^\perp\).
+\end{theorem}
+
+\begin{proof}
+The root moment
+\(S_\Phi=\sum_{\alpha\in\PhiRoot}\alpha\otimes\alpha\) commutes with every
+element of \(G_\Phi\), because \(G_\Phi\) permutes \(\PhiRoot\).  Its
+eigenspaces are \(G_\Phi\)-invariant, so irreducibility forces
+\(S_\Phi=c_\Phi I\); the value of the scalar follows by taking traces.  Now
+\[
+ T_AT_A^*y=\sum_{i,j}\ip{A(i,j)}yA(i,j)
+           =\sum_{\alpha\in\PhiRoot}\ip{\alpha}y\alpha
+           =c_\Phi y.
+\]
+The remaining statements follow from rank--nullity and (3.10).  Uniqueness
+uses that the \(v_{ij}\) span \(\cM_q\).
+\end{proof}
+
+Writing \(w_{ij}=c_\Phi^{-1}T_A^*A(i,j)\) and
+\(k_{ij}=v_{ij}-w_{ij}\), the two projected cell families are Parseval frames
+for \((\ker T_A)^\perp\) and \(\ker T_A\), and
+\[
+ \ip{w_{ij}}{w_{kl}}=\frac{\ip{A(i,j)}{A(k,l)}}{c_\Phi},\qquad
+ \ip{k_{ij}}{k_{kl}}=\ip{v_{ij}}{v_{kl}}
+  -\frac{\ip{A(i,j)}{A(k,l)}}{c_\Phi}.                \tag{3.12}
+\]
+Thus the universal location strata and the carrier's root-length strata
+separate exactly.

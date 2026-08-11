@@ -1,0 +1,150 @@
+\section{Exceptional root-magic constructions}
+\label{sec:constructions}
+
+The cardinality condition \(|\PhiRoot|+1=q^2\) holds for
+\(B_{12}\) and \(C_{12}\) at \(q=17\), and for \(D_{21}\) at \(q=29\).
+We use the exact integral realizations
+\begin{align*}
+ B_{12}&=\{\pm e_i\}\cup\{\pm e_i\pm e_j:i<j\},\\
+ C_{12}&=\{\pm2e_i\}\cup\{\pm e_i\pm e_j:i<j\},\\
+ D_{21}&=\{\pm e_i\pm e_j:i<j\}.                       \tag{7.1}
+\end{align*}
+Coordinates are numbered from zero in the certificates and from one in (7.1).
+
+The construction pattern is the same in all three cases.  Choose one root
+from each antipodal pair, partition most representatives into oriented
+zero-sum groups, and place the unused pairs with zero in a central row.  The
+positive rows are ordered by a short permutation certificate and the negative
+rows are forced by central antisymmetry.  Rows and diagonals then vanish by
+construction; only the exact column equations remain to be checked.
+
+\subsection{The \texorpdfstring{\(B_{12}\)}{B12} frame}
+
+There are 144 antipodal pairs.  A first exact certificate partitions their
+representatives into eight oriented 17-sets \(G_1,\ldots,G_8\) and an
+eight-element set \(H\), with
+\(\sum_{\alpha\in G_i}\alpha=0\).  The positive and negative copies of the
+\(G_i\), together with \(\{0\}\cup H\cup(-H)\), are seventeen disjoint
+zero-sum blocks.
+
+\begin{theorem}[\(B_{12}\) frame]\label{thm:b12-frame}
+There exists a bijection
+\[
+ A:\F_{17}^2\longrightarrow B_{12}\cup\{0\}
+\]
+such that every row, every column and the two main diagonals have sum zero in
+\(\Z^{12}\).  It satisfies \(A(-r,-c)=-A(r,c)\), and its complete affine
+profile is
+\[
+ (17,17,1^{16}).                                        \tag{7.2}
+\]
+In particular, it has exactly 50 zero affine lines.
+\end{theorem}
+
+\begin{proof}[Exact certificate proof]
+Keep the central antipodal row fixed and order the eight positive zero-sum
+groups by the eight permutations in the certificate.  Define the negative
+rows by central antisymmetry.  This preserves the carrier bijection and proves
+all row sums.  The two diagonals are fixed by \((r,c)\mapsto(-r,-c)\), whose
+only fixed cell contains zero, so their entries cancel in opposite pairs.
+Exact integer addition independently in the producer and no-import verifier
+gives zero for all seventeen columns.  Finally,
+Lemma~\ref{lem:antisymmetry} supplies the line through the origin in every
+direction, and the complete 306-line scan finds no further zero line outside
+the row and column classes.  This proves (7.2).
+\end{proof}
+
+Doubling the short roots in this grid, while fixing the long roots, does not
+give a \(C_{12}\) frame: exactly seven rows and seven columns remain zero,
+though both diagonals still vanish.  Thus the next construction is genuinely
+separate.
+
+\subsection{The orbit-separated \texorpdfstring{\(C_{12}\)}{C12} frame}
+
+\begin{theorem}[\(C_{12}\) frame]\label{thm:c12-frame}
+There exists a centrally antisymmetric bijection
+\[
+ A:\F_{17}^2\longrightarrow C_{12}\cup\{0\}
+\]
+whose rows, columns and two main diagonals have zero sum in \(\Z^{12}\).
+Its complete affine profile is again
+\[
+ (17,17,1^{16}),\qquad Z(A)=50.                         \tag{7.3}
+\]
+\end{theorem}
+
+\begin{proof}[Exact certificate proof]
+The certificate indexes first the twelve short pairs \(\pm2e_i\), then the
+132 long pairs.  It partitions these 144 ids into eight signed 17-groups and
+an eight-pair central set.  Every id occurs once, each signed group sums to
+zero, and the short-pair counts in the positive groups are
+\((1,0,0,1,1,0,1,0)\); hence the two root orbits occur at their correct,
+distinct scales.
+
+Place the groups using the eight stored permutations, complete by central
+antisymmetry, and put the unused pairs with zero in row zero.  Exact integer
+reconstruction proves the carrier, every row and every column.  Antisymmetry
+proves the diagonal sums and all central affine lines.  Two separately
+implemented full affine-plane scans agree that the remaining zero lines are
+exactly the rows and columns, giving (7.3).  The no-import verifier also
+reconstructs the affine \(2\)-design incidence parameters and the energy
+identity
+\[
+ \sum_L\norm{\sum_{x\in L}A(x)}^2
+ =17\sum_x\norm{A(x)}^2=10608.                          \tag{7.4}
+\]
+\end{proof}
+
+\begin{corollary}\label{cor:c12-counterexample}
+\[
+ Z_{C_{12}}(17)\geq50>36=2\cdot17+2.                   \tag{7.5}
+\]
+Consequently \(Z_\Phi(q)=2q+2\) is not a universal identity over the
+admissible irreducible root-system pairs defined in
+Section~\ref{sec:definitions}.
+\end{corollary}
+
+The number 50 in (7.5) is a lower bound, not an exact value.
+
+\subsection{The \texorpdfstring{\(D_{21}\)}{D21} frame}
+
+There are 420 antipodal pairs in \(D_{21}\).  An exact row-resolution
+certificate partitions them into fourteen oriented zero-sum 29-groups and
+fourteen remaining pairs.  The positive groups, their negatives and the
+central paired row form 29 disjoint zero-sum rows.  A second certificate
+orders these rows simultaneously.
+
+\begin{theorem}[\(D_{21}\) frame]\label{thm:d21-frame}
+There exists a centrally antisymmetric bijection
+\[
+ A:\F_{29}^2\longrightarrow D_{21}\cup\{0\}
+\]
+whose rows, columns and two main diagonals have zero sum in \(\Z^{21}\).
+Its complete affine profile is
+\[
+ (29,29,1^{28}),\qquad Z(A)=86.                         \tag{7.6}
+\]
+Therefore
+\[
+ Z_{D_{21}}(29)\geq86>60=2\cdot29+2.                   \tag{7.7}
+\]
+\end{theorem}
+
+\begin{proof}[Exact certificate proof]
+The certificate is a \(29\times29\) array of root identifiers.  Exact
+decoding shows that each of the 840 signed roots and zero occurs once.  Direct
+integer addition gives zero for every row and column.  The identity
+\(A(-r,-c)=-A(r,c)\), with \(A(0,0)=0\), gives the two diagonal sums and all
+central affine lines.  A scan of all 870 affine lines finds precisely the 29
+rows, 29 columns and the central line in each other direction, proving (7.6).
+The producer and a no-producer-import verifier separately reconstruct the
+carrier, line system, energy
+\[
+ 29\sum_x\norm{A(x)}^2=29\cdot840\cdot2=48720,
+\]
+central antisymmetry and the canonical grid digest.
+\end{proof}
+
+Theorem~\ref{thm:d21-frame} is an existence theorem and a strict lower bound.
+It does not prove that 86 is the exact value of \(Z_{D_{21}}(29)\), nor does
+it supply an infinite family.
