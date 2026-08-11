@@ -1,0 +1,45 @@
+{
+  "schema": "root_magic_arrays_owner_publication_decision_v1",
+  "decision": "PUBLISH_REPOSITORY_AND_CLOSE_EXTERNAL_REVIEW_GATE",
+  "date": "2026-08-11",
+  "owner_authorized": true,
+  "external_review_required": false,
+  "external_pass_claimed": false,
+  "publication": {
+    "repository_url": "https://github.com/aconsciousfractal/FCIG-Root-Magic-Arrays",
+    "repository_public": true,
+    "initial_published_commit": "d0781d049294a94f12dac3e5cee3067c7cd9bcce",
+    "initial_published_tree": "7823ed49702863da3e3af38772bdccc6926bb6fe",
+    "verified_remote_main": "d0781d049294a94f12dac3e5cee3067c7cd9bcce",
+    "verification_method": "git ls-remote origin refs/heads/main",
+    "pdf_sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c"
+  },
+  "finalization": {
+    "content_commit": "81d35340770806baea1291dd47034c6513811db5",
+    "content_tree": "67a57297eb81a696acf627001b7154c485ca3212",
+    "fast_forward_required": true,
+    "expected_evidence_files": [
+      "CANDIDATE_ATTESTATION.json",
+      "results/public_package_verification.json",
+      "results/git_checkout_verification.json",
+      "results/pdf_build_qa.json",
+      "reviews/R11B_REMEDIATION.json",
+      "reviews/R12_EXTERNAL_REVIEW.json",
+      "reviews/OWNER_PUBLICATION_DECISION.json"
+    ]
+  },
+  "scope": {
+    "repository_published": true,
+    "further_external_review_gate_closed": true,
+    "github_release_created": false,
+    "tag_created": false,
+    "doi_created": false,
+    "arxiv_deposit_created": false,
+    "journal_submission_created": false
+  },
+  "notes": [
+    "This is an owner publication decision, not an external-review verdict.",
+    "The mathematical and computational limitations stated in the manuscript remain unchanged.",
+    "The final evidence commit must be a fast-forward descendant of the initial published commit."
+  ]
+}

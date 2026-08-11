@@ -1,15 +1,20 @@
 {
   "artifacts": {
     "core_replay": {
-      "bytes": 12385,
+      "bytes": 12384,
       "path": "results/public_package_verification.json",
-      "sha256": "c4e0e26ba253d9a70f5f0d354b06715acfe7e4ec7eb895d92ae3cf9f47ec901f"
+      "sha256": "7ab31300326fd5da45ba55fbb8e500d5c29f121dec0e4bc193c15c465d309ae0"
     },
     "external_release_review": null,
     "git_checkout_replay": {
       "bytes": 627,
       "path": "results/git_checkout_verification.json",
-      "sha256": "a612cb7df0bdd9c4cccee4473d8d0b7c42e92806f7abfaa8dd3720a23d7f9f3d"
+      "sha256": "b7c0831c714941f8b66dc6ffeb8bf03e6d8e48c7738cc5f01d8d56aea123210b"
+    },
+    "owner_publication_decision": {
+      "bytes": 1855,
+      "path": "reviews/OWNER_PUBLICATION_DECISION.json",
+      "sha256": "17457ea930d987f60208eda55403f95a4dac5fbff68e680409badede5c3860af"
     },
     "paper_pdf": {
       "bytes": 485150,
@@ -41,33 +46,34 @@
       "bytes": 14606,
       "entries": 138,
       "path": "MANIFEST_SHA256.txt",
-      "sha256": "467ad901679245752df4b56de3befea8cbca50cd80e025c9451126982ddd49a6"
+      "sha256": "ccbb555f560d3950f87f0a3c08e573f9a77edbdc0e29337166eb497f14ff8e90"
     }
   },
-  "content_commit": "dabb820ba244df89d69ee15b5fef038946fd7bce",
-  "content_tree": "ac1c44e6e46f737e5dd1db9d3346a189b0146990",
+  "content_commit": "81d35340770806baea1291dd47034c6513811db5",
+  "content_tree": "67a57297eb81a696acf627001b7154c485ca3212",
   "gates": {
     "committed_head_core_replay": true,
-    "curated_single_root_history": true,
     "external_review_receipt_declares_pass": false,
     "operator_attested_all_page_visual_qa": true,
     "operator_attested_two_build_pdf_identity": true,
+    "owner_publication_decision": true,
     "public_core_replay": true,
+    "single_root_linear_history": true,
     "source_manifest_closed_tree": true
   },
   "notes": [
-    "The mathematical content is stored in a curated root commit; evidence receipts may be carried by a later commit containing evidence-only paths.",
+    "The repository has one linear history rooted at the curated mathematical content; later content and evidence commits are distinguished by the evidence-only allowlist.",
     "The E21-based upper bound is conditional; no content-tree all-leaf replay or DRAT/LRAT proof log is claimed.",
     "A review receipt declares a verdict but is not cryptographically signed; reviewer identity and independence are validated out of band.",
-    "Public release remains the owner's action after a structured external PASS review of the exact reviewed bytes."
+    "The owner published the repository and closed the requirement for another external review; no external PASS receipt is claimed."
   ],
-  "schema": "root_magic_arrays_release_candidate_attestation_v4",
-  "status": "UNTAGGED_RELEASE_CANDIDATE_AWAITING_EXTERNAL_REVIEW",
+  "schema": "root_magic_arrays_release_candidate_attestation_v5",
+  "status": "PUBLISHED_REPOSITORY_OWNER_REVIEW_CLOSED",
   "toolchain": {
     "implementation": "CPython",
     "platform": "Windows-11-10.0.26200-SP0",
     "python": "3.14.6"
   },
   "verification_date": "2026-08-11",
-  "version": "0.1.0"
+  "version": "1.0.0"
 }
