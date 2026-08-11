@@ -11,6 +11,8 @@ This is a theorem paper with exact finite and computer-assisted components.
 5. Read `docs/OPEN_PROBLEMS.md` before interpreting the larger examples.
 6. Inspect `reviews/R11B_REMEDIATION.json` and
    `reviews/R12_EXTERNAL_REVIEW.json` for the repository-review history.
+7. Inspect `reviews/OWNER_PUBLICATION_DECISION.json` for the publication and
+   review-closure boundary.
 
 ## Core replay
 
@@ -47,5 +49,6 @@ on the reference workstation;
 - Exact B12/C12/D21 maxima, infinite families and additional symmetry routes
   remain open.
 - No novelty, priority or firstness is claimed.
-- Release review is valid only when a structured PASS receipt binds the exact
-  reviewed Git tree and PDF.
+- No external PASS is claimed. Repository publication and closure of the
+  further-review gate are explicit owner decisions recorded in a structured
+  receipt; the mathematical limitations above remain unchanged.

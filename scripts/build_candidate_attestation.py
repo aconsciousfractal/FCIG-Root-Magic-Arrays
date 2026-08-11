@@ -1,4 +1,4 @@
-"""Build a fail-closed release-candidate attestation from JSON receipts."""
+"""Build a fail-closed package attestation from structured JSON receipts."""
 
 from __future__ import annotations
 
@@ -19,6 +19,10 @@ from verify import CORE
 ROOT = Path(__file__).resolve().parents[1]
 STATUS_AWAITING_REVIEW = "UNTAGGED_RELEASE_CANDIDATE_AWAITING_EXTERNAL_REVIEW"
 STATUS_REVIEWED = "EXTERNAL_REVIEW_PASSED_AWAITING_OWNER_RELEASE"
+STATUS_PUBLISHED = "PUBLISHED_REPOSITORY_OWNER_REVIEW_CLOSED"
+CANONICAL_REPOSITORY_URL = (
+    "https://github.com/aconsciousfractal/FCIG-Root-Magic-Arrays"
+)
 EVIDENCE_ONLY_PATHS = {
     "CANDIDATE_ATTESTATION.json",
     "results/public_package_verification.json",
@@ -28,6 +32,7 @@ EVIDENCE_ONLY_PATHS = {
     "reviews/EXTERNAL_RELEASE_REVIEW.json",
     "reviews/R11B_REMEDIATION.json",
     "reviews/R12_EXTERNAL_REVIEW.json",
+    "reviews/OWNER_PUBLICATION_DECISION.json",
 }
 
 
@@ -74,11 +79,11 @@ def resolve_content_identity() -> tuple[str, str]:
 
 
 def status_for_gates(gates: dict[str, bool]) -> str:
-    return (
-        STATUS_REVIEWED
-        if gates.get("external_review_receipt_declares_pass") is True
-        else STATUS_AWAITING_REVIEW
-    )
+    if gates.get("owner_publication_decision") is True:
+        return STATUS_PUBLISHED
+    if gates.get("external_review_receipt_declares_pass") is True:
+        return STATUS_REVIEWED
+    return STATUS_AWAITING_REVIEW
 
 
 def evaluate_gates(content_commit: str, content_tree: str) -> dict[str, bool]:
@@ -208,14 +213,61 @@ def evaluate_gates(content_commit: str, content_tree: str) -> dict[str, bool]:
                 and reviewed.get("pdf_sha256") == pdf_sha
             )
 
-    curated_root = git("rev-list", "--count", content_commit) == "1"
+    roots = [
+        row for row in git(
+            "rev-list", "--max-parents=0", content_commit
+        ).splitlines() if row
+    ]
+    merge_commits = [
+        row for row in git("rev-list", "--merges", content_commit).splitlines()
+        if row
+    ]
+    linear_history = len(roots) == 1 and not merge_commits
+
+    owner_record = load_json("reviews/OWNER_PUBLICATION_DECISION.json") or {}
+    publication = (
+        owner_record.get("publication", {})
+        if isinstance(owner_record.get("publication"), dict) else {}
+    )
+    finalization = (
+        owner_record.get("finalization", {})
+        if isinstance(owner_record.get("finalization"), dict) else {}
+    )
+    initial_commit = publication.get("initial_published_commit")
+    initial_tree = publication.get("initial_published_tree")
+    initial_is_ancestor = False
+    if isinstance(initial_commit, str) and len(initial_commit) == 40:
+        initial_is_ancestor = subprocess.run(
+            ["git", "merge-base", "--is-ancestor", initial_commit, content_commit],
+            cwd=ROOT, capture_output=True,
+        ).returncode == 0
+    owner_ok = (
+        owner_record.get("schema")
+        == "root_magic_arrays_owner_publication_decision_v1"
+        and owner_record.get("decision")
+        == "PUBLISH_REPOSITORY_AND_CLOSE_EXTERNAL_REVIEW_GATE"
+        and owner_record.get("owner_authorized") is True
+        and owner_record.get("external_review_required") is False
+        and owner_record.get("external_pass_claimed") is False
+        and publication.get("repository_url") == CANONICAL_REPOSITORY_URL
+        and publication.get("repository_public") is True
+        and publication.get("verified_remote_main") == initial_commit
+        and publication.get("pdf_sha256") == pdf_sha
+        and isinstance(initial_tree, str)
+        and initial_is_ancestor
+        and git("rev-parse", f"{initial_commit}^{{tree}}") == initial_tree
+        and finalization.get("content_commit") == content_commit
+        and finalization.get("content_tree") == content_tree
+        and finalization.get("fast_forward_required") is True
+    )
     return {
-        "curated_single_root_history": curated_root,
+        "single_root_linear_history": linear_history,
         "source_manifest_closed_tree": manifest_check.returncode == 0,
         "public_core_replay": core_ok,
         "committed_head_core_replay": checkout_ok,
         "operator_attested_two_build_pdf_identity": deterministic_ok,
         "operator_attested_all_page_visual_qa": visual_ok,
+        "owner_publication_decision": owner_ok,
         "external_review_receipt_declares_pass": external_ok,
     }
 
@@ -235,6 +287,9 @@ def main() -> None:
         "r11b_hold_review": record("reviews/R11B_EXTERNAL_REVIEW.json"),
         "r11b_remediation": record("reviews/R11B_REMEDIATION.json"),
         "r12_hold_review": record("reviews/R12_EXTERNAL_REVIEW.json"),
+        "owner_publication_decision": record(
+            "reviews/OWNER_PUBLICATION_DECISION.json"
+        ),
         "external_release_review": (
             record("reviews/EXTERNAL_RELEASE_REVIEW.json")
             if (ROOT / "reviews" / "EXTERNAL_RELEASE_REVIEW.json").is_file()
@@ -242,14 +297,17 @@ def main() -> None:
         ),
     }
     gates = evaluate_gates(content_commit, content_tree)
-    required_now = tuple(name for name in gates if name != "external_review_receipt_declares_pass")
+    required_now = tuple(
+        name for name in gates
+        if name != "external_review_receipt_declares_pass"
+    )
     if not all(gates[name] for name in required_now):
         failed = [name for name in required_now if not gates[name]]
         raise SystemExit("FAIL candidate evidence gates: " + ", ".join(failed))
     payload = {
-        "schema": "root_magic_arrays_release_candidate_attestation_v4",
+        "schema": "root_magic_arrays_release_candidate_attestation_v5",
         "status": status_for_gates(gates),
-        "version": "0.1.0",
+        "version": "1.0.0",
         "verification_date": date.today().isoformat(),
         "content_commit": content_commit,
         "content_tree": content_tree,
@@ -261,10 +319,10 @@ def main() -> None:
             "platform": platform.platform(),
         },
         "notes": [
-            "The mathematical content is stored in a curated root commit; evidence receipts may be carried by a later commit containing evidence-only paths.",
+            "The repository has one linear history rooted at the curated mathematical content; later content and evidence commits are distinguished by the evidence-only allowlist.",
             "The E21-based upper bound is conditional; no content-tree all-leaf replay or DRAT/LRAT proof log is claimed.",
             "A review receipt declares a verdict but is not cryptographically signed; reviewer identity and independence are validated out of band.",
-            "Public release remains the owner's action after a structured external PASS review of the exact reviewed bytes."
+            "The owner published the repository and closed the requirement for another external review; no external PASS receipt is claimed."
         ],
     }
     (ROOT / "CANDIDATE_ATTESTATION.json").write_text(

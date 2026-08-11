@@ -118,14 +118,15 @@ python -X utf8 -B scripts/check_candidate_attestation.py
 The PDF receipt records an operator attestation and current-file/log checks;
 it does not cryptographically prove that the builds or visual inspection occurred.
 
-Commit only `CANDIDATE_ATTESTATION.json` and the three evidence files under
-`results/`.  This produces the pre-review evidence commit targeted by the
-external reviewer.
+Commit only `CANDIDATE_ATTESTATION.json`, the three evidence files under
+`results/`, and any structured review/publication receipts. This produces an
+evidence commit without silently mixing evidence into the source manifest.
 
-The attestation records candidate evidence.  It does not create a tag,
-GitHub Release, DOI, arXiv deposit, submission or external-review verdict.
+The attestation records package evidence and publication state. It does not
+create a tag, GitHub Release, DOI, arXiv deposit, submission or external-review
+verdict.
 
-## Integrating an external review
+## Optional future external-review receipt
 
 The reviewer targets the pre-receipt `HEAD`: the commit that already contains
 the curated content root plus the evidence-only verification commit.  Record
@@ -133,15 +134,15 @@ that commit, its tree, tracked-file count and PDF hash in
 `reviews/EXTERNAL_RELEASE_REVIEW.json`.  The receipt cannot bind the commit
 that contains itself.
 
-After the reviewer supplies the source report and verdict, add the structured
+If a future reviewer supplies a source report and verdict, add the structured
 receipt, rerun `scripts/build_candidate_attestation.py`, and commit only the
-receipt and updated attestation.  The builder preserves the original curated
-content identity, verifies that the reviewed commit differs from it only on
+receipt and updated attestation. The builder preserves the current content
+identity, verifies that the reviewed commit differs from it only on
 the evidence allowlist, and checks that the reviewed commit/tree pair is exact.
 Reviewer identity and independence remain out-of-band assertions: the JSON
 receipt is structured and hash-bound, but not cryptographically signed.
 
-Before or simultaneously with distribution of the PDF, the owner must activate
-the canonical GitHub URL printed in the manuscript. This hosting step is not a
-package replay, cannot be inferred from local Git state and must not be marked
-complete until the remote is actually reachable.
+The owner activated the canonical GitHub URL printed in the manuscript and
+closed the requirement for another external review. The exact decision and
+initial remote-main observation are recorded in
+`reviews/OWNER_PUBLICATION_DECISION.json`. This is not an external PASS claim.

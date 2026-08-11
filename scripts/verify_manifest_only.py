@@ -43,6 +43,7 @@ def main() -> None:
             "reviews/EXTERNAL_RELEASE_REVIEW.json",
             "reviews/R11B_REMEDIATION.json",
             "reviews/R12_EXTERNAL_REVIEW.json",
+            "reviews/OWNER_PUBLICATION_DECISION.json",
         ):
             source = ROOT / rel
             if not source.is_file():

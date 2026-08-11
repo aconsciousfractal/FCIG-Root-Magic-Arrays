@@ -1,4 +1,4 @@
-"""Check the release-candidate attestation and its evidence-only carrier."""
+"""Check the package attestation and its evidence-only carrier."""
 
 from __future__ import annotations
 
@@ -23,6 +23,7 @@ EXPECTED_ARTIFACT_PATHS = {
     "r11b_hold_review": "reviews/R11B_EXTERNAL_REVIEW.json",
     "r11b_remediation": "reviews/R11B_REMEDIATION.json",
     "r12_hold_review": "reviews/R12_EXTERNAL_REVIEW.json",
+    "owner_publication_decision": "reviews/OWNER_PUBLICATION_DECISION.json",
     "external_release_review": "reviews/EXTERNAL_RELEASE_REVIEW.json",
 }
 
@@ -30,7 +31,7 @@ EXPECTED_ARTIFACT_PATHS = {
 def main() -> None:
     payload = json.loads((ROOT / "CANDIDATE_ATTESTATION.json").read_text(encoding="utf-8"))
     failures: list[str] = []
-    if payload.get("schema") != "root_magic_arrays_release_candidate_attestation_v4":
+    if payload.get("schema") != "root_magic_arrays_release_candidate_attestation_v5":
         failures.append("unexpected attestation schema")
     content_commit = payload.get("content_commit")
     content_tree = payload.get("content_tree")

@@ -24,6 +24,7 @@ EVIDENCE_PATHS = {
     "results/manuscript_verification.json",
     "reviews/R11B_REMEDIATION.json",
     "reviews/R12_EXTERNAL_REVIEW.json",
+    "reviews/OWNER_PUBLICATION_DECISION.json",
     "reviews/EXTERNAL_RELEASE_REVIEW.json",
 }
 
@@ -44,7 +45,10 @@ def run(
 
 
 def git(*args: str) -> str:
-    return run(["git", *args], cwd=ROOT).stdout.strip()
+    # Preserve the leading status column used by ``git status --porcelain``.
+    # A generic ``strip()`` turns `` M results/...`` into ``M results/...``
+    # and makes the fixed-width parser below drop the first path character.
+    return run(["git", *args], cwd=ROOT).stdout.rstrip("\r\n")
 
 
 def source_changes() -> list[str]:

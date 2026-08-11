@@ -51,7 +51,7 @@ gate because the manuscript states the resulting upper bound conditionally.
 E21 has no DRAT/LRAT log; this limitation is explicit in the paper and
 evidence map.
 
-## Review and release state
+## Review and publication state
 
 Author-operated replay does not constitute external reproduction. Structured
 review receipts in `reviews/` bind declared verdicts to exact Git trees and PDF
@@ -61,11 +61,12 @@ are validated out of band; the JSON receipts are not cryptographically signed.
 
 The archived R11B and R12 reviews both passed the mathematics with declared
 computational limits and returned packaging HOLDs. Their findings and the
-finding-by-finding R11B remediation map are distributed in `reviews/`. The
-current candidate still requires an external PASS on its exact commit/tree/PDF.
-The canonical GitHub URL printed in the PDF must be activated before or
-simultaneously with public PDF distribution; remote creation remains an owner
-action and is not asserted by this local package.
+finding-by-finding R11B remediation map are distributed in `reviews/`. After
+the remaining public-curation finding was corrected, the owner closed the
+requirement for another external review and published this repository. That
+decision is recorded in `reviews/OWNER_PUBLICATION_DECISION.json`; it is an
+owner publication decision, not an external PASS claim. The canonical GitHub
+URL printed in the PDF is active.
 
 See [`docs/CLAIM_LEDGER.md`](docs/CLAIM_LEDGER.md),
 [`docs/PUBLIC_CLAIM_BOUNDARY.md`](docs/PUBLIC_CLAIM_BOUNDARY.md) and

@@ -13,6 +13,7 @@
 | D21 frame | D21 root-id grid; E31 scripts/reports | E31 producer/verifier |
 | repository identity | manifest, checkout receipt, candidate attestation | package gates |
 | external-review history | R11B receipt/remediation map; R12 HOLD receipt | exact commit/tree/PDF bindings |
+| publication decision | `reviews/OWNER_PUBLICATION_DECISION.json` | owner authorization, canonical URL and initial remote-main binding |
 
 The analytical proof source is the manuscript itself. The repository contains
 only the manuscript evidence and reproducibility surface described above.
