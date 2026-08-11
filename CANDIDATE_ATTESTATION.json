@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "core_replay": {
+      "bytes": 12385,
+      "path": "results/public_package_verification.json",
+      "sha256": "c4e0e26ba253d9a70f5f0d354b06715acfe7e4ec7eb895d92ae3cf9f47ec901f"
+    },
+    "external_release_review": null,
+    "git_checkout_replay": {
+      "bytes": 627,
+      "path": "results/git_checkout_verification.json",
+      "sha256": "a612cb7df0bdd9c4cccee4473d8d0b7c42e92806f7abfaa8dd3720a23d7f9f3d"
+    },
+    "paper_pdf": {
+      "bytes": 485150,
+      "pages": 18,
+      "path": "paper/Root_Magic_Arrays.pdf",
+      "sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c"
+    },
+    "pdf_build_qa": {
+      "bytes": 1253,
+      "path": "results/pdf_build_qa.json",
+      "sha256": "6d2a275f948907678cdf540c61673517dbe15ec60a4ce643d4011814b43051b7"
+    },
+    "r11b_hold_review": {
+      "bytes": 1989,
+      "path": "reviews/R11B_EXTERNAL_REVIEW.json",
+      "sha256": "04a8e211fb69a0a13d11f82ae45b28a6609c7c152cf53a797229847b548df176"
+    },
+    "r11b_remediation": {
+      "bytes": 5009,
+      "path": "reviews/R11B_REMEDIATION.json",
+      "sha256": "0b383a618566313dc11b9287d87deab68cd0332011077c7794e64c93730a30bf"
+    },
+    "r12_hold_review": {
+      "bytes": 3128,
+      "path": "reviews/R12_EXTERNAL_REVIEW.json",
+      "sha256": "b1bd2e18960093f341d0ff2bf3026843e5b7cda9b698a97c2cc8fcd2736e1201"
+    },
+    "source_manifest": {
+      "bytes": 14606,
+      "entries": 138,
+      "path": "MANIFEST_SHA256.txt",
+      "sha256": "467ad901679245752df4b56de3befea8cbca50cd80e025c9451126982ddd49a6"
+    }
+  },
+  "content_commit": "dabb820ba244df89d69ee15b5fef038946fd7bce",
+  "content_tree": "ac1c44e6e46f737e5dd1db9d3346a189b0146990",
+  "gates": {
+    "committed_head_core_replay": true,
+    "curated_single_root_history": true,
+    "external_review_receipt_declares_pass": false,
+    "operator_attested_all_page_visual_qa": true,
+    "operator_attested_two_build_pdf_identity": true,
+    "public_core_replay": true,
+    "source_manifest_closed_tree": true
+  },
+  "notes": [
+    "The mathematical content is stored in a curated root commit; evidence receipts may be carried by a later commit containing evidence-only paths.",
+    "The E21-based upper bound is conditional; no content-tree all-leaf replay or DRAT/LRAT proof log is claimed.",
+    "A review receipt declares a verdict but is not cryptographically signed; reviewer identity and independence are validated out of band.",
+    "Public release remains the owner's action after a structured external PASS review of the exact reviewed bytes."
+  ],
+  "schema": "root_magic_arrays_release_candidate_attestation_v4",
+  "status": "UNTAGGED_RELEASE_CANDIDATE_AWAITING_EXTERNAL_REVIEW",
+  "toolchain": {
+    "implementation": "CPython",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.6"
+  },
+  "verification_date": "2026-08-11",
+  "version": "0.1.0"
+}

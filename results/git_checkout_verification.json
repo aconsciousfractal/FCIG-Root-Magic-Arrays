@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "41cccf3ddebbbde436f00381174a1be4c4319152fdd6f5bbba3a662f67ea5d5d",
+  "manifest_sha256": "467ad901679245752df4b56de3befea8cbca50cd80e025c9451126982ddd49a6",
+  "pass": true,
+  "profile": "core",
+  "replay_command": "python -X utf8 -B scripts/verify.py --profile core",
+  "schema": "root_magic_arrays_committed_head_checkout_v2",
+  "source_commit": "dabb820ba244df89d69ee15b5fef038946fd7bce",
+  "source_tree": "ac1c44e6e46f737e5dd1db9d3346a189b0146990",
+  "source_worktree_clean_except_evidence": true,
+  "success_marker": "PASS_ROOT_MAGIC_ARRAYS_PUBLIC_PACKAGE",
+  "tracked_file_count": 140
+}

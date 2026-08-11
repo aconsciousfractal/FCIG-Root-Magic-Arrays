@@ -1,0 +1,125 @@
+{
+  "schema": "root_magic_arrays_review_remediation_v1",
+  "review_id": "R11B",
+  "review_receipt": "reviews/R11B_EXTERNAL_REVIEW.json",
+  "reviewed_commit": "052198929d57d1e34aa9b08ea4feeeaedf2a0740",
+  "reviewed_tree": "462f4c6ecec7b31ec998bdba2500914a27c7bc60",
+  "remediated_content": {
+    "commit": "c7b394a8da8791d53580af0489ce96b459c69b3b",
+    "tree": "26361d93bbced108f2b7ff1500da8341eab06330",
+    "tracked_file_count": 140,
+    "manifest_entries": 138,
+    "manifest_sha256": "0f22bb8b21bda8d45147e53efe7a4210b9898459df516f64af92018f7469314f"
+  },
+  "decision": "PASS_ALL_R11B_FINDINGS_DISPOSED_WITH_DECLARED_E21_LIMIT",
+  "findings": [
+    {
+      "id": "R11B-P1-01",
+      "disposition": "RESOLVED",
+      "correction_files": [
+        "LICENSE_SCOPE.md",
+        "docs/ARTIFACT_MAP.md",
+        "docs/PUBLIC_CLAIM_BOUNDARY.md"
+      ],
+      "verification": [
+        "the remediated content commit is a parentless curated root",
+        "only intended public source, evidence and owned code occur in its tree",
+        "public refs and unreachable-object checks are repeated after evidence freeze"
+      ],
+      "residual_limit": "none for reachable public Git history"
+    },
+    {
+      "id": "R11B-P1-02",
+      "disposition": "RESOLVED",
+      "correction_files": [
+        "scripts/verify_git_checkout.py",
+        "results/git_checkout_verification.json"
+      ],
+      "verification": [
+        "exports committed HEAD with git archive",
+        "rejects source worktree changes outside the evidence allowlist",
+        "executes the requested profile in the exported tree"
+      ],
+      "residual_limit": "the receipt is generated in the evidence-only descendant"
+    },
+    {
+      "id": "R11B-P1-03",
+      "disposition": "RESOLVED",
+      "correction_files": [
+        "paper/abstract.tex",
+        "paper/sections/06_affine_extremality.tex",
+        "paper/sections/07_exceptional_constructions.tex",
+        "paper/sections/08_scope_and_open_problems.tex",
+        "paper/sections/09_computational_methods.tex",
+        "paper/appendices/B_evidence_map.tex",
+        "docs/ARTIFACT_MAP.md"
+      ],
+      "verification": [
+        "every theorem-facing computational statement has a distributed artifact path",
+        "sequel-only computations and private-governance claims are absent",
+        "the manuscript evidence-pin gate passes"
+      ],
+      "residual_limit": "owner-deferred research is listed only as future work"
+    },
+    {
+      "id": "R11B-P1P2-04",
+      "disposition": "ACCEPTED_LIMIT",
+      "correction_files": [
+        "paper/abstract.tex",
+        "paper/sections/06_affine_extremality.tex",
+        "paper/appendices/B_evidence_map.tex",
+        "README.md",
+        "README_REVIEWER.md",
+        "docs/CLAIM_LEDGER.md",
+        "docs/PUBLIC_CLAIM_BOUNDARY.md",
+        "docs/VERIFICATION_ARCHITECTURE.md",
+        "scripts/p46_e22_s9b_d4_unrestricted_extremality.py",
+        "scripts/p46_e22_s9b_d4_unrestricted_extremality_verify.py"
+      ],
+      "verification": [
+        "unrestricted Z_D4(5)=12 is stated only conditionally on all 6428 archived E21 terminal cubes being UNSAT",
+        "E22 is fail-closed and rejects mutation to an unconditional claim",
+        "the optional all-leaf replay is not a release gate"
+      ],
+      "residual_limit": "no DRAT/LRAT log or completed content-tree all-leaf replay"
+    },
+    {
+      "id": "R11B-P2-05",
+      "disposition": "RESOLVED",
+      "correction_files": [
+        "paper/refs.bib",
+        "paper/sections/01_introduction.tex",
+        "docs/PRIOR_ART_BOUNDARY.md"
+      ],
+      "verification": [
+        "adjacent zero-sum magic-array and balanced-root-system literature is cited",
+        "DOI/arXiv metadata is visible where required",
+        "no absolute novelty or priority claim remains"
+      ],
+      "residual_limit": "submission-stage literature refresh remains an owner/reviewer task"
+    },
+    {
+      "id": "R11B-P2-06",
+      "disposition": "RESOLVED",
+      "correction_files": [
+        "reviews/R11B_EXTERNAL_REVIEW.json",
+        "reviews/EXTERNAL_RELEASE_REVIEW.template.json",
+        "scripts/build_candidate_attestation.py",
+        "scripts/check_candidate_attestation.py",
+        "scripts/build_pdf_qa_receipt.py",
+        "CANDIDATE_ATTESTATION.json"
+      ],
+      "verification": [
+        "review receipts bind exact commit, tree, PDF and source-report identities",
+        "candidate gates are derived from receipts and reject identity drift",
+        "operator attestations and external identity validation are described without cryptographic overclaim"
+      ],
+      "residual_limit": "reviewer identity and independence remain out-of-band and unsigned"
+    }
+  ],
+  "notes": [
+    "This map is evidence carried by a descendant of the remediated content root.",
+    "RESOLVED means the package defect is closed; ACCEPTED_LIMIT preserves an explicit scientific-computational limitation.",
+    "No item in this map asserts an external release PASS."
+  ]
+}

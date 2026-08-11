@@ -1,0 +1,45 @@
+{
+  "deterministic_build": {
+    "evidence_type": "operator_attestation_of_two_consecutive_builds",
+    "first_sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c",
+    "log_gate_pass": true,
+    "pass": true,
+    "second_sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c",
+    "tex_toolchain": "MiKTeX 25.12; pdfTeX 1.40.28; BibTeX 0.99e"
+  },
+  "pass": true,
+  "pdf": {
+    "bytes": 485150,
+    "metadata_title": "Root-Magic Arrays: Canonical Frames, Exact Finite Classifications, and Exceptional Constructions",
+    "pages": 18,
+    "path": "paper/Root_Magic_Arrays.pdf",
+    "sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c"
+  },
+  "schema": "root_magic_arrays_pdf_build_qa_v2",
+  "visual_qa": {
+    "evidence_type": "operator_attestation_after_rendering_every_page",
+    "method": "150-dpi render of every page; contact sheets plus targeted page inspection",
+    "pages_checked": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "pass": true,
+    "reviewer": "Codex-assisted operator visual QA; external reviewer validation pending"
+  }
+}

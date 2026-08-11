@@ -1,0 +1,158 @@
+{
+  "commands": [
+    {
+      "command": "python -X utf8 -B scripts/check_manifest.py --closed-tree",
+      "elapsed_ms": 381,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "PASS manifest: 138 entries\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/verify_manuscript.py",
+      "elapsed_ms": 625,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "PASS manuscript gate: 18 pages, 21/21 pins, 29 labels\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_s1_lock.py",
+      "elapsed_ms": 271,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "PASS_PUBLIC_NORMALIZATION_FIXTURE\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e16_s8a_coisometry.py",
+      "elapsed_ms": 1338,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"carrier_moments\": 4,\n  \"decision\": \"PASS_SCALED_COISOMETRY_KERNEL_AND_EVEN_NORMS\",\n  \"even_orders\": 5,\n  \"experiment_id\": \"P46-E16\",\n  \"mutation_checks\": 8,\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e16_s8a_coisometry_verify.py",
+      "elapsed_ms": 7559,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"carrier_moments\": 4,\n  \"decision\": \"PASS_INDEPENDENT_CONSTRAINT_PROJECTOR_AND_CARRIER_MOMENT_VERIFY\",\n  \"experiment_id\": \"P46-E16-VERIFY\",\n  \"holdout_even_orders\": 3,\n  \"mutation_checks\": 4,\n  \"pass\": true,\n  \"primary_even_orders\": 5,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e17_s8b_b2_structural.py",
+      "elapsed_ms": 309,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_STRUCTURAL_B2_MAXIMIZER_THEOREM\",\n  \"experiment_id\": \"P46-E17\",\n  \"full_maximizers\": 432,\n  \"mutations\": 9,\n  \"normalized_maximizers\": 48,\n  \"odd_maps_checked\": 384,\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e17_s8b_b2_structural_verify.py",
+      "elapsed_ms": 298,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_INDEPENDENT_DIRECT_SUM_B2_STRUCTURAL_VERIFY\",\n  \"experiment_id\": \"P46-E17-VERIFY\",\n  \"full_maximizers\": 432,\n  \"mutations\": 8,\n  \"normalized_maximizers\": 48,\n  \"odd_maps\": 384,\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e18_s8c_d4_orbit_structure.py",
+      "elapsed_ms": 65390,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"antipodal_templates\": 8,\n  \"decision\": \"PASS_D4_THREE_NORMAL_FORM_THEOREM\",\n  \"experiment_id\": \"P46-E18\",\n  \"joint_orbit_sizes\": [\n    36864,\n    36864,\n    36864\n  ],\n  \"joint_orbits\": 3,\n  \"mutations\": 6,\n  \"normal_form_profiles\": [\n    [\n      2,\n      0,\n      1\n    ],\n    [\n      2,\n      0,\n      1\n    ],\n    [\n      0,\n      2,\n      1\n    ]\n  ],\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e18_s8c_d4_orbit_structure_verify.py",
+      "elapsed_ms": 55549,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_INDEPENDENT_D4_THREE_NORMAL_FORM_VERIFY\",\n  \"exact_set_equality\": true,\n  \"experiment_id\": \"P46-E18-VERIFY\",\n  \"joint_orbit_sizes\": [\n    36864,\n    36864,\n    36864\n  ],\n  \"mutations\": 6,\n  \"pass\": true,\n  \"profiles\": [\n    [\n      2,\n      0,\n      1\n    ],\n    [\n      2,\n      0,\n      1\n    ],\n    [\n      0,\n      2,\n      1\n    ]\n  ],\n  \"receipt_written\": false,\n  \"universe\": 110592\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e19_s8d_i2_positive_orbits.py",
+      "elapsed_ms": 97508,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_I2_POSITIVE_ORBIT_CLASSIFICATION\",\n  \"experiment_id\": \"P46-E19\",\n  \"mutations\": 17,\n  \"pair_census\": {\n    \"sine_15_30\": {\n      \"joint_orbits_per_ratio\": 144,\n      \"orbit_sizes\": {\n        \"768\": 144\n      },\n      \"squares_per_ratio\": 110592,\n      \"stabilizers\": {\n        \"1\": 144\n      }\n    },\n    \"sine_45_60\": {\n      \"joint_orbits_per_ratio\": 38,\n      \"orbit_sizes\": {\n        \"192\": 4,\n        \"384\": 4,\n        \"768\": 30\n      },\n      \"squares_per_ratio\": 25344,\n      \"stabilizers\": {\n        \"1\": 30,\n        \"2\": 4,\n        \"4\": 4\n      }\n    }\n  },\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e19_s8d_i2_positive_orbits_verify.py",
+      "elapsed_ms": 25447,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_INDEPENDENT_EXACT_I2_ORBIT_RECONSTRUCTION\",\n  \"experiment_id\": \"P46-E19\",\n  \"failed_checks\": [],\n  \"failed_reconciliation\": [],\n  \"mutations\": 7,\n  \"pair_census\": {\n    \"sine_15_30\": {\n      \"orbit_sizes\": {\n        \"768\": 144\n      },\n      \"orbits_per_ratio\": 144,\n      \"squares_per_ratio\": 110592,\n      \"stabilizers\": {\n        \"1\": 144\n      }\n    },\n    \"sine_45_60\": {\n      \"orbit_sizes\": {\n        \"192\": 4,\n        \"384\": 4,\n        \"768\": 30\n      },\n      \"orbits_per_ratio\": 38,\n      \"squares_per_ratio\": 25344,\n      \"stabilizers\": {\n        \"1\": 30,\n        \"2\": 4,\n        \"4\": 4\n      }\n    }\n  },\n  \"pass\": true,\n  \"receipt_written\": false,\n  \"view_mismatches\": {}\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e20_s8e_d4_directional_profiles.py",
+      "elapsed_ms": 81340,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"decision\": \"PASS_D4_DIRECTIONAL_TRACE_CLASSIFICATION\",\n  \"decorated_trace_orbits\": 15,\n  \"experiment_id\": \"P46-E20\",\n  \"maximizer_profiles\": 2,\n  \"maximizer_trace_orbits\": 9,\n  \"pass\": true,\n  \"profiles\": 4,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e20_s8e_d4_directional_profiles_verify.py",
+      "elapsed_ms": 106143,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"comparisons\": 17,\n  \"decision\": \"PASS_INDEPENDENT_D4_DIRECTIONAL_TRACE_RECONSTRUCTION\",\n  \"experiment_id\": \"P46-E20-VERIFY\",\n  \"mutations\": 8,\n  \"pass\": true,\n  \"receipt_written\": false\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e22_s9b_d4_unrestricted_extremality.py",
+      "elapsed_ms": 1176,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"conditional_z\": 12, \"decision\": \"PASS_CONDITIONAL_UNRESTRICTED_Z_D4_5_EQUALS_12_GIVEN_E21\", \"output\": null, \"pass\": true}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e22_s9b_d4_unrestricted_extremality_verify.py",
+      "elapsed_ms": 667,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"conditional_z\": 12, \"decision\": \"PASS_INDEPENDENT_CONDITIONAL_S9B_INTEGRATION_AND_DUAL_WITNESS_CHECK\", \"output\": null, \"pass\": true}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e28_s10c_b12_root_magic_frame.py",
+      "elapsed_ms": 457,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E28\",\n  \"pass\": true,\n  \"summary\": {\n    \"root_system\": \"B12\",\n    \"q\": 17,\n    \"rank\": 12,\n    \"labels\": 289,\n    \"rows_zero\": 17,\n    \"columns_zero\": 17,\n    \"main_diagonals_zero\": 2,\n    \"all_affine_zero_lines\": 50,\n    \"central_antisymmetry\": true,\n    \"carrier_exactly_B12_union_zero\": true,\n    \"root_magic_frame\": true\n  }\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e28_s10c_b12_root_magic_frame_verify.py",
+      "elapsed_ms": 391,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E28-INDEPENDENT-VERIFY\",\n  \"pass\": true,\n  \"checks\": {\n    \"primary_status_pass\": true,\n    \"certificate_schema\": true,\n    \"base_pair_partition_exact\": true,\n    \"base_positive_rows_zero\": true,\n    \"eight_permutations_exact\": true,\n    \"carrier_bijection\": true,\n    \"all_rows_zero\": true,\n    \"all_columns_zero\": true,\n    \"both_main_diagonals_zero\": true,\n    \"central_antisymmetry\": true,\n    \"grid_digest\": true,\n    \"affine_profile\": true,\n    \"fifty_affine_zero_lines\": true,\n    \"c12_nontransfer\": true,\n    \"existence_not_extremality\": true,\n    \"producer_not_imported\": true,\n    \"mutations_pass\": true\n  }\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e29_s10c_c12_root_magic_frame.py",
+      "elapsed_ms": 355,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E29\",\n  \"pass\": true,\n  \"summary\": {\n    \"root_system\": \"C12\",\n    \"q\": 17,\n    \"rank\": 12,\n    \"labels\": 289,\n    \"rows_zero\": 17,\n    \"columns_zero\": 17,\n    \"main_diagonals_zero\": 2,\n    \"all_affine_zero_lines\": 50,\n    \"baseline_2q_plus_2\": 36,\n    \"excess_over_2q_plus_2\": 14,\n    \"central_antisymmetry\": true,\n    \"carrier_exactly_C12_union_zero\": true,\n    \"root_magic_frame\": true\n  }\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e29_s10c_c12_root_magic_frame_verify.py",
+      "elapsed_ms": 679,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E29-INDEPENDENT-VERIFY\",\n  \"pass\": true,\n  \"checks\": {\n    \"primary_status_pass\": true,\n    \"certificate_schema\": true,\n    \"pair_partition_exact\": true,\n    \"eight_signed_groups_shape\": true,\n    \"positive_rows_zero_before_permutation\": true,\n    \"eight_permutations_exact\": true,\n    \"carrier_bijection\": true,\n    \"orbit_norms\": true,\n    \"orbit_pair_accounting\": true,\n    \"all_rows_zero\": true,\n    \"all_columns_zero\": true,\n    \"both_main_diagonals_zero\": true,\n    \"central_antisymmetry\": true,\n    \"grid_digest\": true,\n    \"affine_profile\": true,\n    \"fifty_affine_zero_lines\": true,\n    \"unique_central_line_outside_axes\": true,\n    \"affine_design_reconstructed\": true,\n    \"parseval_design_energy\": true,\n    \"lower_bound_not_exactness\": true,\n    \"producer_not_imported\": true,\n    \"mutations_pass\": true\n  }\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e31_s10c_d21_root_magic_frame.py",
+      "elapsed_ms": 608,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E31\",\n  \"pass\": true,\n  \"summary\": {\n    \"rows\": 29,\n    \"columns\": 29,\n    \"diagonals\": 2,\n    \"all_affine_zero_lines\": 86\n  }\n}\n"
+    },
+    {
+      "command": "python -X utf8 -B scripts/p46_e31_s10c_d21_root_magic_frame_verify.py",
+      "elapsed_ms": 744,
+      "returncode": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"experiment_id\": \"P46-E31-INDEPENDENT-VERIFY\",\n  \"pass\": true,\n  \"checks\": {\n    \"primary_status_pass\": true,\n    \"certificate_schema\": true,\n    \"identifier_bijection\": true,\n    \"carrier_bijection\": true,\n    \"all_rows_zero\": true,\n    \"all_columns_zero\": true,\n    \"both_main_diagonals_zero\": true,\n    \"central_antisymmetry\": true,\n    \"grid_digest\": true,\n    \"affine_profile\": true,\n    \"eighty_six_affine_zero_lines\": true,\n    \"affine_energy\": true,\n    \"existence_not_extremality\": true,\n    \"producer_not_imported\": true,\n    \"mutations_pass\": true\n  }\n}\n"
+    }
+  ],
+  "manifest_sha256": "467ad901679245752df4b56de3befea8cbca50cd80e025c9451126982ddd49a6",
+  "pass": true,
+  "profile": "core",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "root_magic_arrays_public_package_verification_v1",
+  "source_commit": "dabb820ba244df89d69ee15b5fef038946fd7bce",
+  "source_tree": "ac1c44e6e46f737e5dd1db9d3346a189b0146990"
+}

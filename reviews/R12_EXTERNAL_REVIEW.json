@@ -1,0 +1,82 @@
+{
+  "schema": "root_magic_arrays_external_review_v1",
+  "review_id": "R12",
+  "reviewer": {
+    "identity": "external red-team report supplied by the repository owner",
+    "independent_of_package_builder": true
+  },
+  "reviewed": {
+    "commit": "b553219b9007350462794d23d1bd366435703c67",
+    "tree": "8cf431490f6f9fd765ab995eaabb2e7fdd7b3ded",
+    "pdf_sha256": "45da2e7dc4acafce362d51eccf3e7f3227bd79950d8866fe8ae9a6acfb79305c",
+    "tracked_file_count": 142
+  },
+  "verdict": "HOLD_FOR_PUBLIC_PACKAGE_REMEDIATION",
+  "mathematics_verdict": "PASS_WITH_DECLARED_COMPUTATIONAL_LIMITS",
+  "source_report_sha256": "a20f63f8202c79a3365a49a5ce63c45cb65ca043151d16029ed7455bf6cf3ab0",
+  "findings": [
+    {
+      "id": "R12-P1-01",
+      "severity": "P1",
+      "title": "NORMALIZATION_LOCK references an absent public p46_s1_lock.py",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R12-P2-02",
+      "severity": "P2",
+      "title": "PDF QA receipt contains internal identity and overstrong independence wording",
+      "status": "OPEN_AT_REVIEW"
+    },
+    {
+      "id": "R12-P2-03",
+      "severity": "P2",
+      "title": "R11B HOLD lacks a public finding-by-finding remediation map",
+      "status": "OPEN_AT_REVIEW"
+    }
+  ],
+  "release_gate": {
+    "id": "R12-GATE-04",
+    "status": "OWNER_ACTION_REQUIRED_BEFORE_OR_WITH_PDF_DISTRIBUTION",
+    "requirement": "activate the canonical GitHub URL printed in the PDF before or simultaneously with public PDF distribution"
+  },
+  "post_review_remediation": {
+    "decision": "PASS_ALL_R12_PACKAGE_FINDINGS_REMEDIATED_AWAITING_EXACT_CANDIDATE_REVIEW",
+    "content_commit": "c7b394a8da8791d53580af0489ce96b459c69b3b",
+    "content_tree": "26361d93bbced108f2b7ff1500da8341eab06330",
+    "dispositions": [
+      {
+        "id": "R12-P1-01",
+        "disposition": "RESOLVED",
+        "correction_files": [
+          "scripts/p46_s1_lock.py",
+          "reports/P46_E00_PUBLIC_NORMALIZATION_FIXTURE.json",
+          "NORMALIZATION_LOCK.md",
+          "scripts/verify.py"
+        ],
+        "verification": "portable standard-library normalization fixture and deterministic receipt pass inside the core profile"
+      },
+      {
+        "id": "R12-P2-02",
+        "disposition": "RESOLVED",
+        "correction_files": [
+          "results/pdf_build_qa.json"
+        ],
+        "verification": "reviewer field is neutral operator-attestation language and explicitly leaves external validation pending"
+      },
+      {
+        "id": "R12-P2-03",
+        "disposition": "RESOLVED",
+        "correction_files": [
+          "reviews/R11B_REMEDIATION.json"
+        ],
+        "verification": "all six R11B findings have explicit dispositions, correction files, verification steps and residual limits"
+      }
+    ],
+    "residual_release_gate": "R12-GATE-04 remains an owner action and is not marked complete"
+  },
+  "notes": [
+    "The mathematical and editorial review passed with the declared E21 limitation.",
+    "E21 was not executed by the reviewer and is not required for remediation.",
+    "This receipt preserves the supplied HOLD; it is not a release PASS."
+  ]
+}
